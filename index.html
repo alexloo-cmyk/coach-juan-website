@@ -4,42 +4,49 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Blueprint Membangun Tubuh Impianmu — Juan Richie</title>
-  <meta name="description" content="Panduan latihan dan nutrisi dari Juan Richie. PDF Indonesia &amp; Inggris, bonus Excel pelacak, dan jadwal latihan 3 atau 4 hari. Rp 249.000, bayar sekali, unduh langsung setelah bayar." />
+  <meta name="description" content="Blueprint Membangun Tubuh Impianmu oleh Juan Richie: ebook 50+ halaman berbasis riset (PDF Bahasa Indonesia + Inggris) plus lembar pelacak Excel gratis. Rp 249.000, bayar sekali, langsung unduh." />
   <meta property="og:title" content="Blueprint Membangun Tubuh Impianmu — Juan Richie" />
-  <meta property="og:description" content="Panduan latihan dan nutrisi dari Juan Richie. PDF Indonesia &amp; Inggris, bonus Excel, jadwal latihan 3 atau 4 hari. Rp 249.000." />
+  <meta property="og:description" content="Ebook 50+ halaman (PDF Indonesia + Inggris) + Excel pelacak progres gratis. Rp 249.000, bayar sekali, link unduhan langsung muncul." />
   <meta property="og:image" content="assets/book/cover.jpg" />
   <meta property="og:type" content="product" />
   <link rel="icon" href="assets/book/cover.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #f8f5f0;
-      --bg-hero: #f0e8db;
+      --bg-warm: #f0e8db;
+      --bg-surface: #ffffff;
       --bg-dark: #1d1916;
-      --bg-dark-border: rgba(255, 255, 255, 0.14);
+      --bg-dark-border: rgba(255, 255, 255, 0.12);
 
       --ink: #1d1916;
       --ink-secondary: #554b43;
-      --ink-on-dark: #f8f5f0;
+      --ink-muted: #665c53;
+      --ink-on-dark: #faf8f4;
       --ink-on-dark-soft: #d5cdc3;
+      --ink-on-dark-muted: #a89f95;
 
       --border: #ddd4c8;
-      --border-strong: #c8bdb0;
+      --border-strong: #ccc0b0;
 
       --accent: #a44229;
       --accent-hover: #8a351f;
 
-      --radius-btn: 10px;
+      --sage: #2f5e48;
+      --sage-bg: #eef4f0;
+      --sage-border: #d2e0d7;
+
+      --radius-sm: 10px;
       --radius-md: 12px;
-      --radius-lg: 16px;
+      --radius-lg: 14px;
 
       --max-w: 1120px;
       --gutter: 20px;
-      --dock-h: 60px;
 
-      --font: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
     *, *::before, *::after {
@@ -56,12 +63,11 @@
     }
 
     body {
-      font-family: var(--font);
+      font-family: var(--font-sans);
       color: var(--ink);
       background: var(--bg);
+      line-height: 1.5;
       font-size: 15px;
-      font-weight: 500;
-      line-height: 22px;
       overflow-x: hidden;
     }
 
@@ -87,74 +93,72 @@
       color: inherit;
     }
 
-    :focus-visible {
-      outline: 2px solid var(--ink);
-      outline-offset: 2px;
-    }
-
     .container {
       width: 100%;
-      max-width: calc(var(--max-w) + var(--gutter) * 2);
+      max-width: var(--max-w);
       margin-inline: auto;
       padding-inline: var(--gutter);
     }
 
-    @media (min-width: 900px) {
+    @media (min-width: 768px) {
       :root {
         --gutter: 32px;
       }
-    }
-
-    /* Shared 12-Column Desktop Grid */
-    .grid-12 {
-      display: grid;
-      grid-template-columns: 1fr;
-    }
-
-    @media (min-width: 900px) {
-      .grid-12 {
-        grid-template-columns: repeat(12, minmax(0, 1fr));
-        column-gap: 24px;
+      body {
+        font-size: 16px;
       }
     }
 
     /* Typography */
-    .section-title {
-      font-weight: 750;
-      font-size: 22px;
-      line-height: 26px;
-      letter-spacing: -0.02em;
-      color: var(--ink);
+    .eyebrow {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      line-height: 1.2;
     }
 
-    @media (min-width: 900px) {
+    .section-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 26px;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      margin-top: 8px;
+    }
+
+    @media (min-width: 768px) {
       .section-title {
-        font-size: 24px;
-        line-height: 28px;
+        font-size: 36px;
+        line-height: 1.1;
       }
     }
 
-    .secondary-text {
-      font-size: 13px;
-      line-height: 18px;
-      font-weight: 500;
+    .section-sub {
+      font-size: 15px;
+      line-height: 1.5;
       color: var(--ink-secondary);
+      margin-top: 8px;
+      max-width: 52ch;
     }
 
-    /* Buttons (Terracotta #A44229 reserved strictly for buying) */
+    /* Primary Button */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      font-family: var(--font);
-      font-weight: 700;
-      font-size: 15px;
-      line-height: 20px;
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: 16px;
       letter-spacing: -0.01em;
       height: 52px;
       padding: 0 24px;
-      border-radius: var(--radius-btn);
+      border-radius: var(--radius-md);
       transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
       white-space: nowrap;
       -webkit-tap-highlight-color: transparent;
@@ -173,18 +177,12 @@
       background: var(--accent-hover);
     }
 
-    .btn-primary:focus-visible {
-      outline: 2px solid var(--ink);
-      outline-offset: 3px;
-    }
-
     .btn-outline {
       background: transparent;
       color: var(--ink);
       border: 1px solid var(--border-strong);
-      height: 44px;
-      font-size: 14px;
-      font-weight: 600;
+      height: 48px;
+      font-size: 14.5px;
     }
 
     .btn-outline:hover {
@@ -195,23 +193,27 @@
       width: 100%;
     }
 
-    /* ============================================================
-       HEADER (Logo + ID/EN only; slim desktop Buy CTA >= 900px)
-       ============================================================ */
+    .btn-arrow {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    /* Header */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 60;
-      height: 48px;
-      background: rgba(248, 245, 240, 0.96);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+      height: 52px;
+      background: rgba(248, 245, 240, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
 
     @media (min-width: 900px) {
       .site-header {
-        height: 60px;
+        height: 64px;
       }
     }
 
@@ -220,13 +222,13 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 16px;
     }
 
     .brand {
+      font-family: var(--font-display);
       font-weight: 800;
       font-size: 13px;
-      line-height: 18px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--ink);
@@ -238,66 +240,58 @@
       }
     }
 
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+
+    @media (min-width: 900px) {
+      .header-nav {
+        display: flex;
+      }
+    }
+
+    .header-nav a {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      transition: color 0.15s ease;
+    }
+
+    .header-nav a:hover {
+      color: var(--ink);
+    }
+
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 12px;
     }
 
-    /* Compact visual ID/EN toggle with full 44x44px hit targets per option */
     .lang-toggle {
-      position: relative;
       display: inline-flex;
       align-items: center;
-      margin-right: -4px;
-    }
-
-    .lang-toggle::before {
-      content: "";
-      position: absolute;
-      left: 4px;
-      right: 4px;
-      top: 50%;
+      padding: 2px;
       height: 30px;
-      transform: translateY(-50%);
       border-radius: 8px;
-      background: var(--bg-hero);
+      background: var(--bg-warm);
       border: 1px solid var(--border);
-      pointer-events: none;
     }
 
     .lang-btn {
-      position: relative;
-      z-index: 1;
-      min-width: 44px;
-      height: 44px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0 2px;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .lang-btn + .lang-btn {
-      margin-left: -4px;
-    }
-
-    .lang-btn-pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 34px;
-      height: 24px;
-      padding: 0 8px;
-      border-radius: 6px;
-      font-size: 12px;
+      font-family: var(--font-display);
+      font-size: 11px;
       font-weight: 700;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
+      height: 24px;
+      padding: 0 9px;
+      border-radius: 6px;
       color: var(--ink-secondary);
       transition: background-color 0.15s ease, color 0.15s ease;
     }
 
-    .lang-btn.is-active .lang-btn-pill {
+    .lang-btn.is-active {
       background: var(--ink);
       color: #ffffff;
     }
@@ -309,20 +303,18 @@
     @media (min-width: 900px) {
       .header-cta {
         display: inline-flex;
-        height: 40px;
-        padding: 0 18px;
-        font-size: 14px;
-        border-radius: var(--radius-btn);
+        height: 38px;
+        padding: 0 16px;
+        font-size: 13.5px;
+        border-radius: 9px;
         opacity: 0;
-        visibility: hidden;
         pointer-events: none;
         transform: translateY(-2px);
-        transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s ease, background-color 0.15s ease;
+        transition: opacity 0.18s ease, transform 0.18s ease, background-color 0.15s ease;
       }
 
       .header-cta.is-visible {
         opacity: 1;
-        visibility: visible;
         pointer-events: auto;
         transform: translateY(0);
       }
@@ -330,57 +322,57 @@
 
     /* Sections */
     .section {
-      padding: 28px 0;
-      border-top: 1px solid var(--border);
+      padding: 40px 0;
     }
 
-    .section--first {
-      border-top: none;
-    }
-
-    @media (min-width: 900px) {
+    @media (min-width: 768px) {
       .section {
-        padding: 40px 0;
+        padding: 72px 0;
       }
     }
 
-    /* ============================================================
-       SECTION 1: HERO (First screen sells alone, warm #F0E8DB band)
-       ============================================================ */
+    .section--warm {
+      background: var(--bg-warm);
+    }
+
+    /* Section 1: Hero */
     .hero {
-      background: var(--bg-hero);
-      padding: 12px 0 20px;
+      background: var(--bg-warm);
+      padding: 16px 0 28px;
       border-bottom: 1px solid var(--border);
     }
 
     @media (min-width: 900px) {
       .hero {
-        padding: 40px 0;
+        padding: 56px 0 64px;
       }
     }
 
     .hero-grid {
-      gap: 12px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
       align-items: center;
     }
 
     @media (min-width: 900px) {
       .hero-grid {
-        row-gap: 0;
+        grid-template-columns: 460px 1fr;
+        gap: 64px;
       }
     }
 
-    /* Sharp Pure-CSS 3D Book (Static -8deg rest, drag & keyboard on demand, no idle wobble) */
+    /* 3D Book Stage — Sharp Front Plane, Shallow Angle, Touch-Scroll Safe */
     .book-stage {
-      --book-w: 140px;
-      --book-h: 198px;
-      --book-d: 10px;
+      --book-w: 164px;
+      --book-h: 232px;
+      --book-d: 20px;
       position: relative;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 2px 0;
+      padding: 4px 0 6px;
       user-select: none;
       -webkit-user-select: none;
       touch-action: pan-y;
@@ -388,11 +380,11 @@
 
     @media (min-width: 900px) {
       .book-stage {
-        grid-column: 1 / 6;
-        --book-w: 250px;
-        --book-h: 354px;
-        --book-d: 20px;
-        padding: 6px 0;
+        --book-w: 276px;
+        --book-h: 390px;
+        --book-d: 30px;
+        min-height: 440px;
+        padding: 16px 0;
       }
     }
 
@@ -408,7 +400,7 @@
     }
 
     .book-scene:focus-visible {
-      outline: 2px solid var(--ink);
+      outline: 2px solid var(--accent);
       outline-offset: 8px;
       border-radius: 6px;
     }
@@ -423,7 +415,7 @@
       position: relative;
       transform-style: preserve-3d;
       -webkit-transform-style: preserve-3d;
-      transform: translateZ(calc(var(--book-d) / -2)) rotateX(1deg) rotateY(-8deg);
+      transform: translateZ(calc(var(--book-d) / -2)) rotateX(2deg) rotateY(-11deg);
     }
 
     .book-face {
@@ -434,6 +426,7 @@
       -webkit-backface-visibility: hidden;
     }
 
+    /* Front Cover */
     .book-front {
       width: var(--book-w);
       height: var(--book-h);
@@ -453,6 +446,7 @@
       transform: translateZ(0);
     }
 
+    /* Crisp 1px hinge specular sheen */
     .book-front::after {
       content: "";
       position: absolute;
@@ -460,13 +454,15 @@
       pointer-events: none;
       background: linear-gradient(
         90deg,
-        rgba(29, 25, 22, 0.2) 0%,
-        rgba(255, 255, 255, 0.3) 2%,
-        rgba(29, 25, 22, 0.1) 4.2%,
-        rgba(255, 255, 255, 0) 8%
+        rgba(29, 25, 22, 0.22) 0%,
+        rgba(255, 255, 255, 0.34) 2%,
+        rgba(29, 25, 22, 0.12) 4.2%,
+        rgba(255, 255, 255, 0.14) 5.5%,
+        rgba(255, 255, 255, 0) 9%
       );
     }
 
+    /* Back Cover */
     .book-back {
       width: var(--book-w);
       height: var(--book-h);
@@ -481,7 +477,7 @@
     }
 
     .book-back-inner {
-      padding: 14px 12px 10px;
+      padding: 18px 16px 14px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -491,61 +487,72 @@
 
     @media (min-width: 900px) {
       .book-back-inner {
-        padding: 24px 20px 18px;
+        padding: 28px 24px 22px;
       }
     }
 
     .book-back-top {
-      font-size: 6.5px;
+      font-family: var(--font-display);
+      font-size: 7px;
       font-weight: 700;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: rgba(29, 25, 22, 0.68);
-      padding-bottom: 6px;
+      color: rgba(29, 25, 22, 0.65);
+      padding-bottom: 8px;
       border-bottom: 1px solid rgba(29, 25, 22, 0.16);
     }
 
     .book-back-blurb {
-      font-size: 10px;
-      line-height: 1.4;
+      font-family: var(--font-display);
+      font-size: 11px;
+      line-height: 1.45;
       color: var(--ink);
       font-weight: 600;
     }
 
     @media (min-width: 900px) {
       .book-back-blurb {
-        font-size: 13px;
+        font-size: 14px;
       }
     }
 
     .book-back-meta {
-      font-size: 7px;
+      font-family: var(--font-display);
+      font-size: 7.5px;
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: rgba(29, 25, 22, 0.72);
-      padding-top: 6px;
+      padding-top: 8px;
       border-top: 1px solid rgba(29, 25, 22, 0.16);
     }
 
     .book-back-band {
       background: var(--bg-dark);
       color: #f4ece2;
-      font-size: 6px;
+      font-family: var(--font-display);
+      font-size: 6.5px;
       font-weight: 600;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       text-align: center;
-      padding: 5px 6px;
+      padding: 6px 8px;
     }
 
+    /* Spine */
     .book-spine {
       width: var(--book-d);
       height: var(--book-h);
       left: 50%;
       margin-left: calc(var(--book-d) / -2);
       transform: rotateY(-90deg) translateZ(calc(var(--book-w) / 2));
-      background: linear-gradient(90deg, #b6987a 0%, #d7bea2 32%, #ceae8e 74%, #af9172 100%);
+      background: linear-gradient(
+        90deg,
+        #b6987a 0%,
+        #d7bea2 28%,
+        #ceae8e 74%,
+        #af9172 100%
+      );
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -554,44 +561,57 @@
     }
 
     .book-spine-text {
-      display: none;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-family: var(--font-display);
+      font-size: 6.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bg-dark);
+      white-space: nowrap;
+      padding: 8px 0;
     }
 
     @media (min-width: 900px) {
       .book-spine-text {
-        flex: 1;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        writing-mode: vertical-rl;
-        transform: rotate(180deg);
-        font-size: 7.5px;
-        font-weight: 700;
+        font-size: 8.5px;
         letter-spacing: 0.16em;
-        text-transform: uppercase;
-        color: var(--bg-dark);
-        white-space: nowrap;
-        padding: 8px 0;
       }
     }
 
     .book-spine-band {
       width: 100%;
       height: 4.5%;
-      min-height: 9px;
+      min-height: 10px;
       background: var(--bg-dark);
       flex-shrink: 0;
-      margin-top: auto;
     }
 
+    /* Cream Page Edges */
     .book-pages-right {
       width: var(--book-d);
       height: var(--book-h);
       left: 50%;
       margin-left: calc(var(--book-d) / -2);
       transform: rotateY(90deg) translateZ(calc(var(--book-w) / 2));
-      background: repeating-linear-gradient(90deg, #f7f2e7 0px, #f7f2e7 1.5px, #e4dac8 1.5px, #e4dac8 2.5px);
-      box-shadow: inset 1.5px 0 0 #d4b89a, inset -1.5px 0 0 #cfb293, inset 0 1.5px 0 #d4b89a, inset 0 -1.5px 0 #1d1916;
+      background: repeating-linear-gradient(
+        90deg,
+        #f7f2e7 0px,
+        #f7f2e7 1.5px,
+        #e4dac8 1.5px,
+        #e4dac8 2.5px
+      );
+      box-shadow:
+        inset 2px 0 0 #d4b89a,
+        inset -2px 0 0 #cfb293,
+        inset 0 2px 0 #d4b89a,
+        inset 0 -2px 0 #1d1916,
+        inset 0 0 6px rgba(29, 25, 22, 0.12);
     }
 
     .book-pages-top {
@@ -600,8 +620,17 @@
       top: 50%;
       margin-top: calc(var(--book-d) / -2);
       transform: rotateX(90deg) translateZ(calc(var(--book-h) / 2));
-      background: repeating-linear-gradient(180deg, #f7f2e7 0px, #f7f2e7 1.5px, #e4dac8 1.5px, #e4dac8 2.5px);
-      box-shadow: inset 0 1.5px 0 #d4b89a, inset -1.5px 0 0 #cfb293, inset 1.5px 0 0 #c6a888;
+      background: repeating-linear-gradient(
+        180deg,
+        #f7f2e7 0px,
+        #f7f2e7 1.5px,
+        #e4dac8 1.5px,
+        #e4dac8 2.5px
+      );
+      box-shadow:
+        inset 0 2px 0 #d4b89a,
+        inset 0 -2px 0 #cfb293,
+        inset 2px 0 0 #c6a888;
     }
 
     .book-pages-bottom {
@@ -610,87 +639,118 @@
       top: 50%;
       margin-top: calc(var(--book-d) / -2);
       transform: rotateX(-90deg) translateZ(calc(var(--book-h) / 2));
-      background: repeating-linear-gradient(180deg, #efe7d8 0px, #efe7d8 1.5px, #dcd1be 1.5px, #dcd1be 2.5px);
-      box-shadow: inset 0 1.5px 0 #1d1916, inset 0 -1.5px 0 #1d1916, inset 1.5px 0 0 #1d1916;
+      background: repeating-linear-gradient(
+        180deg,
+        #efe7d8 0px,
+        #efe7d8 1.5px,
+        #dcd1be 1.5px,
+        #dcd1be 2.5px
+      );
+      box-shadow:
+        inset 0 2px 0 #1d1916,
+        inset 0 -2px 0 #1d1916,
+        inset 2px 0 0 #1d1916;
     }
 
-    /* Single subtle contact shadow */
+    /* Grounded Two-Layer Contact Shadow */
     .book-contact-shadow {
-      width: calc(var(--book-w) * 0.86);
-      height: 8px;
-      margin-top: 2px;
-      border-radius: 50%;
-      background: rgba(29, 25, 22, 0.22);
-      filter: blur(6px);
+      position: relative;
+      width: calc(var(--book-w) * 0.94);
+      height: 12px;
+      margin-top: -2px;
       pointer-events: none;
     }
 
-    /* Hero Offer Copy */
+    .book-contact-shadow::before,
+    .book-contact-shadow::after {
+      content: "";
+      position: absolute;
+      left: 4%;
+      right: 4%;
+      border-radius: 50%;
+    }
+
+    .book-contact-shadow::before {
+      top: 0;
+      height: 7px;
+      background: rgba(29, 25, 22, 0.28);
+      filter: blur(5px);
+    }
+
+    .book-contact-shadow::after {
+      top: 2px;
+      left: -4%;
+      right: -4%;
+      height: 14px;
+      background: rgba(29, 25, 22, 0.14);
+      filter: blur(14px);
+    }
+
+    .book-hint-desktop {
+      display: none;
+    }
+
+    @media (min-width: 900px) {
+      .book-hint-desktop {
+        display: block;
+        margin-top: 18px;
+        font-size: 12px;
+        font-weight: 500;
+        color: var(--ink-muted);
+      }
+    }
+
+    /* Hero Offer Column */
     .hero-copy {
       text-align: left;
     }
 
+    .hero-eyebrow {
+      display: none;
+    }
+
     @media (min-width: 900px) {
-      .hero-copy {
-        grid-column: 6 / 13;
-        max-width: 540px;
+      .hero-eyebrow {
+        display: block;
+        margin-bottom: 12px;
       }
     }
 
     .hero-title {
+      font-family: var(--font-display);
       font-weight: 800;
       font-size: 28px;
-      line-height: 31px;
-      letter-spacing: -0.025em;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
       color: var(--ink);
+    }
+
+    @media (min-width: 768px) {
+      .hero-title {
+        font-size: 42px;
+      }
     }
 
     @media (min-width: 900px) {
       .hero-title {
-        font-size: 48px;
-        line-height: 50px;
-        letter-spacing: -0.03em;
+        font-size: 52px;
+        line-height: 1.04;
       }
     }
 
     .hero-sub {
       margin-top: 8px;
-      font-size: 15px;
-      line-height: 22px;
-      font-weight: 500;
+      font-size: 14px;
+      line-height: 1.45;
       color: var(--ink-secondary);
+      max-width: 440px;
     }
 
     @media (min-width: 900px) {
       .hero-sub {
-        margin-top: 10px;
+        margin-top: 14px;
         font-size: 16px;
-        line-height: 24px;
-      }
-    }
-
-    .hero-includes {
-      margin-top: 8px;
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .hero-includes p {
-      font-size: 13px;
-      line-height: 18px;
-      font-weight: 600;
-      color: var(--ink);
-    }
-
-    @media (min-width: 900px) {
-      .hero-includes {
-        margin-top: 12px;
-        gap: 4px;
-      }
-      .hero-includes p {
-        font-size: 14px;
-        line-height: 20px;
+        line-height: 1.55;
       }
     }
 
@@ -704,14 +764,16 @@
 
     @media (min-width: 900px) {
       .hero-price-row {
-        margin-top: 18px;
+        margin-top: 22px;
+        gap: 12px;
       }
     }
 
     .hero-price {
+      font-family: var(--font-display);
       font-weight: 800;
       font-size: 28px;
-      line-height: 31px;
+      line-height: 1.05;
       letter-spacing: -0.025em;
       color: var(--ink);
     }
@@ -719,378 +781,852 @@
     @media (min-width: 900px) {
       .hero-price {
         font-size: 32px;
-        line-height: 36px;
       }
     }
 
     .hero-price-note {
       font-size: 13px;
-      line-height: 18px;
       font-weight: 500;
       color: var(--ink-secondary);
     }
 
     .hero-cta-wrap {
-      margin-top: 10px;
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
 
     @media (min-width: 900px) {
       .hero-cta-wrap {
-        margin-top: 14px;
+        margin-top: 16px;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
       }
+
       .hero-cta-wrap .btn-primary {
         width: auto;
-        min-width: 240px;
+        min-width: 224px;
       }
     }
 
-    .hero-pay {
-      margin-top: 8px;
+    .hero-peek-link {
+      display: none;
+    }
+
+    @media (min-width: 900px) {
+      .hero-peek-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--ink-secondary);
+        border-bottom: 1px solid var(--border-strong);
+        padding-bottom: 2px;
+        transition: color 0.15s ease, border-color 0.15s ease;
+      }
+
+      .hero-peek-link:hover {
+        color: var(--ink);
+        border-color: var(--ink);
+      }
+    }
+
+    /* Clean Text-Only Payment & Delivery Lines (No Pills, No Logos) */
+    .hero-pay-info {
+      margin-top: 12px;
       display: flex;
       flex-direction: column;
       gap: 2px;
     }
 
-    .hero-pay-line {
+    @media (min-width: 900px) {
+      .hero-pay-info {
+        margin-top: 18px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+        gap: 3px;
+      }
+    }
+
+    .hero-pay-methods {
       font-size: 13px;
-      line-height: 18px;
-      font-weight: 500;
+      line-height: 1.4;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .hero-pay-delivery {
+      font-size: 13px;
+      line-height: 1.4;
       color: var(--ink-secondary);
     }
 
-    .hero-pay-line--strong {
+    /* Section 2: Isi Paket (Hairline Grid — No Card Soup) + Compact Excel Preview */
+    .bundle-list {
+      margin-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (min-width: 900px) {
+      .bundle-list {
+        margin-top: 32px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 28px;
+        border-top: none;
+      }
+    }
+
+    .bundle-row {
+      padding: 13px 0;
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3px;
+    }
+
+    @media (min-width: 900px) {
+      .bundle-row {
+        padding: 16px 0 0;
+        border-top: 1px solid var(--border);
+        border-bottom: none;
+        align-content: start;
+        gap: 6px;
+      }
+    }
+
+    .bundle-row-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (min-width: 900px) {
+      .bundle-row-head {
+        flex-direction: column-reverse;
+        gap: 6px;
+      }
+    }
+
+    .bundle-row h3 {
+      font-family: var(--font-display);
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .bundle-tag {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    .bundle-row p {
+      font-size: 13.5px;
+      line-height: 1.48;
+      color: var(--ink-secondary);
+    }
+
+    /* Compact Legible Excel Tracker Preview */
+    .tracker-block {
+      margin-top: 28px;
+    }
+
+    @media (min-width: 900px) {
+      .tracker-block {
+        margin-top: 44px;
+      }
+    }
+
+    .tracker-top {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    @media (min-width: 900px) {
+      .tracker-top {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+        margin-bottom: 16px;
+      }
+    }
+
+    .tracker-heading-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .tracker-heading-row h3 {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    @media (min-width: 768px) {
+      .tracker-heading-row h3 {
+        font-size: 22px;
+      }
+    }
+
+    .tracker-free-label {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--sage);
+    }
+
+    .tracker-desc {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.48;
+      max-width: 56ch;
+    }
+
+    .sheet-window {
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--bg-surface);
+    }
+
+    .sheet-bar {
+      background: var(--sage-bg);
+      border-bottom: 1px solid var(--sage-border);
+      padding: 8px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .sheet-file {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--sage);
+      min-width: 0;
+    }
+
+    .sheet-icon {
+      width: 15px;
+      height: 15px;
+      border-radius: 3px;
+      background: var(--sage);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5px;
+      padding: 3px;
+      flex-shrink: 0;
+    }
+
+    .sheet-icon span {
+      background: #ffffff;
+      border-radius: 1px;
+    }
+
+    /* Functional 2-Tab Switcher on Mobile */
+    .sheet-switch {
+      display: inline-flex;
+      background: rgba(47, 94, 72, 0.1);
+      padding: 2px;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 900px) {
+      .sheet-switch {
+        display: none;
+      }
+    }
+
+    .sheet-switch-btn {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--sage);
+      padding: 4px 10px;
+      border-radius: 6px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .sheet-switch-btn.is-active {
+      background: #ffffff;
+      color: var(--ink);
+      box-shadow: 0 1px 2px rgba(29, 25, 22, 0.08);
+    }
+
+    .sheet-content {
+      display: block;
+    }
+
+    @media (min-width: 900px) {
+      .sheet-content {
+        display: grid;
+        grid-template-columns: 1.38fr 1fr;
+        align-items: stretch;
+      }
+    }
+
+    .sheet-panel {
+      display: none;
+    }
+
+    .sheet-panel.is-active {
+      display: block;
+    }
+
+    @media (min-width: 900px) {
+      .sheet-panel {
+        display: block;
+      }
+    }
+
+    .sheet-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .sheet-table th,
+    .sheet-table td {
+      padding: 9px 10px;
+      border-bottom: 1px solid #ece7df;
+      border-right: 1px solid #ece7df;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .sheet-table th:last-child,
+    .sheet-table td:last-child {
+      border-right: none;
+    }
+
+    .sheet-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .sheet-table thead th {
+      background: #f6f3ee;
+      color: var(--ink-secondary);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .sheet-table th.col-left,
+    .sheet-table td.col-left {
+      text-align: left;
+      padding-left: 14px;
+    }
+
+    .sheet-table td.col-left {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .sheet-table td.cell-avg {
+      background: #f4f8f5;
+      color: var(--sage);
+      font-weight: 700;
+    }
+
+    .sheet-table td.cell-lift {
       color: var(--ink);
       font-weight: 600;
     }
 
-    /* Very narrow 320px phone guard */
-    @media (max-width: 359px) {
-      .book-stage {
-        --book-w: 120px;
-        --book-h: 170px;
+    .col-desktop {
+      display: none;
+    }
+
+    @media (min-width: 900px) {
+      .col-desktop {
+        display: table-cell;
       }
-      .hero-title {
-        font-size: 25px;
-        line-height: 29px;
+      .sheet-table th,
+      .sheet-table td {
+        padding: 10px 12px;
       }
     }
 
-    /* ============================================================
-       SECTION 2: PROOF (Perjalanan Juan Richie — Directly after Hero)
-       ============================================================ */
-    .proof-grid {
-      row-gap: 12px;
+    /* Chart Panel */
+    .sheet-chart-panel {
+      padding: 14px 16px 12px;
+      background: #ffffff;
+    }
+
+    @media (min-width: 900px) {
+      .sheet-chart-panel {
+        border-left: 1px solid #ece7df;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 14px 18px 12px;
+      }
+    }
+
+    .sheet-chart-head {
+      display: flex;
       align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .sheet-chart-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .sheet-chart-delta {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--sage);
+      background: var(--sage-bg);
+      padding: 2px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .sheet-chart-svg {
+      width: 100%;
+      max-height: 148px;
+      height: auto;
+      display: block;
+    }
+
+    .sheet-caption {
+      margin-top: 8px;
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: var(--ink-muted);
+    }
+
+    .sheet-caption strong {
+      color: var(--ink-secondary);
+      font-weight: 600;
+    }
+
+    /* Section 3: Book Previews + 6 Flat Takeaways */
+    .peek-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .peek-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+      padding-bottom: 4px;
+    }
+
+    @media (min-width: 768px) {
+      .peek-controls {
+        display: none;
+      }
+    }
+
+    .peek-counter {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+    }
+
+    .peek-dots {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .peek-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--border-strong);
+      transition: background-color 0.15s ease, width 0.15s ease;
+    }
+
+    .peek-dot.is-active {
+      width: 16px;
+      border-radius: 999px;
+      background: var(--ink);
+    }
+
+    /* Swipe strip on mobile, 3-col grid on desktop */
+    .peek-strip {
+      margin-top: 20px;
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-left: var(--gutter);
+      margin-inline: calc(var(--gutter) * -1);
+      padding-inline: var(--gutter);
+      padding-bottom: 4px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .peek-strip::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .peek-strip {
+        margin-top: 28px;
+        margin-inline: 0;
+        padding-inline: 0;
+        padding-bottom: 0;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        overflow: visible;
+      }
+    }
+
+    .peek-item {
+      flex: 0 0 296px;
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      text-align: left;
+    }
+
+    @media (min-width: 768px) {
+      .peek-item {
+        flex: none;
+      }
+    }
+
+    .peek-frame {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 4.4;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: #f5f1ec;
+      box-shadow: 0 8px 22px rgba(29, 25, 22, 0.07);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .peek-frame:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(29, 25, 22, 0.11);
+    }
+
+    .peek-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    /* Clean paper gradient fade on teaser pages (NO Gaussian censor blur, NO pill) */
+    .peek-frame--teaser::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 30%;
+      pointer-events: none;
+      background: linear-gradient(
+        180deg,
+        rgba(245, 241, 236, 0) 0%,
+        rgba(245, 241, 236, 0.72) 65%,
+        rgba(245, 241, 236, 0.98) 100%
+      );
+    }
+
+    .peek-meta {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .peek-meta-title {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .peek-meta-pg {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    /* Flat 6 Key Takeaways Directly on Section Background */
+    .learn-grid {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px 14px;
+    }
+
+    @media (min-width: 768px) {
+      .learn-grid {
+        margin-top: 40px;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px 32px;
+      }
+    }
+
+    .learn-item {
+      border-top: 1px solid var(--border-strong);
+      padding-top: 12px;
+    }
+
+    .learn-num {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .learn-item h3 {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.28;
+    }
+
+    @media (min-width: 768px) {
+      .learn-item h3 {
+        font-size: 15px;
+      }
+    }
+
+    .learn-item p {
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--ink-secondary);
+      margin-top: 4px;
+    }
+
+    /* Section 4: About Juan Richie (Unaltered Photos, Zero Stickers) */
+    .juan-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 900px) {
+      .juan-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 56px;
+        align-items: start;
+      }
     }
 
     .ba-pair {
       display: grid;
-      grid-template-columns: minmax(0, 16fr) minmax(0, 15fr);
+      grid-template-columns: 1fr 1fr;
       gap: 12px;
-      align-items: start;
     }
 
     .ba-figure {
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      min-width: 0;
+      gap: 8px;
     }
 
     .ba-photo {
-      border-radius: var(--radius-md);
+      aspect-ratio: 3 / 4;
+      border-radius: var(--radius-sm);
       overflow: hidden;
-      background: var(--bg-hero);
+      background: var(--bg-warm);
       border: 1px solid var(--border);
     }
 
     .ba-photo img {
       width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .ba-cap {
-      font-size: 13px;
-      line-height: 18px;
-      font-weight: 600;
-      color: var(--ink);
-    }
-
-    .proof-text {
-      font-size: 15px;
-      line-height: 22px;
-      font-weight: 500;
-      color: var(--ink-secondary);
-      max-width: 540px;
-    }
-
-    @media (min-width: 900px) {
-      .proof-grid {
-        row-gap: 0;
-      }
-
-      .ba-pair {
-        grid-column: 1 / 6;
-        grid-row: 1 / 3;
-      }
-
-      .proof-title {
-        grid-column: 6 / 13;
-        grid-row: 1;
-        align-self: end;
-      }
-
-      .proof-text {
-        grid-column: 6 / 13;
-        grid-row: 2;
-        align-self: start;
-        margin-top: 12px;
-      }
-    }
-
-    /* ============================================================
-       SECTION 3: ISI PAKET (3 Flat Rows with 1px Dividers)
-       ============================================================ */
-    .pkg-grid {
-      row-gap: 12px;
-      align-items: start;
-    }
-
-    @media (min-width: 900px) {
-      .pkg-head {
-        grid-column: 1 / 6;
-      }
-      .pkg-list {
-        grid-column: 6 / 13;
-      }
-    }
-
-    .pkg-list {
-      list-style: none;
-      border-top: 1px solid var(--border-strong);
-    }
-
-    .pkg-row {
-      min-height: 44px;
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border-strong);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .pkg-row-body {
-      min-width: 0;
-    }
-
-    .pkg-row-title {
-      font-size: 15px;
-      line-height: 22px;
-      font-weight: 700;
-      color: var(--ink);
-    }
-
-    .pkg-row-desc {
-      font-size: 13px;
-      line-height: 18px;
-      font-weight: 500;
-      color: var(--ink-secondary);
-      margin-top: 1px;
-    }
-
-    .pkg-sample-btn {
-      flex-shrink: 0;
-      min-height: 44px;
-      padding: 0 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border-strong);
-      font-size: 13px;
-      line-height: 18px;
-      font-weight: 700;
-      color: var(--ink);
-      background: transparent;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      white-space: nowrap;
-      transition: border-color 0.15s ease, background-color 0.15s ease;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .pkg-sample-btn:hover {
-      border-color: var(--ink);
-      background: var(--bg-hero);
-    }
-
-    /* ============================================================
-       SECTION 4: INTIP ISI BUKU (2 Visible 4:3 Detail Crops Grid)
-       ============================================================ */
-    .peek-grid-wrap {
-      row-gap: 12px;
-      align-items: start;
-    }
-
-    .peek-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    @media (min-width: 900px) {
-      .peek-head {
-        grid-column: 1 / 6;
-        flex-direction: column;
-        align-items: flex-start;
-        justify-content: flex-start;
-        gap: 8px;
-      }
-      .peek-thumbs {
-        grid-column: 6 / 13;
-      }
-    }
-
-    .peek-toc-btn {
-      min-height: 44px;
-      padding: 0 4px;
-      margin: -10px -4px;
-      font-size: 13px;
-      line-height: 18px;
-      font-weight: 700;
-      color: var(--ink);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      text-decoration-color: var(--border-strong);
-      display: inline-flex;
-      align-items: center;
-      flex-shrink: 0;
-      transition: text-decoration-color 0.15s ease;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .peek-toc-btn:hover {
-      text-decoration-color: var(--ink);
-    }
-
-    @media (min-width: 900px) {
-      .peek-toc-btn {
-        margin: 0 -4px;
-      }
-    }
-
-    .peek-thumbs {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    @media (min-width: 900px) {
-      .peek-thumbs {
-        gap: 20px;
-      }
-    }
-
-    .peek-card {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      text-align: left;
-      min-width: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    .peek-thumb {
-      display: block;
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      border: 1px solid var(--border-strong);
-      background: #f5f1ec;
-      transition: transform 0.15s ease, border-color 0.15s ease;
-    }
-
-    .peek-card:hover .peek-thumb {
-      transform: translateY(-2px);
-      border-color: var(--ink);
-    }
-
-    .peek-thumb img {
-      width: 100%;
       height: 100%;
       object-fit: cover;
-    }
-
-    .peek-thumb--lifts img {
-      object-position: center 8%;
-    }
-
-    .peek-thumb--cutbulk img {
       object-position: center 12%;
     }
 
-    .peek-caption {
+    .ba-caption {
       display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 6px;
+      flex-direction: column;
+      gap: 1px;
     }
 
-    .peek-cap-title {
-      font-size: 13px;
-      line-height: 18px;
+    .ba-caption strong {
+      font-family: var(--font-display);
+      font-size: 13.5px;
       font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    .ba-caption span {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      line-height: 1.35;
+    }
+
+    .juan-bio {
+      margin-top: 12px;
+      font-size: 15px;
+      line-height: 1.58;
+      color: var(--ink-secondary);
+    }
+
+    .juan-stats {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+      gap: 12px;
+    }
+
+    .juan-stat {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .juan-stat + .juan-stat {
+      border-left: 1px solid var(--border);
+      padding-left: 12px;
+    }
+
+    .juan-stat-val {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    @media (min-width: 768px) {
+      .juan-stat-val {
+        font-size: 24px;
+      }
+    }
+
+    .juan-stat-lbl {
+      font-size: 12px;
+      color: var(--ink-secondary);
+      line-height: 1.35;
+    }
+
+    .juan-quote {
+      margin-top: 20px;
+      border-left: 2px solid var(--ink);
+      padding-left: 16px;
+      font-size: 14.5px;
+      line-height: 1.55;
       color: var(--ink);
     }
 
-    .peek-cap-pg {
-      font-size: 13px;
-      line-height: 18px;
-      font-weight: 500;
-      color: var(--ink-secondary);
-      flex-shrink: 0;
+    .juan-quote cite {
+      display: block;
+      margin-top: 6px;
+      font-style: normal;
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
     }
 
-    /* ============================================================
-       SECTION 5: TANYA JAWAB (3 Compact Rows, 46-48px Min Height)
-       ============================================================ */
+    /* Section 5: FAQ (Clean Hairline Dividers) */
     .faq-grid {
-      row-gap: 12px;
-      align-items: start;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
     }
 
     @media (min-width: 900px) {
-      .faq-head {
-        grid-column: 1 / 6;
+      .faq-grid {
+        grid-template-columns: 0.72fr 1.28fr;
+        gap: 56px;
+        align-items: start;
       }
-      .faq-list {
-        grid-column: 6 / 13;
-      }
+    }
+
+    .faq-wa {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .faq-wa-link {
+      font-weight: 600;
+      color: var(--accent);
+      border-bottom: 1px solid rgba(164, 66, 41, 0.45);
+      padding-bottom: 1px;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .faq-wa-link:hover {
+      color: var(--accent-hover);
+      border-color: var(--accent-hover);
     }
 
     .faq-list {
-      border-top: 1px solid var(--border-strong);
+      border-top: 1px solid var(--border);
     }
 
     .faq-item {
-      border-bottom: 1px solid var(--border-strong);
+      border-bottom: 1px solid var(--border);
     }
 
     .faq-item summary {
       list-style: none;
       cursor: pointer;
-      min-height: 48px;
-      padding: 12px 0;
-      font-size: 15px;
-      line-height: 22px;
+      padding: 16px 0;
+      font-family: var(--font-display);
+      font-size: 15.5px;
       font-weight: 700;
+      line-height: 1.35;
       color: var(--ink);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 16px;
       -webkit-tap-highlight-color: transparent;
     }
 
@@ -1099,8 +1635,8 @@
     }
 
     .faq-icon {
-      width: 16px;
-      height: 16px;
+      width: 18px;
+      height: 18px;
       flex-shrink: 0;
       position: relative;
       transition: transform 0.18s ease;
@@ -1118,13 +1654,13 @@
     }
 
     .faq-icon::before {
-      width: 13px;
+      width: 14px;
       height: 1.6px;
     }
 
     .faq-icon::after {
       width: 1.6px;
-      height: 13px;
+      height: 14px;
     }
 
     .faq-item[open] .faq-icon {
@@ -1132,181 +1668,241 @@
     }
 
     .faq-answer {
-      padding: 0 24px 14px 0;
-      font-size: 14px;
-      line-height: 21px;
-      font-weight: 500;
+      padding: 0 28px 18px 0;
+      font-size: 14.5px;
+      line-height: 1.58;
       color: var(--ink-secondary);
     }
 
-    /* ============================================================
-       SECTION 6: COMPACT FINAL OFFER + FOOTER (Dark #1D1916 Band)
-       ============================================================ */
+    /* Section 6: Unified Dark Closing Offer + Compact Footer (No Void Below) */
     .closing-band {
       background: var(--bg-dark);
       color: var(--ink-on-dark);
     }
 
     .final-offer {
-      padding: 28px 0 24px;
+      padding: 40px 0 36px;
     }
 
-    @media (min-width: 900px) {
+    @media (min-width: 768px) {
       .final-offer {
-        padding: 40px 0;
+        padding: 56px 0 48px;
       }
     }
 
-    .final-grid {
-      row-gap: 14px;
-      align-items: center;
+    .final-offer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
     }
 
-    @media (min-width: 900px) {
-      .final-copy {
-        grid-column: 1 / 8;
-      }
-      .final-cta-col {
-        grid-column: 8 / 13;
-        justify-self: end;
-      }
-      .final-cta-col .btn-primary {
-        width: auto;
-        min-width: 240px;
+    @media (min-width: 768px) {
+      .final-offer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
       }
     }
 
     .final-price {
-      font-size: 28px;
-      line-height: 31px;
+      font-family: var(--font-display);
+      font-size: 32px;
       font-weight: 800;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
       color: var(--ink-on-dark);
     }
 
-    @media (min-width: 900px) {
+    @media (min-width: 768px) {
       .final-price {
-        font-size: 32px;
-        line-height: 36px;
+        font-size: 40px;
       }
     }
 
-    .final-delivery {
-      margin-top: 6px;
-      font-size: 13px;
-      line-height: 18px;
+    .final-summary {
+      margin-top: 8px;
+      font-size: 15px;
       font-weight: 500;
       color: var(--ink-on-dark-soft);
+      line-height: 1.45;
     }
 
-    /* Footer: 16px vertical padding + exact 60px mobile dock reserve below 900px */
-    .site-footer {
-      border-top: 1px solid var(--bg-dark-border);
-      padding: 16px 0 calc(var(--dock-h) + env(safe-area-inset-bottom, 0px));
+    .final-flow {
+      margin-top: 4px;
+      font-size: 13.5px;
+      color: var(--ink-on-dark-muted);
+      line-height: 1.45;
     }
 
-    @media (min-width: 900px) {
-      .site-footer {
-        padding: 16px 0;
+    .final-cta-col {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    @media (min-width: 768px) {
+      .final-cta-col {
+        align-items: flex-end;
+        flex-shrink: 0;
+      }
+
+      .final-cta-col .btn-primary {
+        min-width: 240px;
       }
     }
 
-    .footer-row {
+    .final-pay-note {
+      font-size: 12.5px;
+      color: var(--ink-on-dark-muted);
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .final-pay-note {
+        text-align: right;
+      }
+    }
+
+    /* Compact Footer inside Dark Band */
+    .site-footer {
+      border-top: 1px solid var(--bg-dark-border);
+      padding: 24px 0 calc(28px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .footer-top {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-top {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .footer-brand strong {
+      font-family: var(--font-display);
       font-size: 13px;
-      line-height: 18px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-on-dark);
+    }
+
+    .footer-brand span {
+      font-size: 13px;
+      color: var(--ink-on-dark-muted);
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 13px;
       color: var(--ink-on-dark-soft);
     }
 
-    .footer-wa {
-      min-height: 44px;
-      display: inline-flex;
-      align-items: center;
-      margin: -12px 0;
-      font-weight: 600;
-      color: var(--ink-on-dark);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      text-decoration-color: rgba(248, 245, 240, 0.45);
-      transition: text-decoration-color 0.15s ease;
+    .footer-nav a:hover {
+      color: #ffffff;
     }
 
-    .footer-wa:hover {
-      text-decoration-color: var(--ink-on-dark);
+    .footer-legal {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--bg-dark-border);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 12px;
+      color: var(--ink-on-dark-muted);
     }
 
-    .footer-wa:focus-visible {
-      outline-color: var(--ink-on-dark);
+    @media (min-width: 768px) {
+      .footer-legal {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
     }
 
-    /* ============================================================
-       STICKY MOBILE BUY DOCK (Single Breakpoint: < 900px Only)
-       60px + safe-area inset, 16px price + 44px Beli sekarang
-       ============================================================ */
+    /* Docked Mobile Sticky Buy Bar (Hidden at Top & Near Final Offer/Footer) */
     .mobile-dock {
       position: fixed;
       left: 0;
       right: 0;
       bottom: 0;
       z-index: 70;
-      min-height: calc(var(--dock-h) + env(safe-area-inset-bottom, 0px));
-      background: rgba(248, 245, 240, 0.97);
+      background: rgba(248, 245, 240, 0.96);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border-top: 1px solid var(--border);
-      padding: 8px var(--gutter) calc(8px + env(safe-area-inset-bottom, 0px));
+      padding: 8px 20px calc(8px + env(safe-area-inset-bottom, 0px));
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
       transform: translateY(105%);
       opacity: 0;
-      visibility: hidden;
       pointer-events: none;
-      transition: transform 0.2s ease, opacity 0.18s ease, visibility 0.18s ease;
+      transition: transform 0.22s ease, opacity 0.2s ease;
     }
 
     .mobile-dock.is-visible {
       transform: translateY(0);
       opacity: 1;
-      visibility: visible;
       pointer-events: auto;
     }
 
-    @media (min-width: 900px) {
+    @media (min-width: 768px) {
       .mobile-dock {
         display: none;
       }
     }
 
+    .dock-price-wrap {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
     .dock-price {
-      font-size: 16px;
-      line-height: 20px;
+      font-family: var(--font-display);
+      font-size: 17px;
       font-weight: 800;
-      letter-spacing: -0.02em;
+      line-height: 1.1;
       color: var(--ink);
+    }
+
+    .dock-sub {
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      line-height: 1.3;
     }
 
     .dock-btn {
       height: 44px;
       padding: 0 20px;
-      font-size: 14px;
-      border-radius: var(--radius-btn);
+      font-size: 14.5px;
+      border-radius: var(--radius-sm);
       flex-shrink: 0;
     }
 
-    /* ============================================================
-       MODALS: QUIET BUY REMINDER SHEET, CHECKOUT-SOON, PREVIEW VIEWER
-       ============================================================ */
+    /* Bottom Sheet (Checkout Soon) & Page Preview Lightbox */
     .modal-backdrop {
       position: fixed;
       inset: 0;
       z-index: 120;
-      background: rgba(29, 25, 22, 0.44);
+      background: rgba(29, 25, 22, 0.54);
       display: flex;
       align-items: flex-end;
       justify-content: center;
@@ -1316,17 +1912,9 @@
       transition: opacity 0.18s ease, visibility 0.18s ease;
     }
 
-    .modal-backdrop--light {
-      background: rgba(29, 25, 22, 0.22);
-    }
-
     @media (min-width: 640px) {
       .modal-backdrop {
         align-items: center;
-        padding: 20px;
-      }
-      .modal-backdrop--sheet {
-        align-items: flex-end;
         padding: 20px;
       }
     }
@@ -1339,31 +1927,26 @@
 
     .bottom-sheet {
       width: 100%;
-      max-width: 420px;
+      max-width: 440px;
       background: var(--bg);
       border: 1px solid var(--border-strong);
-      border-radius: 18px 18px 0 0;
-      padding: 10px 20px calc(16px + env(safe-area-inset-bottom, 0px));
-      box-shadow: 0 -8px 28px rgba(29, 25, 22, 0.14);
+      border-radius: 20px 20px 0 0;
+      padding: 10px 20px calc(22px + env(safe-area-inset-bottom, 0px));
+      box-shadow: 0 -10px 32px rgba(29, 25, 22, 0.2);
       transform: translateY(20px);
       transition: transform 0.2s ease;
-      touch-action: pan-x;
-    }
-
-    .bottom-sheet.is-swiping {
-      transition: none;
     }
 
     @media (min-width: 640px) {
       .bottom-sheet {
-        border-radius: 16px;
-        padding: 18px 20px 16px;
-        transform: translateY(10px);
+        border-radius: 18px;
+        padding: 24px;
+        transform: translateY(8px) scale(0.98);
       }
     }
 
     .modal-backdrop.is-open .bottom-sheet {
-      transform: translateY(0);
+      transform: translateY(0) scale(1);
     }
 
     .sheet-handle {
@@ -1371,7 +1954,7 @@
       height: 4px;
       border-radius: 999px;
       background: var(--border-strong);
-      margin: 0 auto 10px;
+      margin: 0 auto 14px;
     }
 
     @media (min-width: 640px) {
@@ -1382,98 +1965,64 @@
 
     .sheet-head {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 12px;
     }
 
     .sheet-title {
-      font-size: 16px;
-      line-height: 22px;
-      font-weight: 700;
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
       color: var(--ink);
+      line-height: 1.2;
     }
 
     .modal-close {
-      width: 44px;
-      height: 44px;
-      margin: -8px -8px -8px 0;
-      border-radius: 10px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--bg-warm);
       color: var(--ink);
-      font-size: 22px;
+      font-size: 20px;
       line-height: 1;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      -webkit-tap-highlight-color: transparent;
     }
 
     .modal-close:hover {
-      background: var(--bg-hero);
+      background: var(--border);
     }
 
-    /* Quiet Reminder Buy Sheet (~200px + safe-area) */
-    .reminder-price {
-      margin-top: 2px;
-      font-size: 24px;
-      line-height: 28px;
-      font-weight: 800;
-      letter-spacing: -0.025em;
-      color: var(--ink);
-    }
-
-    .reminder-actions {
-      margin-top: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .reminder-buy {
-      height: 48px;
-    }
-
-    .reminder-later {
-      width: 100%;
-      height: 44px;
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--ink-secondary);
-      border-radius: 8px;
-    }
-
-    .reminder-later:hover {
-      color: var(--ink);
-    }
-
-    /* Checkout-Soon Sheet */
     .sheet-text {
       margin-top: 8px;
       font-size: 14px;
-      line-height: 21px;
       color: var(--ink-secondary);
+      line-height: 1.55;
     }
 
     .sheet-actions {
-      margin-top: 14px;
+      margin-top: 18px;
       display: flex;
       flex-direction: column;
       gap: 8px;
     }
 
-    /* Preview Lightbox (Book Full Pages with Zoom + Contents + Excel Sample) */
+    /* Preview Lightbox */
     .lightbox-dialog {
       width: 100%;
-      max-width: 580px;
-      max-height: 92vh;
+      max-width: 560px;
+      max-height: 90vh;
       background: var(--bg);
       border: 1px solid var(--border-strong);
       border-radius: 18px 18px 0 0;
-      padding: 14px 20px calc(16px + env(safe-area-inset-bottom, 0px));
+      padding: 16px 20px calc(20px + env(safe-area-inset-bottom, 0px));
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 12px;
       transform: translateY(16px);
       transition: transform 0.2s ease;
     }
@@ -1481,7 +2030,7 @@
     @media (min-width: 640px) {
       .lightbox-dialog {
         border-radius: 16px;
-        padding: 18px 20px 18px;
+        padding: 18px 20px 20px;
         transform: translateY(8px) scale(0.98);
       }
     }
@@ -1494,271 +2043,106 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      gap: 12px;
     }
 
     .lightbox-title {
+      font-family: var(--font-display);
       font-size: 15px;
-      line-height: 20px;
       font-weight: 700;
       color: var(--ink);
-    }
-
-    .lightbox-controls {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      flex-shrink: 0;
-    }
-
-    .lightbox-zoom-btn {
-      min-height: 44px;
-      padding: 0 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border-strong);
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--ink);
-      background: transparent;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .lightbox-zoom-btn:hover {
-      border-color: var(--ink);
-      background: var(--bg-hero);
-    }
-
-    .lightbox-tabs {
-      display: flex;
-      gap: 6px;
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-
-    .lightbox-tabs::-webkit-scrollbar {
-      display: none;
-    }
-
-    .lightbox-tab {
-      min-height: 40px;
-      padding: 0 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: transparent;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--ink-secondary);
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .lightbox-tab.is-active {
-      background: var(--ink);
-      border-color: var(--ink);
-      color: #ffffff;
     }
 
     .lightbox-stage {
       position: relative;
       border-radius: 10px;
-      overflow: auto;
-      -webkit-overflow-scrolling: touch;
+      overflow: hidden;
       border: 1px solid var(--border);
       background: #f5f1ec;
-      max-height: 62vh;
+      aspect-ratio: 4 / 4.4;
+      max-height: 72vh;
+      margin-inline: auto;
       width: 100%;
+    }
+
+    .lightbox-stage.is-full {
+      aspect-ratio: auto;
+      overflow-y: auto;
     }
 
     .lightbox-stage img {
       width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .lightbox-stage.is-full img {
       height: auto;
-      display: block;
-      cursor: zoom-in;
-      transition: width 0.18s ease;
+      object-fit: contain;
     }
 
-    .lightbox-stage.is-zoomed img {
-      width: 175%;
-      max-width: none;
-      cursor: zoom-out;
-    }
-
-    /* Readable HTML/CSS Excel Sample Preview inside Lightbox */
-    .excel-panel {
-      display: none;
-      background: #ffffff;
-      border-radius: 10px;
-      border: 1px solid var(--border-strong);
-      overflow: hidden;
-    }
-
-    .excel-panel.is-active {
-      display: block;
-    }
-
-    .excel-bar {
-      background: var(--bg-hero);
-      border-bottom: 1px solid var(--border);
-      padding: 10px 14px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 13px;
-      line-height: 18px;
-    }
-
-    .excel-file {
-      font-weight: 700;
-      color: var(--ink);
-    }
-
-    .excel-tag {
-      font-weight: 600;
-      color: var(--ink-secondary);
-    }
-
-    .excel-scroll {
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    .excel-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13px;
-      line-height: 18px;
-    }
-
-    .excel-table th,
-    .excel-table td {
-      padding: 9px 10px;
-      text-align: left;
-      border-bottom: 1px solid var(--border);
-      white-space: nowrap;
-    }
-
-    .excel-table th {
-      background: #faf7f2;
-      font-weight: 700;
-      color: var(--ink-secondary);
-      font-size: 12px;
-      letter-spacing: 0.02em;
-    }
-
-    .excel-table td {
-      color: var(--ink);
-      font-weight: 500;
-    }
-
-    .excel-table td.num,
-    .excel-table th.num {
-      text-align: right;
-    }
-
-    .excel-table td.strong {
-      font-weight: 700;
-    }
-
-    .excel-table tbody tr:last-child td {
-      border-bottom: none;
-    }
-
-    .excel-chart-row {
-      padding: 10px 14px 12px;
-      border-top: 1px solid var(--border);
-      background: #faf7f2;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .excel-chart-label {
-      font-size: 13px;
-      line-height: 18px;
-      font-weight: 600;
-      color: var(--ink-secondary);
-    }
-
-    .excel-chart-svg {
-      width: 120px;
-      height: 30px;
-      flex-shrink: 0;
-    }
-
-    .lightbox-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-top: 2px;
+    .lightbox-stage.is-teaser::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 26%;
+      pointer-events: none;
+      background: linear-gradient(
+        180deg,
+        rgba(245, 241, 236, 0) 0%,
+        rgba(245, 241, 236, 0.78) 68%,
+        rgba(245, 241, 236, 0.99) 100%
+      );
     }
 
     .lightbox-note {
-      font-size: 13px;
-      line-height: 18px;
-      color: var(--ink-secondary);
-    }
-
-    .lightbox-buy {
-      height: 44px;
-      padding: 0 18px;
-      font-size: 14px;
-      flex-shrink: 0;
-    }
-
-    /* Respect prefers-reduced-motion */
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-      *, *::before, *::after {
-        transition-duration: 0.01ms !important;
-        animation-duration: 0.01ms !important;
-      }
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      text-align: center;
     }
   </style>
 </head>
 <body>
 
-  <!-- Minimal Header: Logo + ID/EN Toggle Only (+ Desktop Buy CTA >= 900px after scroll) -->
-  <header class="site-header" id="siteHeader">
+  <!-- Clean Sticky Header -->
+  <header class="site-header">
     <div class="container header-inner">
-      <span class="brand">COACH JUAN</span>
+      <a href="#top" class="brand">COACH JUAN</a>
+
+      <nav class="header-nav" aria-label="Navigasi halaman">
+        <a href="#isi-paket" data-i18n="nav_get">Isi Paket</a>
+        <a href="#cuplikan" data-i18n="nav_peek">Cuplikan</a>
+        <a href="#tentang-juan" data-i18n="nav_juan">Tentang Juan</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
 
       <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Pilih bahasa">
+          <button type="button" class="lang-btn is-active" data-lang="id">ID</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
         <a
           href="#checkout"
           id="headerCta"
           class="btn btn-primary header-cta"
           data-checkout-btn
           data-i18n="header_cta"
-          tabindex="-1"
-          aria-hidden="true"
         >Beli — Rp 249.000</a>
-        <div class="lang-toggle" role="group" aria-label="Pilih bahasa">
-          <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">
-            <span class="lang-btn-pill">ID</span>
-          </button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">
-            <span class="lang-btn-pill">EN</span>
-          </button>
-        </div>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="top">
 
-    <!-- SECTION 1: HERO (First screen sells alone) -->
+    <!-- Section 1: Hero (Fits Cleanly Inside 390x760 Phone Viewport) -->
     <section class="hero">
       <div class="container">
-        <div class="grid-12 hero-grid">
+        <div class="hero-grid">
 
-          <!-- Sharp 3D CSS Book (Static -8deg rest, drag & keyboard on demand) -->
+          <!-- Interactive Sharp 3D Book -->
           <div class="book-stage">
             <div
               class="book-scene"
@@ -1772,10 +2156,6 @@
                   <img
                     src="assets/book/cover.jpg"
                     alt="Sampul buku Blueprint Membangun Tubuh Impianmu oleh Juan Richie"
-                    width="1000"
-                    height="1414"
-                    fetchpriority="high"
-                    decoding="async"
                     draggable="false"
                   />
                 </div>
@@ -1784,7 +2164,7 @@
                   <div class="book-back-inner">
                     <div class="book-back-top">FOUNDATIONAL FITNESS BLUEPRINT</div>
                     <p class="book-back-blurb" data-i18n="book_back_blurb">
-                      Panduan latihan, nutrisi, dan pemulihan berbasis riset — ditulis ringkas agar langsung bisa dipakai.
+                      Kerangka latihan, nutrisi, dan pemulihan berbasis riset — ditulis sederhana agar langsung bisa dipakai.
                     </p>
                     <div class="book-back-meta" data-i18n="book_back_meta">50+ HALAMAN · JUAN RICHIE</div>
                   </div>
@@ -1803,20 +2183,18 @@
             </div>
 
             <div class="book-contact-shadow" aria-hidden="true"></div>
+            <span class="book-hint-desktop" data-i18n="drag_hint">Geser untuk memutar</span>
           </div>
 
-          <!-- Hero Offer Copy (Starts on Column 6 on Desktop) -->
+          <!-- Offer, Price, Buy CTA, Payment Line -->
           <div class="hero-copy">
+            <span class="eyebrow hero-eyebrow" data-i18n="hero_eyebrow">Panduan Latihan &amp; Nutrisi · Juan Richie</span>
+
             <h1 class="hero-title" data-i18n="hero_h1">Blueprint Membangun Tubuh Impianmu</h1>
 
             <p class="hero-sub" data-i18n="hero_sub">
-              Panduan latihan dan nutrisi dari Juan Richie.
+              Ebook 50+ hal (PDF ID + EN) · Bonus Excel pelacak
             </p>
-
-            <div class="hero-includes">
-              <p data-i18n="hero_inc_1">PDF Indonesia &amp; Inggris · Bonus Excel</p>
-              <p data-i18n="hero_inc_2">Jadwal latihan 3 atau 4 hari</p>
-            </div>
 
             <div class="hero-price-row">
               <span class="hero-price">Rp 249.000</span>
@@ -1829,13 +2207,19 @@
                 id="heroBuyBtn"
                 class="btn btn-primary btn-full"
                 data-checkout-btn
-                data-i18n="cta_buy"
-              >Beli sekarang</a>
+              >
+                <span data-i18n="cta_buy">Beli sekarang</span>
+                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+              <a href="#cuplikan" class="hero-peek-link" data-i18n="hero_peek">Intip isi buku</a>
             </div>
 
-            <div class="hero-pay">
-              <p class="hero-pay-line hero-pay-line--strong" data-i18n="pay_methods">QRIS · E-wallet · Transfer bank</p>
-              <p class="hero-pay-line" data-i18n="pay_delivery">Unduh langsung setelah bayar</p>
+            <div class="hero-pay-info">
+              <p class="hero-pay-methods" data-i18n="pay_methods">QRIS · E-wallet · Transfer bank · Kartu</p>
+              <p class="hero-pay-delivery" data-i18n="pay_delivery">Link unduhan PDF + Excel langsung muncul setelah bayar</p>
             </div>
           </div>
 
@@ -1843,192 +2227,404 @@
       </div>
     </section>
 
-    <!-- SECTION 2: PROOF (Directly after Hero — Unaltered Uncropped Photos at Equal Height) -->
-    <section class="section section--first" id="perjalanan">
+    <!-- Section 2: Isi Paket + Compact Legible Excel Preview -->
+    <section class="section" id="isi-paket">
       <div class="container">
-        <div class="grid-12 proof-grid">
-          <h2 class="section-title proof-title" data-i18n="proof_h2">Perjalanan Juan Richie</h2>
+        <span class="eyebrow" data-i18n="get_eyebrow">Isi Paket</span>
+        <h2 class="section-title" data-i18n="get_h2">Semua dalam satu paket</h2>
+        <p class="section-sub" data-i18n="get_sub">
+          Panduan lengkap latihan, makan, dan evaluasi progres — satu kali bayar untuk semua file.
+        </p>
 
-          <div class="ba-pair">
-            <figure class="ba-figure">
-              <div class="ba-photo">
-                <img
-                  src="assets/images/ba-before.jpg"
-                  alt="Juan Richie usia 14 tahun, berat 42 kg, tinggi 178 cm"
-                  width="800"
-                  height="1000"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <figcaption class="ba-cap">
-                <span data-i18n="ba_before">Usia 14 · 42 kg · 178 cm</span>
-              </figcaption>
-            </figure>
-
-            <figure class="ba-figure">
-              <div class="ba-photo">
-                <img
-                  src="assets/images/after-gym.jpg"
-                  alt="Juan Richie sekarang, berat 86 kg, tinggi 190 cm"
-                  width="750"
-                  height="1000"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <figcaption class="ba-cap">
-                <span data-i18n="ba_after">Sekarang · 86 kg · 190 cm</span>
-              </figcaption>
-            </figure>
+        <div class="bundle-list">
+          <div class="bundle-row">
+            <div class="bundle-row-head">
+              <h3 data-i18n="b1_t">Ebook Bahasa Indonesia</h3>
+              <span class="bundle-tag" data-i18n="b1_tag">50+ Halaman</span>
+            </div>
+            <p data-i18n="b1_d">Panduan bergambar berbasis ~55 studi tentang latihan, nutrisi, dan pemulihan.</p>
           </div>
 
-          <p class="proof-text" data-i18n="proof_text">
-            Mulai dari 42 kg di usia 14, Juan mempelajari ilmu latihan dan nutrisi lalu menerapkannya sendiri hingga 86 kg secara natural.
+          <div class="bundle-row">
+            <div class="bundle-row-head">
+              <h3 data-i18n="b2_t">Edisi Bahasa Inggris</h3>
+              <span class="bundle-tag" data-i18n="b2_tag">Termasuk Gratis</span>
+            </div>
+            <p data-i18n="b2_d">PDF versi bahasa Inggris lengkap ikut dalam link unduhan yang sama.</p>
+          </div>
+
+          <div class="bundle-row">
+            <div class="bundle-row-head">
+              <h3 data-i18n="b3_t">Jadwal Contoh 3 &amp; 4 Hari</h3>
+              <span class="bundle-tag" data-i18n="b3_tag">Program</span>
+            </div>
+            <p data-i18n="b3_d">Program mingguan siap pakai lengkap dengan set, repetisi, dan istirahat.</p>
+          </div>
+
+          <div class="bundle-row">
+            <div class="bundle-row-head">
+              <h3 data-i18n="b4_t">Daftar Gerakan &amp; Checklist</h3>
+              <span class="bundle-tag" data-i18n="b4_tag">Checklist</span>
+            </div>
+            <p data-i18n="b4_d">Ilustrasi 6 gerakan utama, opsi dumbel, dan checklist evaluasi tiap minggu.</p>
+          </div>
+        </div>
+
+        <!-- Compact Legible HTML/CSS Excel Tracker Preview -->
+        <div class="tracker-block">
+          <div class="tracker-top">
+            <div>
+              <div class="tracker-heading-row">
+                <h3 data-i18n="sheet_h3">Excel pelacak progres</h3>
+                <span class="tracker-free-label" data-i18n="sheet_free">Bonus gratis</span>
+              </div>
+              <p class="tracker-desc" data-i18n="sheet_desc">
+                Catat timbangan harian untuk rata-rata mingguan otomatis, lingkar pinggang, langkah, dan beban terbaik 6 gerakan utama.
+              </p>
+            </div>
+          </div>
+
+          <div class="sheet-window" role="region" aria-label="Pratinjau lembar Excel pelacak progres">
+            <div class="sheet-bar">
+              <div class="sheet-file">
+                <span class="sheet-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                <span>Blueprint_Tracker.xlsx</span>
+              </div>
+
+              <div class="sheet-switch" role="tablist" aria-label="Tampilan pelacak">
+                <button type="button" class="sheet-switch-btn is-active" role="tab" aria-selected="true" data-sheet-tab="table" data-i18n="tab_table">Tabel</button>
+                <button type="button" class="sheet-switch-btn" role="tab" aria-selected="false" data-sheet-tab="chart" data-i18n="tab_chart">Grafik</button>
+              </div>
+            </div>
+
+            <div class="sheet-content">
+              <div class="sheet-panel is-active" data-sheet-panel="table">
+                <table class="sheet-table">
+                  <thead>
+                    <tr>
+                      <th class="col-left" data-i18n="col_wk">Minggu</th>
+                      <th data-i18n="col_avg">Rata-rata</th>
+                      <th data-i18n="col_waist">Pinggang</th>
+                      <th class="col-desktop" data-i18n="col_steps">Langkah</th>
+                      <th data-i18n="col_squat">Squat</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="col-left" data-i18n="wk1">Minggu 1</td>
+                      <td class="cell-avg">72,4 kg</td>
+                      <td>83,0 cm</td>
+                      <td class="col-desktop">8.400</td>
+                      <td class="cell-lift">80 × 6</td>
+                    </tr>
+                    <tr>
+                      <td class="col-left" data-i18n="wk2">Minggu 2</td>
+                      <td class="cell-avg">72,0 kg</td>
+                      <td>82,5 cm</td>
+                      <td class="col-desktop">9.100</td>
+                      <td class="cell-lift">82,5 × 6</td>
+                    </tr>
+                    <tr>
+                      <td class="col-left" data-i18n="wk3">Minggu 3</td>
+                      <td class="cell-avg">71,6 kg</td>
+                      <td>82,1 cm</td>
+                      <td class="col-desktop">9.450</td>
+                      <td class="cell-lift">82,5 × 7</td>
+                    </tr>
+                    <tr>
+                      <td class="col-left" data-i18n="wk4">Minggu 4</td>
+                      <td class="cell-avg">71,1 kg</td>
+                      <td>81,5 cm</td>
+                      <td class="col-desktop">9.900</td>
+                      <td class="cell-lift">85 × 6</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="sheet-panel sheet-chart-panel" data-sheet-panel="chart">
+                <div class="sheet-chart-head">
+                  <span class="sheet-chart-title" data-i18n="chart_title">Tren Berat Mingguan (kg)</span>
+                  <span class="sheet-chart-delta" data-i18n="chart_delta">−1,9 kg · 6 minggu</span>
+                </div>
+                <svg class="sheet-chart-svg" viewBox="0 0 280 120" role="img" aria-label="Grafik tren berat mingguan turun rapi dari 72,4 kg ke 70,5 kg">
+                  <line x1="34" y1="16" x2="266" y2="16" stroke="#ece7df" stroke-width="1" />
+                  <line x1="34" y1="42" x2="266" y2="42" stroke="#ece7df" stroke-width="1" />
+                  <line x1="34" y1="68" x2="266" y2="68" stroke="#ece7df" stroke-width="1" />
+                  <line x1="34" y1="94" x2="266" y2="94" stroke="#ddd4c8" stroke-width="1" />
+
+                  <text x="28" y="19" text-anchor="end" font-size="9.5" fill="#665c53" font-family="Inter, sans-serif">73</text>
+                  <text x="28" y="45" text-anchor="end" font-size="9.5" fill="#665c53" font-family="Inter, sans-serif">72</text>
+                  <text x="28" y="71" text-anchor="end" font-size="9.5" fill="#665c53" font-family="Inter, sans-serif">71</text>
+                  <text x="28" y="97" text-anchor="end" font-size="9.5" fill="#665c53" font-family="Inter, sans-serif">70</text>
+
+                  <polygon points="48,31 90,42 132,53 174,62 216,72 258,82 258,94 48,94" fill="#2f5e48" fill-opacity="0.09" />
+
+                  <polyline
+                    points="48,31 90,42 132,53 174,62 216,72 258,82"
+                    fill="none"
+                    stroke="#2f5e48"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+
+                  <circle cx="48" cy="31" r="3.2" fill="#ffffff" stroke="#2f5e48" stroke-width="2" />
+                  <circle cx="90" cy="42" r="3.2" fill="#ffffff" stroke="#2f5e48" stroke-width="2" />
+                  <circle cx="132" cy="53" r="3.2" fill="#ffffff" stroke="#2f5e48" stroke-width="2" />
+                  <circle cx="174" cy="62" r="3.2" fill="#ffffff" stroke="#2f5e48" stroke-width="2" />
+                  <circle cx="216" cy="72" r="3.2" fill="#ffffff" stroke="#2f5e48" stroke-width="2" />
+                  <circle cx="258" cy="82" r="3.8" fill="#2f5e48" stroke="#ffffff" stroke-width="1.5" />
+
+                  <text x="48" y="22" text-anchor="middle" font-size="9" font-weight="700" fill="#1d1916" font-family="Inter, sans-serif">72,4</text>
+                  <text x="254" y="73" text-anchor="middle" font-size="9" font-weight="700" fill="#2f5e48" font-family="Inter, sans-serif">70,5</text>
+
+                  <text x="48" y="111" text-anchor="middle" font-size="9.5" fill="#665c53" font-family="Inter, sans-serif">M1</text>
+                  <text x="90" y="111" text-anchor="middle" font-size="9.5" fill="#665c53" font-family="Inter, sans-serif">M2</text>
+                  <text x="132" y="111" text-anchor="middle" font-size="9.5" fill="#665c53" font-family="Inter, sans-serif">M3</text>
+                  <text x="174" y="111" text-anchor="middle" font-size="9.5" fill="#665c53" font-family="Inter, sans-serif">M4</text>
+                  <text x="216" y="111" text-anchor="middle" font-size="9.5" fill="#665c53" font-family="Inter, sans-serif">M5</text>
+                  <text x="258" y="111" text-anchor="middle" font-size="9.5" fill="#1d1916" font-weight="700" font-family="Inter, sans-serif">M6</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <p class="sheet-caption">
+            <strong data-i18n="sheet_sample_lbl">Contoh data</strong> — <span data-i18n="sheet_sample_note">termasuk tab 6 Gerakan Utama (Squat, Bench, Deadlift, OHP, Row, Pull-up) dan grafik otomatis.</span>
           </p>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3: ISI PAKET (3 Flat Rows with 1px Dividers) -->
-    <section class="section" id="isi-paket">
+    <!-- Section 3: Book Previews (Lead with Exercise & Cut/Bulk) + 6 Flat Takeaways -->
+    <section class="section section--warm" id="cuplikan">
       <div class="container">
-        <div class="grid-12 pkg-grid">
-          <div class="pkg-head">
-            <h2 class="section-title" data-i18n="pkg_h2">Isi paket</h2>
+        <div class="peek-head">
+          <div>
+            <span class="eyebrow" data-i18n="peek_eyebrow">Cuplikan 50+ Halaman</span>
+            <h2 class="section-title" data-i18n="peek_h2">Intip isi bukunya</h2>
+            <p class="section-sub" data-i18n="peek_sub">
+              Ketuk halaman untuk memperbesar. Tampilan cuplikan dari edisi Inggris — edisi Bahasa Indonesia &amp; Inggris keduanya termasuk.
+            </p>
           </div>
 
-          <ul class="pkg-list">
-            <li class="pkg-row">
-              <div class="pkg-row-body">
-                <p class="pkg-row-title" data-i18n="row1_t">Ebook 50+ halaman (PDF Indonesia &amp; Inggris)</p>
-                <p class="pkg-row-desc" data-i18n="row1_d">Latihan, nutrisi, cut atau bulk, dan pemulihan</p>
-              </div>
-            </li>
+          <div class="peek-controls" aria-hidden="true">
+            <span class="peek-counter" id="peekCounter">1 / 3</span>
+            <div class="peek-dots" id="peekDots">
+              <span class="peek-dot is-active"></span>
+              <span class="peek-dot"></span>
+              <span class="peek-dot"></span>
+            </div>
+          </div>
+        </div>
 
-            <li class="pkg-row">
-              <div class="pkg-row-body">
-                <p class="pkg-row-title" data-i18n="row2_t">Jadwal latihan 3 atau 4 hari</p>
-                <p class="pkg-row-desc" data-i18n="row2_d">6 gerakan utama, alternatif alat, dan checklist mingguan</p>
-              </div>
-            </li>
+        <div class="peek-strip" id="peekStrip">
+          <div class="peek-item">
+            <button
+              type="button"
+              class="peek-frame peek-frame--teaser"
+              data-lightbox-src="assets/book/page-15.jpg"
+              data-lightbox-key="pk1_t"
+              data-lightbox-pg-key="pk1_pg"
+              data-lightbox-teaser="true"
+              aria-label="Perbesar cuplikan halaman 15: 6 Gerakan Utama"
+            >
+              <img src="assets/book/page-15.jpg" alt="Cuplikan halaman 6 gerakan utama dan alternatif" loading="lazy" />
+            </button>
+            <div class="peek-meta">
+              <span class="peek-meta-title" data-i18n="pk1_t">6 Gerakan Utama &amp; Alternatif</span>
+              <span class="peek-meta-pg" data-i18n="pk1_pg">Hal 15</span>
+            </div>
+          </div>
 
-            <li class="pkg-row">
-              <div class="pkg-row-body">
-                <p class="pkg-row-title" data-i18n="row3_t">Bonus Excel pelacak</p>
-                <p class="pkg-row-desc" data-i18n="row3_d">Catat berat badan dan beban latihan</p>
-              </div>
-              <button
-                type="button"
-                class="pkg-sample-btn"
-                id="openExcelSample"
-                data-i18n="excel_sample_btn"
-              >Lihat contoh</button>
-            </li>
-          </ul>
+          <div class="peek-item">
+            <button
+              type="button"
+              class="peek-frame peek-frame--teaser"
+              data-lightbox-src="assets/book/page-28.jpg"
+              data-lightbox-key="pk2_t"
+              data-lightbox-pg-key="pk2_pg"
+              data-lightbox-teaser="true"
+              aria-label="Perbesar cuplikan halaman 28: Panduan Cut atau Bulk"
+            >
+              <img src="assets/book/page-28.jpg" alt="Cuplikan halaman panduan cut atau bulk" loading="lazy" />
+            </button>
+            <div class="peek-meta">
+              <span class="peek-meta-title" data-i18n="pk2_t">Panduan Cut atau Bulk</span>
+              <span class="peek-meta-pg" data-i18n="pk2_pg">Hal 28</span>
+            </div>
+          </div>
+
+          <div class="peek-item">
+            <button
+              type="button"
+              class="peek-frame"
+              data-lightbox-src="assets/book/page-02.jpg"
+              data-lightbox-key="pk3_t"
+              data-lightbox-pg-key="pk3_pg"
+              data-lightbox-teaser="false"
+              aria-label="Perbesar cuplikan halaman 02: Daftar Isi"
+            >
+              <img src="assets/book/page-02.jpg" alt="Cuplikan halaman daftar isi buku" loading="lazy" />
+            </button>
+            <div class="peek-meta">
+              <span class="peek-meta-title" data-i18n="pk3_t">Daftar Isi Lengkap</span>
+              <span class="peek-meta-pg" data-i18n="pk3_pg">Hal 02</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="learn-grid">
+          <div class="learn-item">
+            <span class="learn-num">01</span>
+            <h3 data-i18n="l1_t">Tentukan langkah awal</h3>
+            <p data-i18n="l1_d">Cut, lean bulk, atau recomp sesuai kondisi tubuhmu.</p>
+          </div>
+          <div class="learn-item">
+            <span class="learn-num">02</span>
+            <h3 data-i18n="l2_t">Kuasai 6 gerakan utama</h3>
+            <p data-i18n="l2_d">Set, repetisi, dan opsi alternatif untuk gym biasa.</p>
+          </div>
+          <div class="learn-item">
+            <span class="learn-num">03</span>
+            <h3 data-i18n="l3_t">Progres tiap minggu</h3>
+            <p data-i18n="l3_d">Double progression simpel agar beban terus naik.</p>
+          </div>
+          <div class="learn-item">
+            <span class="learn-num">04</span>
+            <h3 data-i18n="l4_t">Atur kalori &amp; protein</h3>
+            <p data-i18n="l4_d">Hitungan makan praktis dengan makanan sehari-hari.</p>
+          </div>
+          <div class="learn-item">
+            <span class="learn-num">05</span>
+            <h3 data-i18n="l5_t">Pulih &amp; hindari jebakan</h3>
+            <p data-i18n="l5_d">Target tidur, langkah harian, dan kesalahan umum.</p>
+          </div>
+          <div class="learn-item">
+            <span class="learn-num">06</span>
+            <h3 data-i18n="l6_t">Evaluasi tiap minggu</h3>
+            <p data-i18n="l6_d">Pantau rata-rata berat, pinggang, dan angkatan.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 4: INTIP ISI BUKU (2 Visible 4:3 Detail Crops + Full-Page Viewer with Contents) -->
-    <section class="section" id="cuplikan">
+    <!-- Section 4: About Juan Richie (Unaltered Photos + Clean Metadata Underneath) -->
+    <section class="section" id="tentang-juan">
       <div class="container">
-        <div class="grid-12 peek-grid-wrap">
-          <div class="peek-head">
-            <h2 class="section-title" data-i18n="peek_h2">Intip isi buku</h2>
-            <button
-              type="button"
-              class="peek-toc-btn"
-              data-open-book-tab="2"
-              data-i18n="peek_toc_link"
-            >Lihat daftar isi</button>
+        <div class="juan-grid">
+          <div class="ba-pair">
+            <figure class="ba-figure">
+              <div class="ba-photo">
+                <img src="assets/images/ba-before.jpg" alt="Juan Richie di usia 14 tahun dengan berat 42 kg" loading="lazy" />
+              </div>
+              <figcaption class="ba-caption">
+                <strong data-i18n="ba_before_t">Usia 14 · 42 kg</strong>
+                <span data-i18n="ba_before_s">178 cm · Sebelum mulai</span>
+              </figcaption>
+            </figure>
+
+            <figure class="ba-figure">
+              <div class="ba-photo">
+                <img src="assets/images/after-gym.jpg" alt="Juan Richie sekarang 86 kg tinggi 190 cm" loading="lazy" />
+              </div>
+              <figcaption class="ba-caption">
+                <strong data-i18n="ba_after_t">Sekarang · 86 kg</strong>
+                <span data-i18n="ba_after_s">190 cm · ~10% lemak · Natural</span>
+              </figcaption>
+            </figure>
           </div>
 
-          <div class="peek-thumbs">
-            <button
-              type="button"
-              class="peek-card"
-              data-open-book-tab="0"
-              aria-label="Lihat halaman penuh: 6 gerakan utama, Hal. 15"
-            >
-              <span class="peek-thumb peek-thumb--lifts">
-                <img
-                  src="assets/book/page-15.jpg"
-                  alt="Detail halaman 6 gerakan utama dan alternatif latihan"
-                  width="700"
-                  height="990"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </span>
-              <span class="peek-caption">
-                <span class="peek-cap-title" data-i18n="pk1_t">6 gerakan utama</span>
-                <span class="peek-cap-pg" data-i18n="pk1_pg">Hal. 15</span>
-              </span>
-            </button>
+          <div>
+            <span class="eyebrow" data-i18n="juan_eyebrow">Penulis</span>
+            <h2 class="section-title" data-i18n="juan_h2">Tentang Juan Richie</h2>
+            <p class="juan-bio" data-i18n="juan_bio">
+              Dulu sangat kurus dan dibully di usia 14, Juan mempelajari ilmu olahraga 4–5 jam setiap hari dan menguji semuanya langsung di tubuhnya sendiri. Kini ia memiliki berat 86 kg (190 cm) dengan ~10% lemak tubuh secara natural, serta menjadi peraih medali powerlifting.
+            </p>
 
-            <button
-              type="button"
-              class="peek-card"
-              data-open-book-tab="1"
-              aria-label="Lihat halaman penuh: Cut atau bulk?, Hal. 28"
-            >
-              <span class="peek-thumb peek-thumb--cutbulk">
-                <img
-                  src="assets/book/page-28.jpg"
-                  alt="Detail halaman panduan cut atau bulk"
-                  width="700"
-                  height="990"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </span>
-              <span class="peek-caption">
-                <span class="peek-cap-title" data-i18n="pk2_t">Cut atau bulk?</span>
-                <span class="peek-cap-pg" data-i18n="pk2_pg">Hal. 28</span>
-              </span>
-            </button>
+            <div class="juan-stats">
+              <div class="juan-stat">
+                <span class="juan-stat-val">+44 kg</span>
+                <span class="juan-stat-lbl" data-i18n="st_gain">42 → 86 kg</span>
+              </div>
+              <div class="juan-stat">
+                <span class="juan-stat-val">~10%</span>
+                <span class="juan-stat-lbl" data-i18n="st_bf">Lemak natural</span>
+              </div>
+              <div class="juan-stat">
+                <span class="juan-stat-val" data-i18n="st_ref_v">~55 studi</span>
+                <span class="juan-stat-lbl" data-i18n="st_ref">Riset di buku</span>
+              </div>
+            </div>
+
+            <blockquote class="juan-quote">
+              <span data-i18n="juan_quote">"Aku menulis panduan yang dulu kuharap ada saat beratku 42 kg — ilmu jelas, bahasa sederhana, siap dipakai di latihan berikutnya."</span>
+              <cite>— Juan Richie</cite>
+            </blockquote>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 5: TANYA JAWAB (3 Compact Rows) -->
-    <section class="section" id="faq">
+    <!-- Section 5: FAQ (Hairline Dividers + Single WhatsApp Ask Link) -->
+    <section class="section section--warm" id="faq">
       <div class="container">
-        <div class="grid-12 faq-grid">
-          <div class="faq-head">
-            <h2 class="section-title" data-i18n="faq_h2">Tanya jawab</h2>
+        <div class="faq-grid">
+          <div>
+            <span class="eyebrow" data-i18n="faq_eyebrow">FAQ</span>
+            <h2 class="section-title" data-i18n="faq_h2">Pertanyaan umum</h2>
+            <p class="faq-wa">
+              <span data-i18n="faq_sub">Masih ada pertanyaan?</span>
+              <a
+                href="https://wa.me/6281234567890?text=Halo%20Juan%2C%20saya%20mau%20tanya%20soal%20ebook%20Blueprint%20Membangun%20Tubuh%20Impianmu."
+                target="_blank"
+                rel="noopener"
+                class="faq-wa-link"
+                data-wa-ask
+                data-i18n="faq_wa"
+              >Tanya di WhatsApp</a>
+            </p>
           </div>
 
           <div class="faq-list">
-            <details class="faq-item">
+            <details class="faq-item" open>
               <summary>
-                <span data-i18n="q1">Kapan file bisa diunduh?</span>
+                <span data-i18n="q1">Bagaimana cara saya menerima ebook dan file Excel-nya?</span>
                 <span class="faq-icon" aria-hidden="true"></span>
               </summary>
               <div class="faq-answer" data-i18n="a1">
-                Langsung setelah pembayaran berhasil. Link unduhan PDF Indonesia, PDF Inggris, dan bonus Excel muncul di layar dan bisa disimpan selamanya (produk digital, pembelian final).
+                Setelah pembayaran berhasil, link unduhan untuk PDF Bahasa Indonesia, PDF Bahasa Inggris, dan Excel pelacak gratis langsung muncul otomatis di layar. Semua file bisa disimpan selamanya.
               </div>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span data-i18n="q2">Bisa bayar pakai apa saja?</span>
+                <span data-i18n="q2">Metode pembayaran apa saja yang didukung?</span>
                 <span class="faq-icon" aria-hidden="true"></span>
               </summary>
               <div class="faq-answer" data-i18n="a2">
-                QRIS, e-wallet, dan transfer bank. Bayar sekali Rp 249.000, tanpa biaya langganan.
+                Kamu bisa bayar menggunakan QRIS, GoPay, OVO, DANA, ShopeePay, transfer bank (Virtual Account), dan kartu kredit. Bayar sekali Rp 249.000 tanpa biaya langganan.
               </div>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span data-i18n="q3">Cocok untuk pemula?</span>
+                <span data-i18n="q3">Apakah pembelian bisa di-refund?</span>
                 <span class="faq-icon" aria-hidden="true"></span>
               </summary>
               <div class="faq-answer" data-i18n="a3">
-                Ya, cocok untuk pemula maupun yang sudah rutin latihan, pria dan wanita. Ada jadwal latihan 3 atau 4 hari serta pilihan barbel, dumbel, dan mesin — tanpa wajib suplemen.
+                Karena ini produk digital dengan akses link unduhan instan, semua pembelian bersifat final dan tidak dapat di-refund. Jika mengalami kendala saat mengunduh, hubungi kami lewat WhatsApp untuk pengiriman ulang.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span data-i18n="q4">Apakah cocok untuk pemula, perempuan, atau gym biasa?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer" data-i18n="a4">
+                Ya. Panduan ini disusun untuk pemula maupun yang sudah rutin latihan, pria maupun wanita. Daftar gerakan menyediakan pilihan barbel, dumbel, dan mesin untuk gym biasa — tanpa wajib beli suplemen.
               </div>
             </details>
           </div>
@@ -2038,84 +2634,74 @@
 
   </main>
 
-  <!-- SECTION 6: COMPACT FINAL OFFER + FOOTER -->
-  <div class="closing-band" id="closingBand">
+  <!-- Unified Dark Closing Offer + Compact Footer -->
+  <div class="closing-band">
     <section class="final-offer" id="finalOffer">
       <div class="container">
-        <div class="grid-12 final-grid">
-          <div class="final-copy">
+        <div class="final-offer-inner">
+          <div>
             <div class="final-price">Rp 249.000</div>
-            <p class="final-delivery" data-i18n="pay_delivery">Unduh langsung setelah bayar</p>
+            <p class="final-summary" data-i18n="final_summary">PDF Indonesia + Inggris · Excel pelacak gratis</p>
+            <p class="final-flow" data-i18n="final_flow">Bayar sekali. Langsung unduh PDF dan Excel.</p>
           </div>
 
           <div class="final-cta-col">
             <a
               href="#checkout"
-              id="finalBuyBtn"
               class="btn btn-primary btn-full"
               data-checkout-btn
-              data-i18n="cta_buy"
-            >Beli sekarang</a>
+            >
+              <span data-i18n="cta_buy">Beli sekarang</span>
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <span class="final-pay-note" data-i18n="pay_methods">QRIS · E-wallet · Transfer bank · Kartu</span>
           </div>
         </div>
       </div>
     </section>
 
-    <footer class="site-footer">
+    <footer class="site-footer" id="siteFooter">
       <div class="container">
-        <div class="footer-row">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <strong>COACH JUAN</strong>
+            <span data-i18n="footer_book">Blueprint Membangun Tubuh Impianmu</span>
+          </div>
+
+          <nav class="footer-nav" aria-label="Navigasi footer">
+            <a href="#isi-paket" data-i18n="nav_get">Isi Paket</a>
+            <a href="#cuplikan" data-i18n="nav_peek">Cuplikan</a>
+            <a href="#tentang-juan" data-i18n="nav_juan">Tentang Juan</a>
+            <a href="#faq" data-i18n="nav_faq">FAQ</a>
+          </nav>
+        </div>
+
+        <div class="footer-legal">
           <span>© 2026 Juan Richie</span>
-          <a
-            href="https://wa.me/6281234567890?text=Halo%20Juan%2C%20saya%20mau%20tanya%20soal%20ebook%20Blueprint%20Membangun%20Tubuh%20Impianmu."
-            target="_blank"
-            rel="noopener"
-            class="footer-wa"
-            data-wa-link
-            data-i18n="footer_wa"
-          >Bantuan WhatsApp</a>
+          <span data-i18n="footer_policy">Produk digital (PDF + Excel) · Pembelian final, akses unduh instan</span>
         </div>
       </div>
     </footer>
   </div>
 
-  <!-- STICKY MOBILE BUY DOCK (< 900px, 60px + safe-area, price + 44px CTA only) -->
-  <div class="mobile-dock" id="mobileDock" role="region" aria-label="Beli cepat" aria-hidden="true">
-    <span class="dock-price">Rp 249.000</span>
+  <!-- Docked Mobile Sticky Buy Bar (Hidden at Hero & Near Final Offer/Footer) -->
+  <div class="mobile-dock" id="mobileDock" role="region" aria-label="Beli cepat">
+    <div class="dock-price-wrap">
+      <span class="dock-price">Rp 249.000</span>
+      <span class="dock-sub" data-i18n="dock_sub">PDF ID + EN · Excel gratis</span>
+    </div>
     <a
       href="#checkout"
-      id="dockBuyBtn"
       class="btn btn-primary dock-btn"
       data-checkout-btn
       data-i18n="cta_buy"
-      tabindex="-1"
     >Beli sekarang</a>
   </div>
 
-  <!-- QUIET BUY REMINDER SHEET (Once per tab session, ~200px + safe-area, light scrim) -->
-  <div class="modal-backdrop modal-backdrop--light modal-backdrop--sheet" id="buyPopup" aria-hidden="true">
-    <div class="bottom-sheet" id="buyPopupSheet" role="dialog" aria-modal="true" aria-labelledby="buyPopupTitle">
-      <div class="sheet-handle" aria-hidden="true"></div>
-      <div class="sheet-head">
-        <div>
-          <h3 class="sheet-title" id="buyPopupTitle" data-i18n="pop_title">Ebook + bonus Excel</h3>
-          <div class="reminder-price">Rp 249.000</div>
-        </div>
-        <button type="button" class="modal-close" id="buyPopupClose" aria-label="Tutup">&times;</button>
-      </div>
-
-      <div class="reminder-actions">
-        <a
-          href="#checkout"
-          class="btn btn-primary btn-full reminder-buy"
-          data-checkout-btn
-          data-i18n="cta_buy"
-        >Beli sekarang</a>
-        <button type="button" class="reminder-later" id="buyPopupLater" data-i18n="pop_later">Lanjut lihat</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- CHECKOUT-SOON BOTTOM SHEET (Only while CHECKOUT_URL is empty) -->
+  <!-- Checkout-Soon Bottom Sheet (Only while CHECKOUT_URL is empty) -->
   <div class="modal-backdrop" id="checkoutSheet" aria-hidden="true">
     <div class="bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
       <div class="sheet-handle" aria-hidden="true"></div>
@@ -2124,7 +2710,7 @@
         <button type="button" class="modal-close" id="sheetClose" aria-label="Tutup">&times;</button>
       </div>
       <p class="sheet-text" data-i18n="modal_body">
-        Halaman pembayaran otomatis (QRIS, e-wallet, transfer bank) segera aktif. Mau pesan lebih awal atau tanya detailnya dulu?
+        Halaman pembayaran otomatis (QRIS, e-wallet, Virtual Account, kartu) segera aktif. Mau pesan lebih awal atau tanya detailnya dulu?
       </p>
       <div class="sheet-actions">
         <a
@@ -2132,101 +2718,25 @@
           target="_blank"
           rel="noopener"
           class="btn btn-primary btn-full"
-          data-wa-link
+          data-wa-fallback
           data-i18n="modal_wa"
-        >Bantuan WhatsApp</a>
+        >Tanya di WhatsApp</a>
         <button type="button" class="btn btn-outline btn-full" id="sheetDismiss" data-i18n="modal_close">Tutup</button>
       </div>
     </div>
   </div>
 
-  <!-- PREVIEW LIGHTBOX (Full Book Pages w/ Zoom + Contents Tab + Readable Excel Sample + Direct Buy Link) -->
-  <div class="modal-backdrop" id="previewModal" aria-hidden="true">
+  <!-- Readable Book Page Lightbox -->
+  <div class="modal-backdrop" id="peekLightbox" aria-hidden="true">
     <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
       <div class="lightbox-head">
-        <span class="lightbox-title" id="lightboxTitle">Intip isi buku</span>
-        <div class="lightbox-controls">
-          <button type="button" class="lightbox-zoom-btn" id="lightboxZoomBtn" data-i18n="zoom_in">Perbesar</button>
-          <button type="button" class="modal-close" id="lightboxClose" aria-label="Tutup">&times;</button>
-        </div>
+        <span class="lightbox-title" id="lightboxTitle">Cuplikan</span>
+        <button type="button" class="modal-close" id="lightboxClose" aria-label="Tutup">&times;</button>
       </div>
-
-      <div class="lightbox-tabs" id="lightboxTabs" role="tablist" aria-label="Pilih pratinjau">
-        <button type="button" class="lightbox-tab is-active" role="tab" aria-selected="true" data-viewer-tab="0" data-i18n="tab_lifts">6 gerakan utama · Hal. 15</button>
-        <button type="button" class="lightbox-tab" role="tab" aria-selected="false" data-viewer-tab="1" data-i18n="tab_cutbulk">Cut atau bulk? · Hal. 28</button>
-        <button type="button" class="lightbox-tab" role="tab" aria-selected="false" data-viewer-tab="2" data-i18n="tab_toc">Daftar isi · Hal. 2</button>
-      </div>
-
-      <!-- Full Page Image Stage (No fade, no crop, zoomable) -->
       <div class="lightbox-stage" id="lightboxStage">
-        <img id="lightboxImg" src="" alt="" width="700" height="990" loading="lazy" decoding="async" />
+        <img id="lightboxImg" src="" alt="" />
       </div>
-
-      <!-- Readable HTML/CSS Excel Sample Panel -->
-      <div class="excel-panel" id="excelPanel">
-        <div class="excel-bar">
-          <span class="excel-file">Tracker.xlsx</span>
-          <span class="excel-tag" data-i18n="excel_tag">Contoh data</span>
-        </div>
-        <div class="excel-scroll">
-          <table class="excel-table">
-            <thead>
-              <tr>
-                <th data-i18n="ex_col_w">Minggu</th>
-                <th class="num" data-i18n="ex_col_bw">Berat (kg)</th>
-                <th class="num">Bench press</th>
-                <th class="num">Squat</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td data-i18n="ex_w1">Minggu 1</td>
-                <td class="num">68,2</td>
-                <td class="num">60 kg × 8</td>
-                <td class="num">80 kg × 6</td>
-              </tr>
-              <tr>
-                <td data-i18n="ex_w2">Minggu 2</td>
-                <td class="num">68,5</td>
-                <td class="num">62,5 kg × 8</td>
-                <td class="num">82,5 kg × 6</td>
-              </tr>
-              <tr>
-                <td data-i18n="ex_w3">Minggu 3</td>
-                <td class="num">68,9</td>
-                <td class="num">65 kg × 8</td>
-                <td class="num">85 kg × 6</td>
-              </tr>
-              <tr>
-                <td class="strong" data-i18n="ex_w4">Minggu 4</td>
-                <td class="num strong">69,3</td>
-                <td class="num strong">65 kg × 9</td>
-                <td class="num strong">87,5 kg × 6</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="excel-chart-row">
-          <span class="excel-chart-label" data-i18n="excel_chart_cap">Tren rata-rata berat &amp; beban latihan</span>
-          <svg class="excel-chart-svg" viewBox="0 0 120 30" aria-hidden="true">
-            <polyline points="6,24 42,18 78,12 114,6" fill="none" stroke="#1d1916" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            <circle cx="6" cy="24" r="2.5" fill="#1d1916" />
-            <circle cx="42" cy="18" r="2.5" fill="#1d1916" />
-            <circle cx="78" cy="12" r="2.5" fill="#1d1916" />
-            <circle cx="114" cy="6" r="2.8" fill="#1d1916" />
-          </svg>
-        </div>
-      </div>
-
-      <div class="lightbox-footer">
-        <p class="lightbox-note" id="lightboxNote" data-i18n="lightbox_note">Tersedia dalam PDF Indonesia &amp; Inggris.</p>
-        <a
-          href="#checkout"
-          class="btn btn-primary lightbox-buy"
-          data-checkout-btn
-          data-i18n="cta_buy"
-        >Beli sekarang</a>
-      </div>
+      <p class="lightbox-note" id="lightboxNote" data-i18n="lightbox_note">Halaman lengkap tersedia dalam PDF Bahasa Indonesia &amp; Inggris.</p>
     </div>
   </div>
 
@@ -2234,181 +2744,235 @@
     (function () {
       const CHECKOUT_URL = '';
       const WHATSAPP_NUMBER = '6281234567890';
-      const POPUP_STORAGE_KEY = 'cj_buy_reminder_v6';
-
-      const bookPages = [
-        { src: 'assets/book/page-15.jpg', titleKey: 'pk1_t', pgKey: 'pk1_pg' },
-        { src: 'assets/book/page-28.jpg', titleKey: 'pk2_t', pgKey: 'pk2_pg' },
-        { src: 'assets/book/page-02.jpg', titleKey: 'pk3_t', pgKey: 'pk3_pg' }
-      ];
 
       const copy = {
         id: {
           page_title: 'Blueprint Membangun Tubuh Impianmu — Juan Richie',
+          nav_get: 'Isi Paket',
+          nav_peek: 'Cuplikan',
+          nav_juan: 'Tentang Juan',
+          nav_faq: 'FAQ',
           header_cta: 'Beli — Rp 249.000',
-          book_back_blurb: 'Panduan latihan, nutrisi, dan pemulihan berbasis riset — ditulis ringkas agar langsung bisa dipakai.',
+          drag_hint: 'Geser untuk memutar',
+          book_back_blurb: 'Kerangka latihan, nutrisi, dan pemulihan berbasis riset — ditulis sederhana agar langsung bisa dipakai.',
           book_back_meta: '50+ HALAMAN · JUAN RICHIE',
+          hero_eyebrow: 'Panduan Latihan & Nutrisi · Juan Richie',
           hero_h1: 'Blueprint Membangun Tubuh Impianmu',
-          hero_sub: 'Panduan latihan dan nutrisi dari Juan Richie.',
-          hero_inc_1: 'PDF Indonesia & Inggris · Bonus Excel',
-          hero_inc_2: 'Jadwal latihan 3 atau 4 hari',
+          hero_sub: 'Ebook 50+ hal (PDF ID + EN) · Bonus Excel pelacak',
           price_once: 'Bayar sekali',
           cta_buy: 'Beli sekarang',
-          pay_methods: 'QRIS · E-wallet · Transfer bank',
-          pay_delivery: 'Unduh langsung setelah bayar',
-          proof_h2: 'Perjalanan Juan Richie',
-          ba_before: 'Usia 14 · 42 kg · 178 cm',
-          ba_after: 'Sekarang · 86 kg · 190 cm',
-          proof_text: 'Mulai dari 42 kg di usia 14, Juan mempelajari ilmu latihan dan nutrisi lalu menerapkannya sendiri hingga 86 kg secara natural.',
-          pkg_h2: 'Isi paket',
-          row1_t: 'Ebook 50+ halaman (PDF Indonesia & Inggris)',
-          row1_d: 'Latihan, nutrisi, cut atau bulk, dan pemulihan',
-          row2_t: 'Jadwal latihan 3 atau 4 hari',
-          row2_d: '6 gerakan utama, alternatif alat, dan checklist mingguan',
-          row3_t: 'Bonus Excel pelacak',
-          row3_d: 'Catat berat badan dan beban latihan',
-          excel_sample_btn: 'Lihat contoh',
-          peek_h2: 'Intip isi buku',
-          peek_toc_link: 'Lihat daftar isi',
-          pk1_t: '6 gerakan utama',
-          pk1_pg: 'Hal. 15',
-          pk2_t: 'Cut atau bulk?',
-          pk2_pg: 'Hal. 28',
-          pk3_t: 'Daftar isi',
-          pk3_pg: 'Hal. 2',
-          tab_lifts: '6 gerakan utama · Hal. 15',
-          tab_cutbulk: 'Cut atau bulk? · Hal. 28',
-          tab_toc: 'Daftar isi · Hal. 2',
-          faq_h2: 'Tanya jawab',
-          q1: 'Kapan file bisa diunduh?',
-          a1: 'Langsung setelah pembayaran berhasil. Link unduhan PDF Indonesia, PDF Inggris, dan bonus Excel muncul di layar dan bisa disimpan selamanya (produk digital, pembelian final).',
-          q2: 'Bisa bayar pakai apa saja?',
-          a2: 'QRIS, e-wallet, dan transfer bank. Bayar sekali Rp 249.000, tanpa biaya langganan.',
-          q3: 'Cocok untuk pemula?',
-          a3: 'Ya, cocok untuk pemula maupun yang sudah rutin latihan, pria dan wanita. Ada jadwal latihan 3 atau 4 hari serta pilihan barbel, dumbel, dan mesin — tanpa wajib suplemen.',
-          footer_wa: 'Bantuan WhatsApp',
-          pop_title: 'Ebook + bonus Excel',
-          pop_later: 'Lanjut lihat',
+          hero_peek: 'Intip isi buku',
+          pay_methods: 'QRIS · E-wallet · Transfer bank · Kartu',
+          pay_delivery: 'Link unduhan PDF + Excel langsung muncul setelah bayar',
+          get_eyebrow: 'Isi Paket',
+          get_h2: 'Semua dalam satu paket',
+          get_sub: 'Panduan lengkap latihan, makan, dan evaluasi progres — satu kali bayar untuk semua file.',
+          b1_t: 'Ebook Bahasa Indonesia',
+          b1_tag: '50+ Halaman',
+          b1_d: 'Panduan bergambar berbasis ~55 studi tentang latihan, nutrisi, dan pemulihan.',
+          b2_t: 'Edisi Bahasa Inggris',
+          b2_tag: 'Termasuk Gratis',
+          b2_d: 'PDF versi bahasa Inggris lengkap ikut dalam link unduhan yang sama.',
+          b3_t: 'Jadwal Contoh 3 & 4 Hari',
+          b3_tag: 'Program',
+          b3_d: 'Program mingguan siap pakai lengkap dengan set, repetisi, dan istirahat.',
+          b4_t: 'Daftar Gerakan & Checklist',
+          b4_tag: 'Checklist',
+          b4_d: 'Ilustrasi 6 gerakan utama, opsi dumbel, dan checklist evaluasi tiap minggu.',
+          sheet_h3: 'Excel pelacak progres',
+          sheet_free: 'Bonus gratis',
+          sheet_desc: 'Catat timbangan harian untuk rata-rata mingguan otomatis, lingkar pinggang, langkah, dan beban terbaik 6 gerakan utama.',
+          tab_table: 'Tabel',
+          tab_chart: 'Grafik',
+          col_wk: 'Minggu',
+          col_avg: 'Rata-rata',
+          col_waist: 'Pinggang',
+          col_steps: 'Langkah',
+          col_squat: 'Squat',
+          wk1: 'Minggu 1',
+          wk2: 'Minggu 2',
+          wk3: 'Minggu 3',
+          wk4: 'Minggu 4',
+          chart_title: 'Tren Berat Mingguan (kg)',
+          chart_delta: '−1,9 kg · 6 minggu',
+          sheet_sample_lbl: 'Contoh data',
+          sheet_sample_note: 'termasuk tab 6 Gerakan Utama (Squat, Bench, Deadlift, OHP, Row, Pull-up) dan grafik otomatis.',
+          peek_eyebrow: 'Cuplikan 50+ Halaman',
+          peek_h2: 'Intip isi bukunya',
+          peek_sub: 'Ketuk halaman untuk memperbesar. Tampilan cuplikan dari edisi Inggris — edisi Bahasa Indonesia & Inggris keduanya termasuk.',
+          pk1_t: '6 Gerakan Utama & Alternatif',
+          pk1_pg: 'Hal 15',
+          pk2_t: 'Panduan Cut atau Bulk',
+          pk2_pg: 'Hal 28',
+          pk3_t: 'Daftar Isi Lengkap',
+          pk3_pg: 'Hal 02',
+          l1_t: 'Tentukan langkah awal',
+          l1_d: 'Cut, lean bulk, atau recomp sesuai kondisi tubuhmu.',
+          l2_t: 'Kuasai 6 gerakan utama',
+          l2_d: 'Set, repetisi, dan opsi alternatif untuk gym biasa.',
+          l3_t: 'Progres tiap minggu',
+          l3_d: 'Double progression simpel agar beban terus naik.',
+          l4_t: 'Atur kalori & protein',
+          l4_d: 'Hitungan makan praktis dengan makanan sehari-hari.',
+          l5_t: 'Pulih & hindari jebakan',
+          l5_d: 'Target tidur, langkah harian, dan kesalahan umum.',
+          l6_t: 'Evaluasi tiap minggu',
+          l6_d: 'Pantau rata-rata berat, pinggang, dan angkatan.',
+          ba_before_t: 'Usia 14 · 42 kg',
+          ba_before_s: '178 cm · Sebelum mulai',
+          ba_after_t: 'Sekarang · 86 kg',
+          ba_after_s: '190 cm · ~10% lemak · Natural',
+          juan_eyebrow: 'Penulis',
+          juan_h2: 'Tentang Juan Richie',
+          juan_bio: 'Dulu sangat kurus dan dibully di usia 14, Juan mempelajari ilmu olahraga 4–5 jam setiap hari dan menguji semuanya langsung di tubuhnya sendiri. Kini ia memiliki berat 86 kg (190 cm) dengan ~10% lemak tubuh secara natural, serta menjadi peraih medali powerlifting.',
+          st_gain: '42 → 86 kg',
+          st_bf: 'Lemak natural',
+          st_ref_v: '~55 studi',
+          st_ref: 'Riset di buku',
+          juan_quote: '"Aku menulis panduan yang dulu kuharap ada saat beratku 42 kg — ilmu jelas, bahasa sederhana, siap dipakai di latihan berikutnya."',
+          faq_eyebrow: 'FAQ',
+          faq_h2: 'Pertanyaan umum',
+          faq_sub: 'Masih ada pertanyaan?',
+          faq_wa: 'Tanya di WhatsApp',
+          q1: 'Bagaimana cara saya menerima ebook dan file Excel-nya?',
+          a1: 'Setelah pembayaran berhasil, link unduhan untuk PDF Bahasa Indonesia, PDF Bahasa Inggris, dan Excel pelacak gratis langsung muncul otomatis di layar. Semua file bisa disimpan selamanya.',
+          q2: 'Metode pembayaran apa saja yang didukung?',
+          a2: 'Kamu bisa bayar menggunakan QRIS, GoPay, OVO, DANA, ShopeePay, transfer bank (Virtual Account), dan kartu kredit. Bayar sekali Rp 249.000 tanpa biaya langganan.',
+          q3: 'Apakah pembelian bisa di-refund?',
+          a3: 'Karena ini produk digital dengan akses link unduhan instan, semua pembelian bersifat final dan tidak dapat di-refund. Jika mengalami kendala saat mengunduh, hubungi kami lewat WhatsApp untuk pengiriman ulang.',
+          q4: 'Apakah cocok untuk pemula, perempuan, atau gym biasa?',
+          a4: 'Ya. Panduan ini disusun untuk pemula maupun yang sudah rutin latihan, pria maupun wanita. Daftar gerakan menyediakan pilihan barbel, dumbel, dan mesin untuk gym biasa — tanpa wajib beli suplemen.',
+          final_summary: 'PDF Indonesia + Inggris · Excel pelacak gratis',
+          final_flow: 'Bayar sekali. Langsung unduh PDF dan Excel.',
+          footer_book: 'Blueprint Membangun Tubuh Impianmu',
+          footer_policy: 'Produk digital (PDF + Excel) · Pembelian final, akses unduh instan',
+          dock_sub: 'PDF ID + EN · Excel gratis',
           modal_title: 'Toko segera dibuka',
-          modal_body: 'Halaman pembayaran otomatis (QRIS, e-wallet, transfer bank) segera aktif. Mau pesan lebih awal atau tanya detailnya dulu?',
-          modal_wa: 'Bantuan WhatsApp',
+          modal_body: 'Halaman pembayaran otomatis (QRIS, e-wallet, Virtual Account, kartu) segera aktif. Mau pesan lebih awal atau tanya detailnya dulu?',
+          modal_wa: 'Tanya di WhatsApp',
           modal_close: 'Tutup',
-          zoom_in: 'Perbesar',
-          zoom_out: 'Kembali 1×',
-          lightbox_note: 'Tersedia dalam PDF Indonesia & Inggris.',
-          excel_modal_title: 'Bonus Excel pelacak',
-          excel_modal_note: 'Contoh data · Bisa dipakai di Excel & Google Sheets.',
-          excel_tag: 'Contoh data',
-          ex_col_w: 'Minggu',
-          ex_col_bw: 'Berat (kg)',
-          ex_w1: 'Minggu 1',
-          ex_w2: 'Minggu 2',
-          ex_w3: 'Minggu 3',
-          ex_w4: 'Minggu 4',
-          excel_chart_cap: 'Tren rata-rata berat & beban latihan',
+          lightbox_note: 'Halaman lengkap tersedia dalam PDF Bahasa Indonesia & Inggris.',
           wa_ask_msg: 'Halo Juan, saya mau tanya soal ebook Blueprint Membangun Tubuh Impianmu.'
         },
         en: {
           page_title: 'The Blueprint to Building Your Dream Body — Juan Richie',
+          nav_get: 'What You Get',
+          nav_peek: 'Preview',
+          nav_juan: 'About Juan',
+          nav_faq: 'FAQ',
           header_cta: 'Buy — Rp 249.000',
-          book_back_blurb: 'An evidence-based guide to training, nutrition, and recovery — written plainly so you can apply it right away.',
+          drag_hint: 'Drag to turn',
+          book_back_blurb: 'An evidence-based framework for training, nutrition, and recovery — written in plain words you can use today.',
           book_back_meta: '50+ PAGES · JUAN RICHIE',
+          hero_eyebrow: 'Training & Nutrition Guide · Juan Richie',
           hero_h1: 'The Blueprint to Building Your Dream Body',
-          hero_sub: 'Training and nutrition guide by Juan Richie.',
-          hero_inc_1: 'Indonesian & English PDFs · Bonus Excel',
-          hero_inc_2: '3 or 4-day training schedules',
+          hero_sub: '50+ page ebook (ID + EN PDF) · Free Excel tracker',
           price_once: 'One-time payment',
           cta_buy: 'Buy now',
-          pay_methods: 'QRIS · E-wallets · Bank transfer',
-          pay_delivery: 'Instant download after paying',
-          proof_h2: 'Juan Richie’s journey',
-          ba_before: 'Age 14 · 42 kg · 178 cm',
-          ba_after: 'Now · 86 kg · 190 cm',
-          proof_text: 'Starting at 42 kg at age 14, Juan studied training and nutrition science and applied it himself to reach 86 kg naturally.',
-          pkg_h2: 'What’s included',
-          row1_t: '50+ page ebook (Indonesian & English PDFs)',
-          row1_d: 'Training, nutrition, cut or bulk, and recovery',
-          row2_t: '3 or 4-day training schedules',
-          row2_d: '6 main lifts, equipment swaps, and weekly checklist',
-          row3_t: 'Bonus Excel tracker',
-          row3_d: 'Log body weight and working lifts',
-          excel_sample_btn: 'View sample',
-          peek_h2: 'Look inside',
-          peek_toc_link: 'View contents',
-          pk1_t: '6 main lifts',
-          pk1_pg: 'p. 15',
-          pk2_t: 'Cut or bulk?',
-          pk2_pg: 'p. 28',
-          pk3_t: 'Contents',
-          pk3_pg: 'p. 2',
-          tab_lifts: '6 main lifts · p. 15',
-          tab_cutbulk: 'Cut or bulk? · p. 28',
-          tab_toc: 'Contents · p. 2',
-          faq_h2: 'FAQ',
-          q1: 'When can I download the files?',
-          a1: 'Right after payment succeeds. The download link for both Indonesian and English PDFs plus the bonus Excel tracker appears on screen and stays yours forever (digital product, final sale).',
-          q2: 'Which payment methods work?',
-          a2: 'QRIS, e-wallets, and bank transfer. One-time Rp 249.000, no subscription.',
-          q3: 'Is it suitable for beginners?',
-          a3: 'Yes, built for beginners and regular lifters, men and women. Includes 3 or 4-day training schedules plus barbell, dumbbell, and machine options — no supplements required.',
-          footer_wa: 'WhatsApp support',
-          pop_title: 'Ebook + bonus Excel',
-          pop_later: 'Keep browsing',
+          hero_peek: 'Peek inside',
+          pay_methods: 'QRIS · E-wallet · Bank transfer · Card',
+          pay_delivery: 'Instant PDF + Excel download link right after paying',
+          get_eyebrow: 'What You Get',
+          get_h2: 'Everything in one bundle',
+          get_sub: 'A complete guide to training, food, and weekly tracking — one payment for every file.',
+          b1_t: 'Bahasa Indonesia Edition',
+          b1_tag: '50+ Pages',
+          b1_d: 'Illustrated guide backed by ~55 studies covering training, nutrition, and recovery.',
+          b2_t: 'English PDF Edition',
+          b2_tag: 'Included Free',
+          b2_d: 'The full English PDF edition comes free inside the exact same download link.',
+          b3_t: '3-Day & 4-Day Sample Weeks',
+          b3_tag: 'Programs',
+          b3_d: 'Ready-to-run weekly schedules with sets, reps, and rest times.',
+          b4_t: 'Exercise Library & Checklist',
+          b4_tag: 'Checklist',
+          b4_d: 'Illustrated Big Six lifts, dumbbell swaps, and a weekly action checklist.',
+          sheet_h3: 'Excel progress tracker',
+          sheet_free: 'Free bonus',
+          sheet_desc: 'Log daily weigh-ins for your automatic weekly average, waist, daily steps, and top sets on the Big Six lifts.',
+          tab_table: 'Table',
+          tab_chart: 'Chart',
+          col_wk: 'Week',
+          col_avg: 'Average',
+          col_waist: 'Waist',
+          col_steps: 'Steps',
+          col_squat: 'Squat',
+          wk1: 'Week 1',
+          wk2: 'Week 2',
+          wk3: 'Week 3',
+          wk4: 'Week 4',
+          chart_title: 'Weekly Weight Trend (kg)',
+          chart_delta: '−1.9 kg · 6 weeks',
+          sheet_sample_lbl: 'Sample data',
+          sheet_sample_note: 'includes a Big Six lifts tab (Squat, Bench, Deadlift, OHP, Row, Pull-up) and automatic trend chart.',
+          peek_eyebrow: 'Inside the 50+ Pages',
+          peek_h2: 'Look inside the book',
+          peek_sub: 'Tap any page to enlarge. Preview pages shown from the English edition — both Bahasa Indonesia & English editions are included.',
+          pk1_t: 'The Big Six & Swaps',
+          pk1_pg: 'Page 15',
+          pk2_t: 'Cut or Bulk Guide',
+          pk2_pg: 'Page 28',
+          pk3_t: 'Full Table of Contents',
+          pk3_pg: 'Page 02',
+          l1_t: 'Pick your first move',
+          l1_d: 'Know whether to cut, lean bulk, or recomp first.',
+          l2_t: 'Master the Big Six',
+          l2_d: 'Sets, reps, and swaps for any standard gym.',
+          l3_t: 'Progress every week',
+          l3_d: 'Simple double progression so lifts keep climbing.',
+          l4_t: 'Dial in calories & protein',
+          l4_d: 'Worked meal math using everyday food.',
+          l5_t: 'Recover & avoid traps',
+          l5_d: 'Sleep targets, daily steps, and common mistakes.',
+          l6_t: 'Run a weekly check-in',
+          l6_d: 'Track weekly weight average, waist, and lifts.',
+          ba_before_t: 'Age 14 · 42 kg',
+          ba_before_s: '178 cm · Starting point',
+          ba_after_t: 'Today · 86 kg',
+          ba_after_s: '190 cm · ~10% BF · Natural',
+          juan_eyebrow: 'The Author',
+          juan_h2: 'About Juan Richie',
+          juan_bio: 'Skinny and bullied at 14, Juan spent 4–5 hours a day studying sports science and testing everything on himself first. Today he is 86 kg at 190 cm, ~10% body fat naturally, and a powerlifting medalist.',
+          st_gain: '42 → 86 kg',
+          st_bf: 'Natural body fat',
+          st_ref_v: '~55 studies',
+          st_ref: 'Cited inside',
+          juan_quote: '"I wrote the exact guide I wish someone handed me at 42 kg — clear science, plain words, ready to use in your next workout."',
+          faq_eyebrow: 'FAQ',
+          faq_h2: 'Common questions',
+          faq_sub: 'Still have a question?',
+          faq_wa: 'Ask on WhatsApp',
+          q1: 'How do I receive the ebook and Excel file?',
+          a1: 'Right after paying, the download link for the Bahasa Indonesia PDF, English PDF, and free Excel tracker appears on screen right away. You keep every file forever.',
+          q2: 'Which payment methods are supported?',
+          a2: 'You can pay with QRIS, GoPay, OVO, DANA, ShopeePay, bank transfer (Virtual Account), and credit card. One-time payment of Rp 249.000, no subscription.',
+          q3: 'What is the refund policy?',
+          a3: 'Because this is a digital product with an instant download link, all sales are final and non-refundable. If you ever have trouble downloading, message us on WhatsApp and we will resend your files.',
+          q4: 'Is this suitable for beginners, women, or a regular gym?',
+          a4: 'Yes. Built for beginners and experienced lifters alike, men and women. The exercise library includes barbell, dumbbell, and machine swaps for any standard gym — no supplements required.',
+          final_summary: 'Bahasa Indonesia + English PDFs · Free Excel tracker',
+          final_flow: 'Pay once. Instant PDF and Excel download.',
+          footer_book: 'The Blueprint to Building Your Dream Body',
+          footer_policy: 'Digital product (PDF + Excel) · Final sale, instant download access',
+          dock_sub: 'ID + EN PDF · Free Excel',
           modal_title: 'Store opens soon',
-          modal_body: 'Automatic checkout (QRIS, e-wallets, bank transfer) is opening soon. Want early access or have a question first?',
-          modal_wa: 'WhatsApp support',
+          modal_body: 'Automatic checkout (QRIS, e-wallet, Virtual Account, card) is opening soon. Want early access or have a question first?',
+          modal_wa: 'Ask on WhatsApp',
           modal_close: 'Close',
-          zoom_in: 'Zoom in',
-          zoom_out: 'Reset 1×',
-          lightbox_note: 'Included in both Indonesian & English PDFs.',
-          excel_modal_title: 'Bonus Excel tracker',
-          excel_modal_note: 'Sample data · Works in Excel & Google Sheets.',
-          excel_tag: 'Sample data',
-          ex_col_w: 'Week',
-          ex_col_bw: 'Weight (kg)',
-          ex_w1: 'Week 1',
-          ex_w2: 'Week 2',
-          ex_w3: 'Week 3',
-          ex_w4: 'Week 4',
-          excel_chart_cap: 'Weekly body weight & lift trend',
+          lightbox_note: 'Full pages are included in both the Bahasa Indonesia & English PDFs.',
           wa_ask_msg: 'Hi Juan, I have a question about The Blueprint to Building Your Dream Body ebook.'
         }
       };
 
       let currentLang = 'id';
-      let activeViewerMode = 'book'; // 'book' | 'excel'
-      let activeBookTab = 0;
-      let isZoomed = false;
-      let lastInteractionAt = 0;
-      let isBookDragging = false;
-      let lastFocusedEl = null;
-
-      function noteInteraction() {
-        lastInteractionAt = performance.now();
-      }
-
       const langButtons = document.querySelectorAll('.lang-btn');
       const checkoutButtons = document.querySelectorAll('[data-checkout-btn]');
-      const waLinks = document.querySelectorAll('[data-wa-link]');
+      const waLinks = document.querySelectorAll('[data-wa-ask], [data-wa-fallback]');
 
       function updateWaLinks() {
         const msg = copy[currentLang].wa_ask_msg;
         const href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(msg);
         waLinks.forEach(function (a) { a.href = href; });
-      }
-
-      function syncViewerText() {
-        const dict = copy[currentLang];
-        if (activeViewerMode === 'excel') {
-          lightboxTitle.textContent = dict.excel_modal_title;
-          lightboxNote.textContent = dict.excel_modal_note;
-        } else {
-          const page = bookPages[activeBookTab];
-          lightboxTitle.textContent = dict[page.titleKey] + ' · ' + dict[page.pgKey];
-          lightboxImg.alt = dict[page.titleKey];
-          lightboxNote.textContent = dict.lightbox_note;
-          lightboxZoomBtn.textContent = isZoomed ? dict.zoom_out : dict.zoom_in;
-        }
       }
 
       function applyLanguage(lang) {
@@ -2417,98 +2981,40 @@
         document.documentElement.lang = lang;
         document.title = dict.page_title;
         langButtons.forEach(function (btn) {
-          const active = btn.getAttribute('data-lang') === lang;
-          btn.classList.toggle('is-active', active);
-          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+          btn.classList.toggle('is-active', btn.getAttribute('data-lang') === lang);
         });
         document.querySelectorAll('[data-i18n]').forEach(function (el) {
           const key = el.getAttribute('data-i18n');
           if (dict[key]) el.textContent = dict[key];
         });
         updateWaLinks();
-        syncViewerText();
       }
 
       langButtons.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          noteInteraction();
           applyLanguage(btn.getAttribute('data-lang'));
         });
       });
 
-      document.querySelectorAll('.faq-item').forEach(function (item) {
-        item.addEventListener('toggle', noteInteraction);
-      });
-
       updateWaLinks();
 
-      /* ============================================================
-         MODALS WITH FOCUS RETURN
-         ============================================================ */
-      const buyPopup = document.getElementById('buyPopup');
-      const buyPopupSheet = document.getElementById('buyPopupSheet');
-      const buyPopupClose = document.getElementById('buyPopupClose');
-      const buyPopupLater = document.getElementById('buyPopupLater');
-
+      /* Checkout URL vs. Store-Opens-Soon Sheet */
       const sheetBackdrop = document.getElementById('checkoutSheet');
       const sheetClose = document.getElementById('sheetClose');
       const sheetDismiss = document.getElementById('sheetDismiss');
 
-      const previewModal = document.getElementById('previewModal');
-      const lightboxClose = document.getElementById('lightboxClose');
-      const lightboxTitle = document.getElementById('lightboxTitle');
-      const lightboxTabs = document.getElementById('lightboxTabs');
-      const lightboxStage = document.getElementById('lightboxStage');
-      const lightboxImg = document.getElementById('lightboxImg');
-      const lightboxZoomBtn = document.getElementById('lightboxZoomBtn');
-      const lightboxNote = document.getElementById('lightboxNote');
-      const excelPanel = document.getElementById('excelPanel');
-
-      function openModal(el, triggerEl) {
-        lastFocusedEl = triggerEl || document.activeElement;
+      function openModal(el) {
         el.classList.add('is-open');
         el.setAttribute('aria-hidden', 'false');
         document.body.classList.add('modal-open');
-        const focusTarget = el.querySelector('.modal-close, a[href], button');
-        if (focusTarget) {
-          window.setTimeout(function () {
-            try { focusTarget.focus({ preventScroll: true }); } catch (_) {}
-          }, 40);
-        }
       }
 
       function closeModal(el) {
-        if (!el.classList.contains('is-open')) return;
         el.classList.remove('is-open');
         el.setAttribute('aria-hidden', 'true');
         if (!document.querySelector('.modal-backdrop.is-open')) {
           document.body.classList.remove('modal-open');
         }
-        if (lastFocusedEl && typeof lastFocusedEl.focus === 'function' && document.contains(lastFocusedEl)) {
-          try { lastFocusedEl.focus({ preventScroll: true }); } catch (_) {}
-        }
-        lastFocusedEl = null;
-      }
-
-      function isAnyModalOpen() {
-        return Boolean(document.querySelector('.modal-backdrop.is-open'));
-      }
-
-      /* ============================================================
-         CHECKOUT_URL LOGIC (Direct native href when set; sheet while empty)
-         ============================================================ */
-      let popupDone = false;
-      try {
-        if (sessionStorage.getItem(POPUP_STORAGE_KEY) === '1') {
-          popupDone = true;
-        }
-      } catch (_) {}
-
-      function markPopupDone() {
-        popupDone = true;
-        try {
-          sessionStorage.setItem(POPUP_STORAGE_KEY, '1');
-        } catch (_) {}
       }
 
       const trimmedCheckout = CHECKOUT_URL.trim();
@@ -2517,17 +3023,12 @@
           btn.href = trimmedCheckout;
         }
         btn.addEventListener('click', function (e) {
-          noteInteraction();
-          markPopupDone();
-          if (trimmedCheckout) {
-            // Allow native <a> navigation straight to checkout (best for TikTok in-app browser)
-            if (buyPopup.classList.contains('is-open')) closeModal(buyPopup);
-            return;
-          }
           e.preventDefault();
-          if (buyPopup.classList.contains('is-open')) closeModal(buyPopup);
-          if (previewModal.classList.contains('is-open')) closeModal(previewModal);
-          openModal(sheetBackdrop, btn);
+          if (trimmedCheckout) {
+            window.location.href = trimmedCheckout;
+          } else {
+            openModal(sheetBackdrop);
+          }
         });
       });
 
@@ -2537,268 +3038,122 @@
         if (e.target === sheetBackdrop) closeModal(sheetBackdrop);
       });
 
-      /* ============================================================
-         PREVIEW VIEWER (Book Pages w/ Zoom + Contents + Excel Sample)
-         ============================================================ */
-      function setZoom(zoomed) {
-        isZoomed = zoomed;
-        lightboxStage.classList.toggle('is-zoomed', zoomed);
-        lightboxStage.scrollTop = 0;
-        lightboxStage.scrollLeft = 0;
-        const dict = copy[currentLang];
-        lightboxZoomBtn.textContent = zoomed ? dict.zoom_out : dict.zoom_in;
-        lightboxZoomBtn.setAttribute('aria-pressed', zoomed ? 'true' : 'false');
-      }
-
-      function showBookTab(index) {
-        activeViewerMode = 'book';
-        activeBookTab = index;
-        setZoom(false);
-        lightboxTabs.style.display = 'flex';
-        lightboxZoomBtn.style.display = 'inline-flex';
-        lightboxStage.style.display = 'block';
-        excelPanel.classList.remove('is-active');
-
-        const page = bookPages[index];
-        lightboxImg.src = page.src;
-        lightboxTabs.querySelectorAll('.lightbox-tab').forEach(function (tab, i) {
-          const active = i === index;
-          tab.classList.toggle('is-active', active);
-          tab.setAttribute('aria-selected', active ? 'true' : 'false');
-        });
-        syncViewerText();
-      }
-
-      function showExcelSample() {
-        activeViewerMode = 'excel';
-        setZoom(false);
-        lightboxTabs.style.display = 'none';
-        lightboxZoomBtn.style.display = 'none';
-        lightboxStage.style.display = 'none';
-        excelPanel.classList.add('is-active');
-        syncViewerText();
-      }
-
-      document.querySelectorAll('[data-open-book-tab]').forEach(function (trigger) {
-        trigger.addEventListener('click', function () {
-          noteInteraction();
-          const idx = parseInt(trigger.getAttribute('data-open-book-tab'), 10) || 0;
-          showBookTab(idx);
-          openModal(previewModal, trigger);
+      /* Excel Tracker Mobile Tabs (Table | Chart) */
+      const sheetTabBtns = document.querySelectorAll('[data-sheet-tab]');
+      const sheetPanels = document.querySelectorAll('[data-sheet-panel]');
+      sheetTabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const target = btn.getAttribute('data-sheet-tab');
+          sheetTabBtns.forEach(function (b) {
+            const active = b.getAttribute('data-sheet-tab') === target;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          sheetPanels.forEach(function (p) {
+            p.classList.toggle('is-active', p.getAttribute('data-sheet-panel') === target);
+          });
         });
       });
 
-      const openExcelBtn = document.getElementById('openExcelSample');
-      if (openExcelBtn) {
-        openExcelBtn.addEventListener('click', function () {
-          noteInteraction();
-          showExcelSample();
-          openModal(previewModal, openExcelBtn);
-        });
-      }
-
-      lightboxTabs.querySelectorAll('[data-viewer-tab]').forEach(function (tab) {
-        tab.addEventListener('click', function () {
-          noteInteraction();
-          const idx = parseInt(tab.getAttribute('data-viewer-tab'), 10) || 0;
-          showBookTab(idx);
-        });
-      });
-
-      lightboxZoomBtn.addEventListener('click', function () {
-        setZoom(!isZoomed);
-      });
-
-      lightboxImg.addEventListener('click', function () {
-        setZoom(!isZoomed);
-      });
-
-      lightboxClose.addEventListener('click', function () { closeModal(previewModal); });
-      previewModal.addEventListener('click', function (e) {
-        if (e.target === previewModal) closeModal(previewModal);
-      });
-
-      /* ============================================================
-         STICKY BUY HANDOFF (Single Breakpoint at 900px + Tab-Order Safe)
-         Show dock (<900px) or header CTA (>=900px) whenever neither the
-         full hero button nor the full final button is in usable viewport.
-         ============================================================ */
-      const siteHeader = document.getElementById('siteHeader');
-      const heroBuyBtn = document.getElementById('heroBuyBtn');
-      const finalBuyBtn = document.getElementById('finalBuyBtn');
-      const finalOffer = document.getElementById('finalOffer');
-      const mobileDock = document.getElementById('mobileDock');
-      const dockBuyBtn = document.getElementById('dockBuyBtn');
-      const headerCta = document.getElementById('headerCta');
-
-      function getHeaderBottom() {
-        return siteHeader ? Math.max(0, siteHeader.getBoundingClientRect().bottom) : 48;
-      }
-
-      function isElFullyInUsableViewport(el, topBound, bottomBound) {
-        if (!el) return false;
-        const r = el.getBoundingClientRect();
-        return r.top >= topBound && r.bottom <= bottomBound;
-      }
-
-      function updateStickyControls() {
-        const headerBottom = getHeaderBottom();
-        const vh = window.innerHeight || document.documentElement.clientHeight;
-        const isDesktop = window.innerWidth >= 900;
-
-        const heroVisible = isElFullyInUsableViewport(heroBuyBtn, headerBottom, vh);
-        const finalVisible = isElFullyInUsableViewport(finalBuyBtn, headerBottom, vh);
-        const showPersistent = !(heroVisible || finalVisible);
-
-        const showDock = showPersistent && !isDesktop;
-        const showHeaderCta = showPersistent && isDesktop;
-
-        if (mobileDock && dockBuyBtn) {
-          mobileDock.classList.toggle('is-visible', showDock);
-          mobileDock.setAttribute('aria-hidden', showDock ? 'false' : 'true');
-          dockBuyBtn.tabIndex = showDock ? 0 : -1;
-        }
-
-        if (headerCta) {
-          headerCta.classList.toggle('is-visible', showHeaderCta);
-          headerCta.setAttribute('aria-hidden', showHeaderCta ? 'false' : 'true');
-          headerCta.tabIndex = showHeaderCta ? 0 : -1;
-        }
-      }
-
-      /* ============================================================
-         QUIET BUY REMINDER POPUP
-         Eligible at 12s OR 50% scroll, then waits until hero button has
-         passed above usable viewport & scroll settles (~700ms). Skips
-         during preview, active interaction, or final offer.
-         ============================================================ */
-      let popupEligible = false;
-      let scrollSettleTimer = null;
-
-      function dismissBuyPopup() {
-        markPopupDone();
-        buyPopupSheet.style.transform = '';
-        buyPopupSheet.classList.remove('is-swiping');
-        closeModal(buyPopup);
-      }
-
-      function maybeShowReminder() {
-        if (popupDone || !popupEligible) return;
-        if (isAnyModalOpen()) return;
-        if (isBookDragging) return;
-        if (performance.now() - lastInteractionAt < 1200) return;
-
-        const headerBottom = getHeaderBottom();
-        const vh = window.innerHeight || document.documentElement.clientHeight;
-
-        const heroRect = heroBuyBtn ? heroBuyBtn.getBoundingClientRect() : null;
-        const heroPassedAbove = heroRect ? heroRect.bottom <= headerBottom : false;
-        if (!heroPassedAbove) return;
-
-        const offerRect = finalOffer ? finalOffer.getBoundingClientRect() : null;
-        const finalOfferVisible = offerRect ? (offerRect.top < vh && offerRect.bottom > headerBottom) : false;
-        if (finalOfferVisible) return;
-
-        markPopupDone();
-        openModal(buyPopup, null);
-      }
-
-      function scheduleReminderCheck() {
-        if (popupDone) return;
-        if (scrollSettleTimer) window.clearTimeout(scrollSettleTimer);
-        scrollSettleTimer = window.setTimeout(maybeShowReminder, 700);
-      }
-
-      if (!popupDone) {
-        window.setTimeout(function () {
-          popupEligible = true;
-          scheduleReminderCheck();
-        }, 12000);
-      }
-
-      buyPopupClose.addEventListener('click', dismissBuyPopup);
-      buyPopupLater.addEventListener('click', dismissBuyPopup);
-      buyPopup.addEventListener('click', function (e) {
-        if (e.target === buyPopup) dismissBuyPopup();
-      });
-
-      /* Swipe-down dismissal for Buy Reminder Sheet */
-      let swipeStartY = 0;
-      let swipeDy = 0;
-      let swiping = false;
-
-      buyPopupSheet.addEventListener('touchstart', function (e) {
-        if (e.touches.length !== 1) return;
-        swipeStartY = e.touches[0].clientY;
-        swipeDy = 0;
-        swiping = true;
-        buyPopupSheet.classList.add('is-swiping');
-      }, { passive: true });
-
-      buyPopupSheet.addEventListener('touchmove', function (e) {
-        if (!swiping || e.touches.length !== 1) return;
-        const dy = e.touches[0].clientY - swipeStartY;
-        if (dy > 0) {
-          swipeDy = dy;
-          buyPopupSheet.style.transform = 'translateY(' + dy + 'px)';
-        }
-      }, { passive: true });
-
-      function finishPopupSwipe() {
-        if (!swiping) return;
-        swiping = false;
-        buyPopupSheet.classList.remove('is-swiping');
-        if (swipeDy > 64) {
-          dismissBuyPopup();
-        } else {
-          buyPopupSheet.style.transform = '';
-        }
-      }
-
-      buyPopupSheet.addEventListener('touchend', finishPopupSwipe);
-      buyPopupSheet.addEventListener('touchcancel', finishPopupSwipe);
-
-      /* Unified Scroll & Resize Handler */
-      let scrollRaf = false;
-      function onScroll() {
-        if (!popupDone) {
-          const y = window.scrollY || window.pageYOffset;
-          const scrollable = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-          if (y > 180 && (y / scrollable) >= 0.5) {
-            popupEligible = true;
-          }
-          scheduleReminderCheck();
-        }
-        if (!scrollRaf) {
-          scrollRaf = true;
-          requestAnimationFrame(function () {
-            scrollRaf = false;
-            updateStickyControls();
+      /* Book Preview Swipe Indicator + Lightbox */
+      const peekStrip = document.getElementById('peekStrip');
+      const peekCounter = document.getElementById('peekCounter');
+      const peekDots = document.querySelectorAll('#peekDots .peek-dot');
+      if (peekStrip && peekCounter && peekDots.length) {
+        const items = peekStrip.querySelectorAll('.peek-item');
+        function updatePeekIndicator() {
+          const stripLeft = peekStrip.scrollLeft;
+          const cardStep = items[0] ? items[0].offsetWidth + 12 : 308;
+          const idx = Math.max(0, Math.min(items.length - 1, Math.round(stripLeft / cardStep)));
+          peekCounter.textContent = (idx + 1) + ' / ' + items.length;
+          peekDots.forEach(function (d, i) {
+            d.classList.toggle('is-active', i === idx);
           });
         }
+        peekStrip.addEventListener('scroll', updatePeekIndicator, { passive: true });
       }
 
-      window.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', updateStickyControls, { passive: true });
-      window.addEventListener('orientationchange', updateStickyControls, { passive: true });
-      updateStickyControls();
+      const lightbox = document.getElementById('peekLightbox');
+      const lightboxClose = document.getElementById('lightboxClose');
+      const lightboxTitle = document.getElementById('lightboxTitle');
+      const lightboxStage = document.getElementById('lightboxStage');
+      const lightboxImg = document.getElementById('lightboxImg');
 
-      /* Escape Key Closes Active Modal */
+      document.querySelectorAll('[data-lightbox-src]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const src = trigger.getAttribute('data-lightbox-src');
+          const titleKey = trigger.getAttribute('data-lightbox-key');
+          const pgKey = trigger.getAttribute('data-lightbox-pg-key');
+          const isTeaser = trigger.getAttribute('data-lightbox-teaser') === 'true';
+          const dict = copy[currentLang];
+
+          lightboxTitle.textContent = (dict[titleKey] || '') + ' · ' + (dict[pgKey] || '');
+          lightboxImg.src = src;
+          lightboxImg.alt = dict[titleKey] || '';
+          lightboxStage.classList.toggle('is-teaser', isTeaser);
+          lightboxStage.classList.toggle('is-full', !isTeaser);
+          openModal(lightbox);
+        });
+      });
+
+      lightboxClose.addEventListener('click', function () { closeModal(lightbox); });
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeModal(lightbox);
+      });
+
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') {
-          if (buyPopup.classList.contains('is-open')) dismissBuyPopup();
-          else if (sheetBackdrop.classList.contains('is-open')) closeModal(sheetBackdrop);
-          else if (previewModal.classList.contains('is-open')) closeModal(previewModal);
+          if (sheetBackdrop.classList.contains('is-open')) closeModal(sheetBackdrop);
+          if (lightbox.classList.contains('is-open')) closeModal(lightbox);
         }
       });
 
-      /* ============================================================
-         SHARP 3D BOOK CONTROLLER (Static -8deg rest, NO idle wobble,
-         drag & keyboard rotation on demand, touch-scroll safe)
-         ============================================================ */
+      /* Sticky Mobile Dock & Desktop Header CTA Visibility
+         - Hidden at top until Hero Buy CTA completely scrolls above viewport
+         - Hidden again when Final Offer or Footer enters viewport */
+      const heroBuyBtn = document.getElementById('heroBuyBtn');
+      const finalOffer = document.getElementById('finalOffer');
+      const siteFooter = document.getElementById('siteFooter');
+      const mobileDock = document.getElementById('mobileDock');
+      const headerCta = document.getElementById('headerCta');
+
+      let heroPastTop = false;
+      let bottomVisible = false;
+
+      function syncStickyCta() {
+        const showDock = heroPastTop && !bottomVisible;
+        if (mobileDock) mobileDock.classList.toggle('is-visible', showDock);
+        if (headerCta) headerCta.classList.toggle('is-visible', heroPastTop);
+      }
+
+      if ('IntersectionObserver' in window && heroBuyBtn && finalOffer && siteFooter) {
+        const heroObserver = new IntersectionObserver(function (entries) {
+          const entry = entries[0];
+          heroPastTop = !entry.isIntersecting && entry.boundingClientRect.bottom <= 56;
+          syncStickyCta();
+        }, { threshold: 0 });
+        heroObserver.observe(heroBuyBtn);
+
+        let finalInView = false;
+        let footerInView = false;
+        const bottomObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.target === finalOffer) finalInView = entry.isIntersecting;
+            if (entry.target === siteFooter) footerInView = entry.isIntersecting;
+          });
+          bottomVisible = finalInView || footerInView;
+          syncStickyCta();
+        }, { rootMargin: '0px 0px 48px 0px', threshold: 0 });
+        bottomObserver.observe(finalOffer);
+        bottomObserver.observe(siteFooter);
+      }
+
+      /* Sharp 3D Book Controller
+         - Shallow resting angle (-11deg), front cover anchored near Z=0 for crisp text
+         - Subtle slow breathing sway at rest (respects prefers-reduced-motion)
+         - Smooth horizontal drag (±32deg) with zero vertical touch-scroll blocking */
       const scene = document.getElementById('bookScene');
       const book = document.getElementById('book3d');
-
       if (scene && book) {
         const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
         let reducedMotion = reducedMotionQuery.matches;
@@ -2808,86 +3163,45 @@
           });
         }
 
-        const REST_Y = -8;
-        const REST_X = 1;
-        const MAX_DRAG_Y = 38;
+        const REST_Y = -11;
+        const REST_X = 2;
+        const MAX_DRAG_Y = 34;
 
         let rotY = REST_Y;
         let rotX = REST_X;
         let pointerActive = false;
         let activePointerId = null;
         let dragLocked = false;
+        let isDragging = false;
+        let userHoldUntil = 0;
         let startX = 0;
         let startY = 0;
         let lastX = 0;
         let lastY = 0;
-        let settleRaf = 0;
-        let settleTimer = 0;
-        let settleLast = 0;
+        let isVisible = true;
+        let phase = 0;
+        let lastTime = performance.now();
 
-        function getHalfDepth() {
-          return window.innerWidth >= 900 ? -10 : -5;
-        }
+        let halfDepth = window.innerWidth >= 900 ? -15 : -10;
+        window.addEventListener('resize', function () {
+          halfDepth = window.innerWidth >= 900 ? -15 : -10;
+          renderBook();
+        }, { passive: true });
 
         function renderBook() {
           book.style.transform =
-            'translateZ(' + getHalfDepth() + 'px) rotateX(' + rotX.toFixed(2) + 'deg) rotateY(' + rotY.toFixed(2) + 'deg)';
+            'translateZ(' + halfDepth + 'px) rotateX(' + rotX.toFixed(2) + 'deg) rotateY(' + rotY.toFixed(2) + 'deg)';
         }
-
-        function stopSettle() {
-          if (settleTimer) {
-            window.clearTimeout(settleTimer);
-            settleTimer = 0;
-          }
-          if (settleRaf) {
-            cancelAnimationFrame(settleRaf);
-            settleRaf = 0;
-          }
-        }
-
-        function scheduleReturnToRest(delayMs) {
-          stopSettle();
-          settleTimer = window.setTimeout(function () {
-            settleTimer = 0;
-            if (reducedMotion) {
-              rotY = REST_Y;
-              rotX = REST_X;
-              renderBook();
-              return;
-            }
-            settleLast = performance.now();
-            function step(now) {
-              const dt = Math.min(0.05, (now - settleLast) / 1000);
-              settleLast = now;
-              rotY += (REST_Y - rotY) * Math.min(1, dt * 6);
-              rotX += (REST_X - rotX) * Math.min(1, dt * 6);
-              if (Math.abs(rotY - REST_Y) < 0.08 && Math.abs(rotX - REST_X) < 0.08) {
-                rotY = REST_Y;
-                rotX = REST_X;
-                renderBook();
-                settleRaf = 0;
-                return;
-              }
-              renderBook();
-              settleRaf = requestAnimationFrame(step);
-            }
-            settleRaf = requestAnimationFrame(step);
-          }, delayMs);
-        }
-
-        window.addEventListener('resize', renderBook, { passive: true });
 
         scene.addEventListener('pointerdown', function (e) {
           if (e.pointerType === 'mouse' && e.button !== 0) return;
-          stopSettle();
           pointerActive = true;
           activePointerId = e.pointerId;
           dragLocked = e.pointerType !== 'touch';
-          isBookDragging = dragLocked;
+          isDragging = dragLocked;
           startX = lastX = e.clientX;
           startY = lastY = e.clientY;
           if (dragLocked) {
-            noteInteraction();
             scene.classList.add('is-dragging');
             try { scene.setPointerCapture(e.pointerId); } catch (_) {}
           }
@@ -2902,14 +3216,14 @@
             const totalDx = Math.abs(e.clientX - startX);
             const totalDy = Math.abs(e.clientY - startY);
             if (totalDx < 8 && totalDy < 8) return;
+            /* Never block vertical touch scrolling */
             if (totalDy >= totalDx * 0.85) {
               pointerActive = false;
               activePointerId = null;
               return;
             }
             dragLocked = true;
-            isBookDragging = true;
-            noteInteraction();
+            isDragging = true;
             scene.classList.add('is-dragging');
             try { scene.setPointerCapture(e.pointerId); } catch (_) {}
           }
@@ -2923,18 +3237,15 @@
 
         function endPointer(e) {
           if (!pointerActive || e.pointerId !== activePointerId) return;
-          const wasDragging = dragLocked;
           if (dragLocked) {
             try { scene.releasePointerCapture(e.pointerId); } catch (_) {}
+            userHoldUntil = performance.now() + 2000;
           }
           pointerActive = false;
           activePointerId = null;
           dragLocked = false;
-          isBookDragging = false;
+          isDragging = false;
           scene.classList.remove('is-dragging');
-          if (wasDragging) {
-            scheduleReturnToRest(1600);
-          }
         }
 
         scene.addEventListener('pointerup', endPointer);
@@ -2943,22 +3254,48 @@
         scene.addEventListener('keydown', function (e) {
           if (e.key === 'ArrowLeft') {
             e.preventDefault();
-            noteInteraction();
-            stopSettle();
             rotY = Math.max(REST_Y - MAX_DRAG_Y, rotY - 10);
+            userHoldUntil = performance.now() + 2200;
             renderBook();
-            scheduleReturnToRest(2000);
           } else if (e.key === 'ArrowRight') {
             e.preventDefault();
-            noteInteraction();
-            stopSettle();
             rotY = Math.min(REST_Y + MAX_DRAG_Y, rotY + 10);
+            userHoldUntil = performance.now() + 2200;
             renderBook();
-            scheduleReturnToRest(2000);
           }
         });
 
+        if ('IntersectionObserver' in window) {
+          const io = new IntersectionObserver(function (entries) {
+            isVisible = entries[0].isIntersecting;
+          }, { threshold: 0.05 });
+          io.observe(scene);
+        }
+
+        function tick(now) {
+          const dt = Math.min(0.05, (now - lastTime) / 1000);
+          lastTime = now;
+
+          if (isVisible && !document.hidden && !isDragging) {
+            if (now >= userHoldUntil) {
+              if (!reducedMotion) {
+                phase += dt * 0.85;
+                const targetY = REST_Y + Math.sin(phase) * 3.5;
+                rotY += (targetY - rotY) * Math.min(1, dt * 3.2);
+                rotX += (REST_X - rotX) * Math.min(1, dt * 3.2);
+                renderBook();
+              } else if (Math.abs(rotY - REST_Y) > 0.05 || Math.abs(rotX - REST_X) > 0.05) {
+                rotY += (REST_Y - rotY) * Math.min(1, dt * 4);
+                rotX += (REST_X - rotX) * Math.min(1, dt * 4);
+                renderBook();
+              }
+            }
+          }
+          requestAnimationFrame(tick);
+        }
+
         renderBook();
+        requestAnimationFrame(tick);
       }
     })();
   </script>
