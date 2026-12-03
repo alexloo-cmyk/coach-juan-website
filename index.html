@@ -3,864 +3,2970 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>COACH JUAN — Physique Blueprint Ebooks &amp; 1-on-1 Coaching (Jakarta, Gading Serpong &amp; BSD)</title>
-  <meta
-    name="description"
-    content="Train with 5x Armwrestling Champion & Powerlifting Medalist Coach Juan. The Physique Blueprint, The Centurion Blueprint and The Gladiator Blueprint ($16.99 each), Online Coaching 10 Sessions ($100), and Live 1-on-1 ($120) in Jakarta, Gading Serpong & BSD."
-  />
+  <title>The Blueprint to Building Your Dream Body — Juan Richie</title>
+  <meta name="description" content="The Blueprint to Building Your Dream Body by Juan Richie: a 50+ page evidence-based ebook (English + Bahasa Indonesia) with a free Excel tracking sheet. $16.99, sent on WhatsApp." />
+  <meta property="og:title" content="The Blueprint to Building Your Dream Body — Juan Richie" />
+  <meta property="og:description" content="50+ page ebook (EN + ID) + free Excel tracking sheet. $16.99, sent on WhatsApp." />
+  <meta property="og:image" content="assets/book/cover.jpg" />
+  <meta property="og:type" content="product" />
+  <link rel="icon" href="assets/book/cover.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="styles.css?v=1126t" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-ivory: #faf7f2;
+      --bg-oat: #f1e9dc;
+      --bg-sand: #e7dbc8;
+      --surface: #ffffff;
+      --ink: #2c221c;
+      --ink-soft: #62544a;
+      --ink-muted: #8a7b6f;
+      --border: #e5dccf;
+      --border-strong: #d5c7b5;
+      --accent: #a84e30;
+      --accent-hover: #8f3f24;
+      --accent-soft: #f6e8e1;
+      --espresso: #332720;
+      --espresso-soft: #47382f;
+      --sheet-green: #2e6d49;
+      --sheet-green-bg: #eef5f0;
+      --sheet-grid: #e2dfd8;
+      --r-sm: 12px;
+      --r-md: 18px;
+      --r-lg: 24px;
+      --r-xl: 30px;
+      --r-pill: 999px;
+      --max-w: 1120px;
+      --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background: var(--bg-ivory);
+      line-height: 1.5;
+      font-size: 14px;
+      overflow-x: hidden;
+      padding-bottom: 76px;
+    }
+
+    @media (min-width: 768px) {
+      body {
+        font-size: 15px;
+        padding-bottom: 0;
+      }
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 32px;
+      }
+    }
+
+    /* Typography */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-style: normal;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      font-size: 27px;
+      color: var(--ink);
+      margin-top: 6px;
+    }
+
+    @media (min-width: 768px) {
+      .section-title {
+        font-size: 38px;
+      }
+    }
+
+    .section-sub {
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      margin-top: 6px;
+      max-width: 540px;
+      line-height: 1.5;
+    }
+
+    @media (min-width: 768px) {
+      .section-sub {
+        font-size: 15px;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 600;
+      font-size: 13.5px;
+      letter-spacing: 0.01em;
+      border-radius: var(--r-pill);
+      padding: 13px 22px;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.12s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink);
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    .wa-icon {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      height: 54px;
+    }
+
+    @media (min-width: 768px) {
+      .site-header {
+        height: 64px;
+      }
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .brand-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 26px;
+    }
+
+    @media (min-width: 900px) {
+      .header-nav {
+        display: flex;
+      }
+    }
+
+    .header-nav a {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-soft);
+      transition: color 0.15s ease;
+    }
+
+    .header-nav a:hover {
+      color: var(--ink);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: var(--r-pill);
+      background: var(--bg-oat);
+      border: 1px solid var(--border);
+    }
+
+    .lang-btn {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      padding: 5px 10px;
+      border-radius: var(--r-pill);
+      color: var(--ink-soft);
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn.is-active {
+      background: var(--espresso);
+      color: #ffffff;
+    }
+
+    .header-cta {
+      display: none;
+      padding: 9px 16px;
+      font-size: 12.5px;
+    }
+
+    @media (min-width: 768px) {
+      .header-cta {
+        display: inline-flex;
+      }
+    }
+
+    /* Section Spacing */
+    .section {
+      padding: 32px 0;
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding: 64px 0;
+      }
+    }
+
+    .section--oat {
+      background: var(--bg-oat);
+    }
+
+    /* Section 1: Hero */
+    .hero {
+      background: var(--bg-oat);
+      padding: 18px 0 26px;
+      border-bottom-left-radius: 28px;
+      border-bottom-right-radius: 28px;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        padding: 44px 0 56px;
+        border-bottom-left-radius: 40px;
+        border-bottom-right-radius: 40px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 48px;
+      }
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r-pill);
+      padding: 5px 12px;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+
+    .hero-pill-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-style: normal;
+      font-size: 32px;
+      line-height: 1.09;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin-top: 10px;
+    }
+
+    .hero-title .accent {
+      color: var(--accent);
+    }
+
+    @media (min-width: 768px) {
+      .hero-title {
+        font-size: 48px;
+        margin-top: 14px;
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .hero-title {
+        font-size: 54px;
+      }
+    }
+
+    .hero-sub {
+      margin-top: 8px;
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      max-width: 470px;
+    }
+
+    @media (min-width: 768px) {
+      .hero-sub {
+        font-size: 15.5px;
+        margin-top: 12px;
+      }
+    }
+
+    /* Mobile Hero Compact Side-by-Side Card */
+    .hero-mobile-card {
+      margin-top: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 12px;
+      display: grid;
+      grid-template-columns: 112px 1fr;
+      gap: 14px;
+      align-items: center;
+      box-shadow: 0 10px 26px rgba(44, 34, 28, 0.06);
+    }
+
+    @media (min-width: 900px) {
+      .hero-mobile-card {
+        display: none;
+      }
+    }
+
+    .hero-mobile-cover {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 3 / 4.24;
+      background: var(--bg-sand);
+    }
+
+    .hero-mobile-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
+    }
+
+    .price-main {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 28px;
+      line-height: 1;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .price-cur {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .hero-bullets {
+      list-style: none;
+      margin-top: 8px;
+      display: grid;
+      gap: 4px;
+    }
+
+    .hero-bullets li {
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      line-height: 1.3;
+    }
+
+    .hero-bullets li::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Hero Desktop Specs Row */
+    .hero-desktop-pills {
+      display: none;
+    }
+
+    @media (min-width: 900px) {
+      .hero-desktop-pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 20px;
+      }
+    }
+
+    .spec-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r-pill);
+      padding: 7px 13px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .spec-pill-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero-cta-row {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 768px) {
+      .hero-cta-row {
+        margin-top: 22px;
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .hero-cta-row .btn-full {
+        width: auto;
+      }
+    }
+
+    .hero-secondary-btn {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .hero-secondary-btn {
+        display: inline-flex;
+      }
+    }
+
+    .hero-note-row {
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--ink-soft);
+    }
+
+    @media (min-width: 768px) {
+      .hero-note-row {
+        justify-content: flex-start;
+        gap: 18px;
+        font-size: 12.5px;
+        margin-top: 12px;
+      }
+    }
+
+    .text-link {
+      font-weight: 600;
+      color: var(--ink);
+      border-bottom: 1px solid var(--border-strong);
+      padding-bottom: 1px;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .text-link:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Desktop Visual Stage */
+    .hero-stage {
+      display: none;
+    }
+
+    @media (min-width: 900px) {
+      .hero-stage {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+
+    .book-showcase {
+      position: relative;
+      width: 100%;
+      max-width: 430px;
+      padding: 18px 18px 22px;
+      background: var(--bg-sand);
+      border-radius: 32px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .book-cover-card {
+      position: relative;
+      z-index: 2;
+      width: 72%;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      box-shadow: 0 22px 44px rgba(44, 34, 28, 0.18);
+    }
+
+    .book-peek-card {
+      position: relative;
+      z-index: 1;
+      width: 44%;
+      margin-left: -18%;
+      margin-bottom: 10px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 14px 30px rgba(44, 34, 28, 0.12);
+    }
+
+    .book-price-pill {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 3;
+      background: var(--espresso);
+      color: #ffffff;
+      border-radius: var(--r-pill);
+      padding: 8px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      box-shadow: 0 8px 20px rgba(44, 34, 28, 0.2);
+    }
+
+    /* Section 2: Highlight — What You Get Bundle Stack */
+    .bundle-head {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .bundle-head {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+        margin-bottom: 26px;
+      }
+    }
+
+    .bundle-price-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      align-self: flex-start;
+      background: var(--bg-oat);
+      border: 1px solid var(--border);
+      border-radius: var(--r-pill);
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .bundle-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    @media (min-width: 900px) {
+      .bundle-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+      }
+    }
+
+    .bundle-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    @media (min-width: 768px) {
+      .bundle-card {
+        padding: 18px;
+        gap: 8px;
+      }
+    }
+
+    .bundle-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .bundle-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--bg-oat);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .bundle-icon svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      border-radius: var(--r-pill);
+      padding: 3px 9px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: var(--bg-oat);
+      color: var(--ink-soft);
+    }
+
+    .badge--accent {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .badge--green {
+      background: var(--sheet-green-bg);
+      color: var(--sheet-green);
+    }
+
+    .bundle-card h3 {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+      margin-top: 2px;
+    }
+
+    @media (min-width: 768px) {
+      .bundle-card h3 {
+        font-size: 14.5px;
+      }
+    }
+
+    .bundle-card p {
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      line-height: 1.4;
+    }
+
+    @media (min-width: 768px) {
+      .bundle-card p {
+        font-size: 12.5px;
+      }
+    }
+
+    /* Featured Excel Tracker Bundle Card */
+    .tracker-card {
+      margin-top: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 15px;
+      box-shadow: 0 10px 28px rgba(44, 34, 28, 0.05);
+    }
+
+    @media (min-width: 768px) {
+      .tracker-card {
+        margin-top: 16px;
+        padding: 24px;
+      }
+    }
+
+    .tracker-header {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .tracker-header {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+        margin-bottom: 16px;
+      }
+    }
+
+    .tracker-title-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tracker-title-row h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    @media (min-width: 768px) {
+      .tracker-title-row h3 {
+        font-size: 24px;
+      }
+    }
+
+    .tracker-desc {
+      font-size: 12px;
+      color: var(--ink-soft);
+      max-width: 560px;
+    }
+
+    @media (min-width: 768px) {
+      .tracker-desc {
+        font-size: 13.5px;
+      }
+    }
+
+    /* Realistic HTML/CSS Spreadsheet Mockup */
+    .sheet-window {
+      border: 1px solid #d7d2c9;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .sheet-topbar {
+      background: var(--sheet-green-bg);
+      border-bottom: 1px solid #d5e3d9;
+      padding: 8px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .sheet-filename {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #214e34;
+    }
+
+    .sheet-grid-mark {
+      width: 14px;
+      height: 14px;
+      border-radius: 4px;
+      background: var(--sheet-green);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5px;
+      padding: 3px;
+      flex-shrink: 0;
+    }
+
+    .sheet-grid-mark span {
+      background: #ffffff;
+      border-radius: 1px;
+    }
+
+    .sheet-fx {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 10px;
+      color: #3f6a50;
+      background: #ffffff;
+      border: 1px solid #cfe0d4;
+      border-radius: var(--r-pill);
+      padding: 2px 8px;
+      white-space: nowrap;
+    }
+
+    .sheet-body {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding: 10px;
+      background: #fbfaf7;
+    }
+
+    @media (min-width: 900px) {
+      .sheet-body {
+        grid-template-columns: 1.45fr 1fr;
+        gap: 14px;
+        padding: 14px;
+        align-items: stretch;
+      }
+    }
+
+    .sheet-table-wrap {
+      border: 1px solid var(--sheet-grid);
+      border-radius: 10px;
+      overflow-x: auto;
+      background: #ffffff;
+    }
+
+    .sheet-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10.5px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    @media (min-width: 768px) {
+      .sheet-table {
+        font-size: 11.5px;
+      }
+    }
+
+    .sheet-table th,
+    .sheet-table td {
+      border-right: 1px solid var(--sheet-grid);
+      border-bottom: 1px solid var(--sheet-grid);
+      padding: 5px 5px;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 768px) {
+      .sheet-table th,
+      .sheet-table td {
+        padding: 6px 8px;
+      }
+    }
+
+    .sheet-table th:last-child,
+    .sheet-table td:last-child {
+      border-right: none;
+    }
+
+    .sheet-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .sheet-col-letters th {
+      background: #f3f2ee;
+      color: #878278;
+      font-size: 9px;
+      font-weight: 600;
+      text-align: center;
+      padding: 3px 4px;
+    }
+
+    .sheet-col-head th {
+      background: #f7f5f0;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 9.5px;
+      text-align: right;
+    }
+
+    @media (min-width: 768px) {
+      .sheet-col-head th {
+        font-size: 10.5px;
+      }
+    }
+
+    .sheet-col-head th.col-left,
+    .sheet-table td.col-left {
+      text-align: left;
+    }
+
+    .sheet-row-num {
+      background: #f3f2ee;
+      color: #878278;
+      text-align: center !important;
+      font-size: 9.5px;
+      width: 22px;
+      padding-left: 3px !important;
+      padding-right: 3px !important;
+    }
+
+    .cell-avg {
+      background: #f3f9f5;
+      color: #1f5436;
+      font-weight: 700;
+    }
+
+    .cell-lift {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .col-desktop-only {
+      display: none;
+    }
+
+    @media (min-width: 640px) {
+      .col-desktop-only {
+        display: table-cell;
+      }
+    }
+
+    .sheet-bigsix-bar {
+      border-top: 1px solid var(--sheet-grid);
+      background: #f7f5f0;
+      padding: 5px 8px;
+      font-size: 9.5px;
+      color: var(--ink-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .sheet-bigsix-bar strong {
+      color: var(--ink);
+    }
+
+    /* Inline SVG Chart Panel Inside Sheet */
+    .sheet-chart-card {
+      border: 1px solid var(--sheet-grid);
+      border-radius: 10px;
+      background: #ffffff;
+      padding: 10px 12px 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .sheet-chart-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .sheet-chart-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .sheet-chart-delta {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--sheet-green);
+      background: var(--sheet-green-bg);
+      padding: 2px 8px;
+      border-radius: var(--r-pill);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sheet-chart-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .sheet-tabs {
+      background: #f1efe9;
+      border-top: 1px solid var(--sheet-grid);
+      padding: 6px 10px 0;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .sheet-tab {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding: 4px 10px 5px;
+      border-top-left-radius: 8px;
+      border-top-right-radius: 8px;
+    }
+
+    .sheet-tab.is-active {
+      background: #ffffff;
+      color: var(--sheet-green);
+      border: 1px solid var(--sheet-grid);
+      border-bottom: 2px solid var(--sheet-green);
+      margin-bottom: -1px;
+    }
+
+    /* Bundle Summary CTA Bar */
+    .bundle-cta-bar {
+      margin-top: 12px;
+      background: var(--espresso);
+      color: #faf7f2;
+      border-radius: 22px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .bundle-cta-bar {
+        margin-top: 16px;
+        padding: 20px 24px;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .bundle-cta-price {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .bundle-cta-num {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1;
+      color: #ffffff;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bundle-cta-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #dfd3c3;
+    }
+
+    .bundle-cta-sub {
+      font-size: 12px;
+      color: #d0c3b3;
+      margin-top: 4px;
+    }
+
+    /* Section 3: What You'll Learn (6 Points) + Quick Peek (3 Pages Max) */
+    .learn-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .learn-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+        margin-top: 22px;
+      }
+    }
+
+    .learn-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    @media (min-width: 768px) {
+      .learn-card {
+        padding: 16px 18px;
+        gap: 6px;
+      }
+    }
+
+    .learn-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 10.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .learn-card h3 {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+      margin-top: 2px;
+    }
+
+    .learn-card p {
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      line-height: 1.38;
+    }
+
+    @media (min-width: 768px) {
+      .learn-card h3 {
+        font-size: 14.5px;
+      }
+      .learn-card p {
+        font-size: 12.5px;
+      }
+    }
+
+    /* 3-Page Sneak Peek */
+    .peek-block {
+      margin-top: 26px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-strong);
+    }
+
+    @media (min-width: 768px) {
+      .peek-block {
+        margin-top: 36px;
+        padding-top: 32px;
+      }
+    }
+
+    .peek-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .peek-head h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .peek-head span {
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+
+    .peek-strip {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 6px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .peek-strip::-webkit-scrollbar {
+      height: 4px;
+    }
+
+    .peek-strip::-webkit-scrollbar-thumb {
+      background: var(--border-strong);
+      border-radius: var(--r-pill);
+    }
+
+    @media (min-width: 768px) {
+      .peek-strip {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        overflow: visible;
+        padding-bottom: 0;
+      }
+    }
+
+    .peek-card {
+      flex: 0 0 66%;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    @media (min-width: 768px) {
+      .peek-card {
+        flex: none;
+        padding: 12px;
+      }
+    }
+
+    .peek-frame {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 3 / 3.55;
+      background: #f5f1ec;
+    }
+
+    .peek-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    /* Protective frosted veil on the 2 teaser pages so content is not given away */
+    .peek-veil {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 48%;
+      background: linear-gradient(
+        180deg,
+        rgba(245, 241, 236, 0) 0%,
+        rgba(245, 241, 236, 0.72) 42%,
+        rgba(245, 241, 236, 0.96) 100%
+      );
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding-bottom: 12px;
+    }
+
+    .peek-veil-pill {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--ink);
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: var(--r-pill);
+      box-shadow: 0 4px 12px rgba(44, 34, 28, 0.08);
+    }
+
+    .peek-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 0 2px;
+    }
+
+    .peek-meta-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .peek-meta-pg {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: var(--bg-oat);
+      padding: 2px 8px;
+      border-radius: var(--r-pill);
+    }
+
+    /* Section 4: Goal Grid (Light Airy Photography) */
+    .goals-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    @media (min-width: 900px) {
+      .goals-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        margin-top: 24px;
+      }
+    }
+
+    .goal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .goal-img-wrap {
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(135deg, #efe7da 0%, #e4d7c4 100%);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .goal-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .goal-body {
+      padding: 10px 11px 12px;
+    }
+
+    @media (min-width: 768px) {
+      .goal-body {
+        padding: 14px 16px 16px;
+      }
+    }
+
+    .goal-body h3 {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .goal-body p {
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      margin-top: 3px;
+      line-height: 1.38;
+    }
+
+    @media (min-width: 768px) {
+      .goal-body h3 {
+        font-size: 14.5px;
+      }
+      .goal-body p {
+        font-size: 12.5px;
+      }
+    }
+
+    /* Section 5: Juan's Proof + Story (Combined & Compact) */
+    .juan-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .juan-grid {
+        grid-template-columns: 1fr 1.05fr;
+        gap: 44px;
+      }
+    }
+
+    .ba-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .ba-card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 3 / 3.8;
+      background: var(--bg-sand);
+      border: 1px solid var(--border);
+    }
+
+    .ba-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+    }
+
+    .ba-pill {
+      position: absolute;
+      top: 9px;
+      left: 9px;
+      background: rgba(250, 247, 242, 0.94);
+      color: var(--ink);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: var(--r-pill);
+    }
+
+    .ba-pill--after {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .ba-cap {
+      position: absolute;
+      left: 8px;
+      right: 8px;
+      bottom: 8px;
+      background: rgba(44, 34, 28, 0.78);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      color: #ffffff;
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 5px 9px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .juan-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 600px) {
+      .juan-stats {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .juan-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        margin-top: 18px;
+      }
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 10px 12px;
+    }
+
+    .stat-val {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-val--accent {
+      color: var(--accent);
+    }
+
+    .stat-lbl {
+      font-size: 11px;
+      color: var(--ink-soft);
+      margin-top: 2px;
+    }
+
+    .juan-quote {
+      margin-top: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 13px 15px;
+      font-size: 12.5px;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    .juan-quote cite {
+      display: block;
+      font-style: normal;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-top: 6px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    /* Section 6: How It Works + FAQ + Final Offer */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .steps-grid {
+        gap: 14px;
+        margin-top: 20px;
+      }
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 10px;
+    }
+
+    @media (min-width: 768px) {
+      .step-card {
+        padding: 18px;
+      }
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--bg-oat);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .step-card h3 {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 7px;
+      line-height: 1.25;
+    }
+
+    .step-card p {
+      font-size: 11px;
+      color: var(--ink-soft);
+      margin-top: 3px;
+      line-height: 1.38;
+    }
+
+    @media (min-width: 768px) {
+      .step-card h3 {
+        font-size: 14.5px;
+      }
+      .step-card p {
+        font-size: 13px;
+      }
+    }
+
+    .delivery-line {
+      margin-top: 10px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-soft);
+    }
+
+    /* Compact FAQ */
+    .faq-wrap {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 900px) {
+      .faq-wrap {
+        margin-top: 44px;
+        grid-template-columns: 0.72fr 1.28fr;
+        gap: 36px;
+        align-items: start;
+      }
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 13px 15px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-plus {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--bg-oat);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 600;
+      flex-shrink: 0;
+      transition: transform 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .faq-item[open] .faq-plus {
+      transform: rotate(45deg);
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .faq-answer {
+      padding: 0 15px 13px;
+      font-size: 12.5px;
+      color: var(--ink-soft);
+      line-height: 1.5;
+    }
+
+    /* Final Offer Card */
+    .final-card {
+      margin-top: 28px;
+      background: var(--bg-oat);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 18px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .final-card {
+        margin-top: 44px;
+        padding: 28px 32px;
+        grid-template-columns: 120px 1fr auto;
+        gap: 26px;
+      }
+    }
+
+    .final-cover-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .final-cover-row {
+        display: contents;
+      }
+    }
+
+    .final-cover {
+      width: 78px;
+      flex-shrink: 0;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 10px 22px rgba(44, 34, 28, 0.12);
+    }
+
+    @media (min-width: 768px) {
+      .final-cover {
+        width: 120px;
+      }
+    }
+
+    .final-info h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    @media (min-width: 768px) {
+      .final-info h3 {
+        font-size: 24px;
+      }
+    }
+
+    .final-info p {
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-top: 5px;
+    }
+
+    .final-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    @media (min-width: 768px) {
+      .final-actions {
+        min-width: 240px;
+      }
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--espresso);
+      color: #d6cab9;
+      padding: 22px 0;
+      font-size: 12px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    /* Sticky Mobile Buy Bar */
+    .mobile-buy-bar {
+      position: fixed;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      z-index: 70;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--r-pill);
+      padding: 7px 7px 7px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 12px 30px rgba(44, 34, 28, 0.16);
+    }
+
+    @media (min-width: 768px) {
+      .mobile-buy-bar {
+        display: none;
+      }
+    }
+
+    .mobile-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .mobile-bar-thumb {
+      width: 34px;
+      height: 44px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .mobile-bar-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .mobile-bar-price {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .mobile-bar-sub {
+      font-size: 10.5px;
+      color: var(--ink-soft);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 2px;
+    }
+
+    .mobile-bar-btn {
+      padding: 11px 16px;
+      font-size: 12.5px;
+      flex-shrink: 0;
+    }
+  </style>
 </head>
 <body>
 
-  <!-- Sticky Transparent -> White Navbar -->
-  <header class="site-header" id="siteHeader">
-    <div class="container nav-inner">
-      <div class="nav-left">
-        <a class="nav-link" href="#story">Story</a>
-        <a class="nav-link" href="#programs">Ebooks &amp; Diet</a>
-        <a class="nav-link" href="#programs">1-on-1 Coaching</a>
-        <a class="nav-link" href="#faq">Questions</a>
-      </div>
+  <!-- Sticky Light Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        COACH JUAN
+      </a>
 
-      <button class="mobile-menu-btn" id="mobileMenuOpen" aria-label="Open menu">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="3" y1="6" x2="21" y2="6" />
-          <line x1="3" y1="12" x2="21" y2="12" />
-          <line x1="3" y1="18" x2="21" y2="18" />
-        </svg>
-      </button>
+      <nav class="header-nav" aria-label="Page navigation">
+        <a href="#what-you-get" data-i18n="nav_get">What You Get</a>
+        <a href="#learn" data-i18n="nav_learn">What You'll Learn</a>
+        <a href="#juan" data-i18n="nav_juan">Juan's Story</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
 
-      <a class="brand-wordmark" href="#top">COACH JUAN</a>
-
-      <div class="nav-right">
-        <a class="nav-link" href="#proof">Proof</a>
-        <a class="nav-link" href="#method">Awards</a>
-        <button class="lang-toggle" id="langToggle" type="button">EN / ID</button>
-        <a class="nav-link" href="#programs">See plans</a>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="id">ID</button>
+        </div>
+        <a
+          href="https://wa.me/6281234567890?text=Hi%20Juan%2C%20I%20want%20to%20order%20The%20Blueprint%20to%20Building%20Your%20Dream%20Body%20(%2416.99)."
+          target="_blank"
+          rel="noopener"
+          class="btn btn-primary header-cta"
+          data-wa-order
+          data-i18n="header_cta"
+        >Get the Bundle · $16.99</a>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Navigation Drawer -->
-  <div class="mobile-drawer" id="mobileDrawer">
-    <div>
-      <div style="display:flex;justify-content:space-between;align-items:center;">
-        <span class="brand-wordmark">COACH JUAN</span>
-        <button id="mobileMenuClose" style="color:#fff;font-size:1.6rem;" aria-label="Close menu">&times;</button>
-      </div>
-      <div class="mobile-drawer-links">
-        <a href="#story">Juan's story</a>
-        <a href="#programs">Blueprint ebooks ($16.99)</a>
-        <a href="#programs">Online ($100) &amp; Live 1-on-1 ($120)</a>
-        <a href="#proof">Transformation Proof</a>
-        <a href="#method">Titles &amp; awards</a>
-        <a href="#faq">Questions</a>
-      </div>
-    </div>
-    <div>
-      <button class="btn-pill btn-white" style="width:100%;" type="button" data-open-quiz>Take 30s Plan Matcher</button>
-    </div>
-  </div>
+  <main id="top">
 
-  <!-- Section 1: Full-Bleed Dark Split Hero (Kinobody Signature Hero) -->
-  <section class="hero" id="top">
-    <div class="hero-bg-mosaic" aria-hidden="true">
-      <img src="assets/images/before-mirror.jpg" alt="" />
-      <img src="assets/images/after-gym.jpg" alt="" />
-      <img src="assets/images/after-track.jpg" alt="" />
-      <img src="assets/images/before-uniform.jpg" alt="" />
-      <img src="assets/images/after-back.jpg" alt="" />
-      <img src="assets/images/after-mandalika.jpg" alt="" />
-    </div>
-    <div class="hero-bg-gradient" aria-hidden="true"></div>
+    <!-- Section 1: Warm Light Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-pill">
+              <span class="hero-pill-dot" aria-hidden="true"></span>
+              <span data-i18n="hero_label">Foundational Fitness Blueprint · Juan Richie</span>
+            </div>
 
-    <div class="container hero-grid">
-      <div>
-        <h1 class="display-xl" data-i18n="heroTitle">From 42 kg to champion.</h1>
-        <p class="hero-sub serif" data-i18n="heroSub">Skinny and bullied at 14. 86 kg and 5 titles today. Now he coaches you.</p>
-        <span class="micro-label hero-kicker" data-i18n="heroKicker">5X 1ST PLACE ARMWRESTLING &bull; POWERLIFTING MEDALIST &bull; FROM $16.99</span>
-        <div class="hero-divider"></div>
+            <h1 class="hero-title">
+              <span data-i18n="hero_h1_top">The Blueprint to Building Your</span>
+              <span class="accent" data-i18n="hero_h1_accent">Dream Body</span>
+            </h1>
 
-        <div class="hero-actions">
-          <a href="#programs" class="btn-pill btn-white" data-i18n="heroCtaPrimary">See plans &amp; prices</a>
-          <button type="button" class="btn-pill btn-outline-light" data-open-quiz data-i18n="heroCtaSecondary">Help me choose</button>
+            <p class="hero-sub" data-i18n="hero_sub">
+              An evidence-based framework for your best physique — clear training, simple nutrition, and a free tracking sheet.
+            </p>
+
+            <!-- Phone compact side-by-side book + price card -->
+            <div class="hero-mobile-card">
+              <div class="hero-mobile-cover">
+                <img src="assets/book/cover.jpg" alt="The Blueprint to Building Your Dream Body cover by Juan Richie" />
+              </div>
+              <div>
+                <div class="price-row">
+                  <span class="price-main">$16.99</span>
+                  <span class="price-cur">USD</span>
+                </div>
+                <ul class="hero-bullets">
+                  <li data-i18n="hb_1">50+ page PDF (EN + ID free)</li>
+                  <li data-i18n="hb_2">Free Excel tracking sheet</li>
+                  <li data-i18n="hb_3">3- &amp; 4-day sample weeks</li>
+                  <li data-i18n="hb_4">Exercise library + checklist</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Desktop quick spec pills -->
+            <div class="hero-desktop-pills">
+              <span class="spec-pill"><span class="spec-pill-dot"></span><span data-i18n="sp_1">50+ Page PDF</span></span>
+              <span class="spec-pill"><span class="spec-pill-dot"></span><span data-i18n="sp_2">EN + Bahasa Indonesia Free</span></span>
+              <span class="spec-pill"><span class="spec-pill-dot"></span><span data-i18n="sp_3">Free Excel Tracking Sheet</span></span>
+            </div>
+
+            <div class="hero-cta-row">
+              <a
+                href="https://wa.me/6281234567890?text=Hi%20Juan%2C%20I%20want%20to%20order%20The%20Blueprint%20to%20Building%20Your%20Dream%20Body%20(%2416.99)."
+                target="_blank"
+                rel="noopener"
+                class="btn btn-primary btn-full"
+                data-wa-order
+              >
+                <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.25.7-1.45 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.65-3.06-1.32-5.06-4.4-5.21-4.61-.15-.2-1.24-1.65-1.24-3.15 0-1.5.78-2.24 1.06-2.54.28-.3.61-.38.81-.38.2 0 .41.01.58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.46.53-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.37 2.46 1.52.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.41-.25.68-.15.28.1 1.77.84 2.07.99.3.15.51.23.58.35.08.13.08.73-.17 1.43z"/></svg>
+                <span data-i18n="cta_order">Order on WhatsApp — $16.99</span>
+              </a>
+              <a href="#what-you-get" class="btn btn-outline hero-secondary-btn" data-i18n="cta_see_bundle">See What You Get</a>
+            </div>
+
+            <div class="hero-note-row">
+              <span data-i18n="delivery_note">Pay, then the PDFs and the sheet are sent to you on WhatsApp.</span>
+              <a
+                href="https://wa.me/6281234567890?text=Hi%20Juan%2C%20I%20have%20a%20question%20about%20the%20Blueprint%20ebook."
+                target="_blank"
+                rel="noopener"
+                class="text-link"
+                data-wa-ask
+                data-i18n="ask_juan"
+              >Ask Juan a question</a>
+            </div>
+          </div>
+
+          <!-- Desktop Book Stage -->
+          <div class="hero-stage">
+            <div class="book-showcase">
+              <span class="book-price-pill" data-i18n="stage_pill">$16.99 USD · EN + ID + Excel</span>
+              <div class="book-cover-card">
+                <img src="assets/book/cover.jpg" alt="The Blueprint to Building Your Dream Body cover" />
+              </div>
+              <div class="book-peek-card">
+                <img src="assets/book/page-02.jpg" alt="Contents page preview" />
+              </div>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="hero-showcase">
-        <div class="ba" id="heroBA" role="slider" tabindex="0" aria-label="Drag to compare Juan before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-          <img class="ba-img" src="assets/images/ba-after.jpg" alt="Juan today, 86 kg" fetchpriority="high" />
-          <div class="ba-before"><img class="ba-img" src="assets/images/ba-before.jpg" alt="Juan before, skinny teenager" /></div>
-          <span class="ba-tag ba-tag-l" data-i18n="baBefore">Before</span>
-          <span class="ba-tag ba-tag-r" data-i18n="baAfter">Now &middot; 86 kg</span>
-          <span class="ba-line" aria-hidden="true"><span class="ba-knob">&#8596;</span></span>
+    <!-- Section 2: HIGHLIGHT — What You Get (Product Bundle Stack + Excel Tracker Preview) -->
+    <section class="section" id="what-you-get">
+      <div class="container">
+        <div class="bundle-head">
+          <div>
+            <span class="eyebrow" data-i18n="get_eyebrow">What You Get</span>
+            <h2 class="section-title" data-i18n="get_h2">The full bundle. One price.</h2>
+            <p class="section-sub" data-i18n="get_sub">
+              Everything you need to start training, dial in food, and log real weekly progress.
+            </p>
+          </div>
+          <span class="bundle-price-chip" data-i18n="get_chip">$16.99 USD · One-time payment</span>
         </div>
-        <ul class="hero-stats">
-          <li><strong>5<small>x</small></strong><span data-i18n="st1">1st place armwrestling</span></li>
-          <li><strong>7</strong><span data-i18n="st2">podiums</span></li>
-          <li><strong>+44 <small>kg</small></strong><span data-i18n="st3">since age 14</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
 
-  <!-- Section 4: Undeniable Proof on Warm Stone #EDEDE6 -->
-  <section class="section-stone" id="proof">
-    <div class="container proof-grid">
-      <div class="proof-copy">
-        <h2 class="display-lg" data-i18n="proofTitle">Real results</h2>
-        <p class="serif" data-i18n="proofBody">
-          Real fat loss. Real lean muscle. From dramatic client body recompositions to Juan's own journey from
-          super-skinny teenager to 5x 1st Place Armwrestling Champion — the system works for every starting point.
+        <!-- 4 Core Book & Plan Items -->
+        <div class="bundle-grid">
+          <div class="bundle-card">
+            <div class="bundle-card-top">
+              <span class="bundle-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              </span>
+              <span class="badge" data-i18n="b1_badge">50+ Pages</span>
+            </div>
+            <h3 data-i18n="b1_t">The Ebook (English PDF)</h3>
+            <p data-i18n="b1_d">Complete 50+ page illustrated guide to training, nutrition, and recovery backed by ~55 studies.</p>
+          </div>
+
+          <div class="bundle-card">
+            <div class="bundle-card-top">
+              <span class="bundle-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </span>
+              <span class="badge badge--accent" data-i18n="b2_badge">Free</span>
+            </div>
+            <h3 data-i18n="b2_t">Bahasa Indonesia Edition</h3>
+            <p data-i18n="b2_d">The full translated PDF edition included free so you can read in whichever language feels easiest.</p>
+          </div>
+
+          <div class="bundle-card">
+            <div class="bundle-card-top">
+              <span class="bundle-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </span>
+              <span class="badge" data-i18n="b3_badge">Inside Book</span>
+            </div>
+            <h3 data-i18n="b3_t">3-Day &amp; 4-Day Sample Weeks</h3>
+            <p data-i18n="b3_d">Ready-made training schedules with sets, reps, and rest times so you can start right away.</p>
+          </div>
+
+          <div class="bundle-card">
+            <div class="bundle-card-top">
+              <span class="bundle-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </span>
+              <span class="badge" data-i18n="b4_badge">Inside Book</span>
+            </div>
+            <h3 data-i18n="b4_t">Exercise Library + Checklist</h3>
+            <p data-i18n="b4_d">Anatomy-coded Big Six lifts, dumbbell swaps, and a one-page Sunday action checklist.</p>
+          </div>
+        </div>
+
+        <!-- Featured Highlight: FREE Excel Tracking Sheet Preview -->
+        <div class="tracker-card">
+          <div class="tracker-header">
+            <div>
+              <div class="tracker-title-row">
+                <span class="badge badge--green" data-i18n="sheet_badge">Free Bonus</span>
+                <h3 data-i18n="sheet_h3">Excel Progress Tracking Sheet</h3>
+              </div>
+              <p class="tracker-desc" data-i18n="sheet_desc">
+                Log daily weigh-ins for your automatic weekly average, track waist &amp; daily steps, and record your top set on the Big Six lifts every week.
+              </p>
+            </div>
+          </div>
+
+          <!-- Realistic Spreadsheet UI (Pure HTML/CSS + SVG Line Chart, No Fake Logos) -->
+          <div class="sheet-window" aria-label="Sample Excel tracking sheet preview">
+            <div class="sheet-topbar">
+              <div class="sheet-filename">
+                <span class="sheet-grid-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                <span>Blueprint_Tracker.xlsx</span>
+              </div>
+              <span class="sheet-fx">fx =AVERAGE(Mon:Sun)</span>
+            </div>
+
+            <div class="sheet-body">
+              <div class="sheet-table-wrap">
+                <table class="sheet-table">
+                  <thead>
+                    <tr class="sheet-col-letters">
+                      <th></th>
+                      <th>A</th>
+                      <th>B</th>
+                      <th>C</th>
+                      <th>D</th>
+                      <th>E</th>
+                      <th class="col-desktop-only">F</th>
+                    </tr>
+                    <tr class="sheet-col-head">
+                      <th class="sheet-row-num">1</th>
+                      <th class="col-left" data-i18n="col_wk">Week</th>
+                      <th data-i18n="col_avg">Avg kg</th>
+                      <th data-i18n="col_waist">Waist</th>
+                      <th data-i18n="col_steps">Steps</th>
+                      <th data-i18n="col_squat">Squat Top</th>
+                      <th class="col-desktop-only" data-i18n="col_bench">Bench Top</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="sheet-row-num">2</td>
+                      <td class="col-left" data-i18n="wk1">Wk 1</td>
+                      <td class="cell-avg">72.4</td>
+                      <td>83.0 cm</td>
+                      <td>8,400</td>
+                      <td class="cell-lift">80 × 6</td>
+                      <td class="cell-lift col-desktop-only">65 × 6</td>
+                    </tr>
+                    <tr>
+                      <td class="sheet-row-num">3</td>
+                      <td class="col-left" data-i18n="wk2">Wk 2</td>
+                      <td class="cell-avg">72.0</td>
+                      <td>82.5 cm</td>
+                      <td>9,100</td>
+                      <td class="cell-lift">82.5 × 6</td>
+                      <td class="cell-lift col-desktop-only">67.5 × 5</td>
+                    </tr>
+                    <tr>
+                      <td class="sheet-row-num">4</td>
+                      <td class="col-left" data-i18n="wk3">Wk 3</td>
+                      <td class="cell-avg">71.6</td>
+                      <td>82.1 cm</td>
+                      <td>9,450</td>
+                      <td class="cell-lift">82.5 × 7</td>
+                      <td class="cell-lift col-desktop-only">67.5 × 6</td>
+                    </tr>
+                    <tr>
+                      <td class="sheet-row-num">5</td>
+                      <td class="col-left" data-i18n="wk4">Wk 4</td>
+                      <td class="cell-avg">71.3</td>
+                      <td>81.6 cm</td>
+                      <td>9,800</td>
+                      <td class="cell-lift">85 × 6</td>
+                      <td class="cell-lift col-desktop-only">70 × 5</td>
+                    </tr>
+                    <tr>
+                      <td class="sheet-row-num">6</td>
+                      <td class="col-left" data-i18n="wk5">Wk 5</td>
+                      <td class="cell-avg">70.9</td>
+                      <td>81.2 cm</td>
+                      <td>10,100</td>
+                      <td class="cell-lift">85 × 7</td>
+                      <td class="cell-lift col-desktop-only">70 × 6</td>
+                    </tr>
+                    <tr>
+                      <td class="sheet-row-num">7</td>
+                      <td class="col-left" data-i18n="wk6">Wk 6</td>
+                      <td class="cell-avg">70.5</td>
+                      <td>80.8 cm</td>
+                      <td>10,350</td>
+                      <td class="cell-lift">87.5 × 6</td>
+                      <td class="cell-lift col-desktop-only">72.5 × 5</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <div class="sheet-bigsix-bar">
+                  <strong data-i18n="sheet_b6_lbl">Big Six Top Sets:</strong>
+                  <span data-i18n="sheet_b6_list">Squat · Bench · Deadlift · OHP · Row · Pull-up</span>
+                </div>
+              </div>
+
+              <!-- Weekly Average Line Chart -->
+              <div class="sheet-chart-card">
+                <div class="sheet-chart-head">
+                  <span class="sheet-chart-title" data-i18n="chart_title">Weekly Weight Average (kg)</span>
+                  <span class="sheet-chart-delta" data-i18n="chart_delta">−1.9 kg · 6 wk</span>
+                </div>
+                <svg class="sheet-chart-svg" viewBox="0 0 280 124" role="img" aria-label="Line chart of weekly weigh-in average dropping smoothly from 72.4 kg in week 1 to 70.5 kg in week 6">
+                  <!-- Horizontal grid lines -->
+                  <line x1="34" y1="16" x2="266" y2="16" stroke="#ece9e1" stroke-width="1" />
+                  <line x1="34" y1="43" x2="266" y2="43" stroke="#ece9e1" stroke-width="1" />
+                  <line x1="34" y1="70" x2="266" y2="70" stroke="#ece9e1" stroke-width="1" />
+                  <line x1="34" y1="97" x2="266" y2="97" stroke="#ddd8ce" stroke-width="1" />
+
+                  <!-- Y-axis labels -->
+                  <text x="28" y="19" text-anchor="end" font-size="9" fill="#8a7b6f" font-family="Montserrat, sans-serif">73</text>
+                  <text x="28" y="46" text-anchor="end" font-size="9" fill="#8a7b6f" font-family="Montserrat, sans-serif">72</text>
+                  <text x="28" y="73" text-anchor="end" font-size="9" fill="#8a7b6f" font-family="Montserrat, sans-serif">71</text>
+                  <text x="28" y="100" text-anchor="end" font-size="9" fill="#8a7b6f" font-family="Montserrat, sans-serif">70</text>
+
+                  <!-- Subtle flat area under line -->
+                  <polygon points="48,32 90,43 132,54 174,62 216,73 258,84 258,97 48,97" fill="#2e6d49" fill-opacity="0.08" />
+
+                  <!-- Trend polyline -->
+                  <polyline
+                    points="48,32 90,43 132,54 174,62 216,73 258,84"
+                    fill="none"
+                    stroke="#2e6d49"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+
+                  <!-- Data dots + endpoint values -->
+                  <circle cx="48" cy="32" r="3.5" fill="#ffffff" stroke="#2e6d49" stroke-width="2" />
+                  <circle cx="90" cy="43" r="3.5" fill="#ffffff" stroke="#2e6d49" stroke-width="2" />
+                  <circle cx="132" cy="54" r="3.5" fill="#ffffff" stroke="#2e6d49" stroke-width="2" />
+                  <circle cx="174" cy="62" r="3.5" fill="#ffffff" stroke="#2e6d49" stroke-width="2" />
+                  <circle cx="216" cy="73" r="3.5" fill="#ffffff" stroke="#2e6d49" stroke-width="2" />
+                  <circle cx="258" cy="84" r="4" fill="#2e6d49" stroke="#ffffff" stroke-width="1.5" />
+
+                  <text x="48" y="23" text-anchor="middle" font-size="8.5" font-weight="700" fill="#2c221c" font-family="Montserrat, sans-serif">72.4</text>
+                  <text x="255" y="74" text-anchor="middle" font-size="8.5" font-weight="700" fill="#2e6d49" font-family="Montserrat, sans-serif">70.5</text>
+
+                  <!-- X-axis labels -->
+                  <text x="48" y="114" text-anchor="middle" font-size="9" fill="#8a7b6f" font-family="Montserrat, sans-serif">W1</text>
+                  <text x="90" y="114" text-anchor="middle" font-size="9" fill="#8a7b6f" font-family="Montserrat, sans-serif">W2</text>
+                  <text x="132" y="114" text-anchor="middle" font-size="9" fill="#8a7b6f" font-family="Montserrat, sans-serif">W3</text>
+                  <text x="174" y="114" text-anchor="middle" font-size="9" fill="#8a7b6f" font-family="Montserrat, sans-serif">W4</text>
+                  <text x="216" y="114" text-anchor="middle" font-size="9" fill="#8a7b6f" font-family="Montserrat, sans-serif">W5</text>
+                  <text x="258" y="114" text-anchor="middle" font-size="9" fill="#2c221c" font-weight="700" font-family="Montserrat, sans-serif">W6</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="sheet-tabs" aria-hidden="true">
+              <span class="sheet-tab is-active" data-i18n="tab_log">Weekly Log</span>
+              <span class="sheet-tab" data-i18n="tab_lifts">Big Six Lifts</span>
+              <span class="sheet-tab" data-i18n="tab_chart">Charts</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bundle One-Price Bar -->
+        <div class="bundle-cta-bar">
+          <div>
+            <div class="bundle-cta-price">
+              <span class="bundle-cta-num">$16.99</span>
+              <span class="bundle-cta-tag" data-i18n="bar_tag">USD · EN PDF + ID PDF + Free Excel Sheet</span>
+            </div>
+            <p class="bundle-cta-sub" data-i18n="delivery_note">Pay, then the PDFs and the sheet are sent to you on WhatsApp.</p>
+          </div>
+          <a
+            href="https://wa.me/6281234567890?text=Hi%20Juan%2C%20I%20want%20to%20order%20The%20Blueprint%20to%20Building%20Your%20Dream%20Body%20(%2416.99)."
+            target="_blank"
+            rel="noopener"
+            class="btn btn-primary"
+            data-wa-order
+          >
+            <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.25.7-1.45 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.65-3.06-1.32-5.06-4.4-5.21-4.61-.15-.2-1.24-1.65-1.24-3.15 0-1.5.78-2.24 1.06-2.54.28-.3.61-.38.81-.38.2 0 .41.01.58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.46.53-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.37 2.46 1.52.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.41-.25.68-.15.28.1 1.77.84 2.07.99.3.15.51.23.58.35.08.13.08.73-.17 1.43z"/></svg>
+            <span data-i18n="cta_order">Order on WhatsApp — $16.99</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: What You'll Learn (6 Short Points) + Sneak Peek (Max 3 Pages) -->
+    <section class="section section--oat" id="learn">
+      <div class="container">
+        <span class="eyebrow" data-i18n="learn_eyebrow">Inside the 50+ Pages</span>
+        <h2 class="section-title" data-i18n="learn_h2">What you'll learn.</h2>
+        <p class="section-sub" data-i18n="learn_sub">
+          Six plain-language pillars you can apply right away — no filler, no guesswork.
         </p>
 
-        <!-- Featured Client Testimonial -->
-        <div class="client-quote-box">
-          <p class="serif quote-text">
-            "Dropped serious body fat while building shoulders, chest, and real strength — without crash dieting or
-            getting injured. Coach Juan's training &amp; diet structure completely changed how I look and feel."
-          </p>
-          <div class="quote-meta">Verified Client Transformation &bull; Fat Loss &amp; Muscle Gain</div>
-        </div>
-
-        <a href="#programs" class="btn-pill btn-black" data-i18n="proofCta">See plans &amp; prices</a>
-
-
-      </div>
-
-      <div class="proof-slider-wrap">
-        <div class="proof-track" id="proofTrack">
-        <div class="proof-slide" data-caption="Client: lost serious body fat and built lean muscle with Coach Juan">
-          <span class="proof-kind">Client &middot; fat loss</span>
-          <div class="proof-frame">
-            <img loading="lazy" decoding="async" src="assets/images/client1-before.jpg" alt="Client before coaching" />
-            <span class="proof-tag">Before</span>
+        <div class="learn-grid">
+          <div class="learn-card">
+            <span class="learn-num">01</span>
+            <h3 data-i18n="l1_t">Pick your first move</h3>
+            <p data-i18n="l1_d">Know clearly whether to cut, lean bulk, or recomp from your starting point.</p>
           </div>
-          <div class="proof-frame">
-            <img loading="lazy" decoding="async" src="assets/images/client1-after.jpg" alt="Client after coaching" />
-            <span class="proof-tag after-tag">After</span>
+          <div class="learn-card">
+            <span class="learn-num">02</span>
+            <h3 data-i18n="l2_t">Build on the Big Six</h3>
+            <p data-i18n="l2_d">Sets, reps, effort, and swaps for any standard gym.</p>
           </div>
-        </div>
-
-        <div class="proof-slide" data-caption="Juan: from skinny schoolboy to 5x armwrestling champion">
-          <span class="proof-kind">Juan &middot; skinny to strong</span>
-          <div class="proof-frame">
-            <img loading="lazy" decoding="async" src="assets/images/before-uniform.jpg" alt="Juan as a skinny schoolboy" />
-            <span class="proof-tag">Age 14</span>
+          <div class="learn-card">
+            <span class="learn-num">03</span>
+            <h3 data-i18n="l3_t">Progress every week</h3>
+            <p data-i18n="l3_d">Simple double progression so your strength and size keep climbing.</p>
           </div>
-          <div class="proof-frame">
-            <img loading="lazy" decoding="async" src="assets/images/after-gym.jpg" alt="Juan today in the gym" />
-            <span class="proof-tag after-tag">Today</span>
+          <div class="learn-card">
+            <span class="learn-num">04</span>
+            <h3 data-i18n="l4_t">Dial in calories &amp; protein</h3>
+            <p data-i18n="l4_d">Worked meal math using everyday food — no extreme dieting.</p>
+          </div>
+          <div class="learn-card">
+            <span class="learn-num">05</span>
+            <h3 data-i18n="l5_t">Recover &amp; avoid traps</h3>
+            <p data-i18n="l5_d">Sleep targets, steps, light weeks, and common mistakes to skip.</p>
+          </div>
+          <div class="learn-card">
+            <span class="learn-num">06</span>
+            <h3 data-i18n="l6_t">Run a Sunday check-in</h3>
+            <p data-i18n="l6_d">Use your weekly average, waist, and lifts to adjust calmly.</p>
           </div>
         </div>
 
-        <div class="proof-slide" data-caption="Juan: 44 kg of muscle built over years of training">
-          <span class="proof-kind">Juan &middot; 42 kg to 86 kg</span>
-          <div class="proof-frame">
-            <img loading="lazy" decoding="async" src="assets/images/before-polo.jpg" alt="Juan before training" />
-            <span class="proof-tag">Before</span>
+        <!-- At Most 3 Page Previews (Contents + 2 Protected Teasers) -->
+        <div class="peek-block">
+          <div class="peek-head">
+            <h3 data-i18n="peek_h3">A quick peek inside</h3>
+            <span data-i18n="peek_sub">3 preview pages from the 50+ page PDF</span>
           </div>
-          <div class="proof-frame">
-            <img loading="lazy" decoding="async" src="assets/images/after-pool.jpg" alt="Juan today" />
-            <span class="proof-tag after-tag">86 kg</span>
-          </div>
-        </div>
-        </div>
 
-        <div class="proof-controls">
-          <span class="serif proof-caption" id="proofCaption"></span>
-          <div class="circle-arrows">
-            <span id="proofCounter" style="font-size:0.82rem;color:#74746e;margin-right:4px;">01 / 05</span>
-            <button type="button" class="circle-btn" id="proofPrev" aria-label="Previous transformation">&larr;</button>
-            <button type="button" class="circle-btn" id="proofNext" aria-label="Next transformation">&rarr;</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Goal picker -->
-  <section class="goals" id="goals">
-    <div class="container">
-      <div class="goals-head">
-        <span class="micro-label" data-i18n="goalsKicker">START HERE</span>
-        <h2 class="display-lg" data-i18n="goalsTitle">What do you want to change?</h2>
-        <p data-i18n="goalsSub">Tap one. Juan matches you to the right book or coaching plan in 30 seconds.</p>
-      </div>
-      <div class="goal-grid">
-        <button type="button" class="goal-tile" data-goal="Muscle Gain">
-          <img loading="lazy" decoding="async" src="assets/images/goal-build-muscle.jpg" alt="" />
-          <span class="goal-label"><strong data-i18n="g1">Build muscle</strong><em data-i18n="g1s">Bigger, wider, stronger</em></span>
-        </button>
-        <button type="button" class="goal-tile" data-goal="Fat Loss">
-          <img loading="lazy" decoding="async" src="assets/images/goal-lose-fat.jpg" alt="" />
-          <span class="goal-label"><strong data-i18n="g2">Lose fat</strong><em data-i18n="g2s">Lean and defined</em></span>
-        </button>
-        <button type="button" class="goal-tile" data-goal="Diet & Nutrition Mastery">
-          <img loading="lazy" decoding="async" src="assets/images/goal-fix-my-diet.jpg" alt="" />
-          <span class="goal-label"><strong data-i18n="g3">Fix my diet</strong><em data-i18n="g3s">Eat right without starving</em></span>
-        </button>
-        <button type="button" class="goal-tile" data-goal="Rehab, Powerlifting or Armwrestling">
-          <img loading="lazy" decoding="async" src="assets/images/goal-get-strong.jpg" alt="" />
-          <span class="goal-label"><strong data-i18n="g4">Get strong, pain-free</strong><em data-i18n="g4s">Rehab, powerlifting, armwrestling</em></span>
-        </button>
-      </div>
-    </div>
-  </section>
-  <!-- Section 2: Filterable Programs, Ebooks & Diet Collection (Kinobody Grid Rhythm) -->
-  <section class="section-white" id="programs">
-    <div class="container">
-      <div class="collection-header">
-        <div class="collection-intro">
-          <h2 class="display-lg" data-i18n="collectionTitle">All books &amp; coaching</h2>
-          <p class="serif" data-i18n="collectionSub">
-            Beginner, intermediate and advanced ebooks, 10-session online coaching, and live 1-on-1 sessions
-            in Jakarta, Gading Serpong &amp; BSD.
-          </p>
-        </div>
-
-        <ol class="how-steps" aria-label="How buying works">
-          <li><strong>1</strong><span data-i18n="how1">Pick a book or coaching plan</span></li>
-          <li><strong>2</strong><span data-i18n="how2">Tap the button, chat with Juan on WhatsApp</span></li>
-          <li><strong>3</strong><span data-i18n="how3">Pay, get your PDF or book your first session</span></li>
-        </ol>
-      </div>
-
-      <!-- Benefit Filter Pills -->
-      <div class="filter-toolbar">
-        <div class="filter-pills">
-          <button class="filter-pill active" type="button" data-filter="all">All</button>
-          <button class="filter-pill" type="button" data-filter="ebook">Books $16.99&ndash;$44.99</button>
-          <button class="filter-pill" type="button" data-filter="online">Online $100</button>
-          <button class="filter-pill" type="button" data-filter="offline">Live 1-on-1 $120</button>
-        </div>
-      </div>
-
-      <!-- 5 Flagship Kinobody-Style Stone Cards with Inline Tier Radio Selectors -->
-      <div class="offers-grid">
-        <!-- Card 1: The Physique Blueprint ($16.99) -->
-        <article
-          class="offer-card"
-          data-offer-name="The Physique Blueprint Ebook"
-          data-is-ebook="true"
-          data-tags="ebook,muscle,fatloss"
-        >
-          <div class="offer-media">
-            <div class="ebook-stage">
-              <div class="ebook-book ebook-greek ebook-art">
-                <img loading="lazy" decoding="async" src="assets/images/cover-blueprint.jpg" alt="The Physique Blueprint ebook cover" />
-                <span class="eb-kicker">LEVEL 1 &bull; BEGINNER</span>
-                <div class="eb-title">THE PHYSIQUE BLUEPRINT</div>
-                <div class="eb-footer">Men &amp; Women &bull; Instant PDF</div>
+          <div class="peek-strip">
+            <div class="peek-card">
+              <div class="peek-frame">
+                <img src="assets/book/page-02.jpg" alt="Table of contents page from The Blueprint" />
               </div>
-              <span class="ebook-price-tag">$16.99 USD</span>
-            </div>
-          </div>
-
-          <span class="micro-label offer-cat">BEGINNER &bull; BUILD YOUR DREAM PHYSIQUE</span>
-          <h3 class="offer-title">The Physique Blueprint</h3>
-
-          <div class="offer-price-row">
-            <span class="offer-price">$16.99 USD</span>
-          </div>
-          <div class="offer-save">Step-by-step plan to build your dream physique from zero</div>
-
-          <div class="tier-selector">
-            <div
-              class="tier-option selected"
-              data-tier-label="Ebook only"
-              data-price="$16.99 USD"
-              data-save="Step-by-step plan to build your dream physique from zero"
-            >
-              <span class="tier-left"><span class="tier-dot"></span>Ebook Only</span>
-              <span>$16.99</span>
-            </div>
-            <div
-              class="tier-option"
-              data-tier-label="All 3 levels (Beginner + Intermediate + Advanced)"
-              data-price="$44.99 USD"
-              data-save="All 3 levels: beginner to advanced, one plan"
-            >
-              <span class="tier-left"><span class="tier-dot"></span>All 3 levels</span>
-              <span class="tier-badge">Save $5.98</span>
-            </div>
-          </div>
-
-          <button type="button" class="btn-pill btn-black offer-cta">Order on WhatsApp</button>
-        </article>
-
-        <!-- Card 2: The Centurion Blueprint ($16.99) -->
-        <article
-          class="offer-card"
-          data-offer-name="The Centurion Blueprint Ebook"
-          data-is-ebook="true"
-          data-tags="ebook,muscle,fatloss"
-        >
-          <div class="offer-media">
-            <div class="ebook-stage">
-              <div class="ebook-book ebook-roman ebook-art">
-                <img loading="lazy" decoding="async" src="assets/images/cover-centurion.jpg" alt="The Centurion Blueprint ebook cover" />
-                <span class="eb-kicker">LEVEL 2 &bull; INTERMEDIATE</span>
-                <div class="eb-title">THE CENTURION BLUEPRINT</div>
-                <div class="eb-footer">Men &amp; Women &bull; Instant PDF</div>
+              <div class="peek-meta">
+                <span class="peek-meta-title" data-i18n="pk1_t">Contents</span>
+                <span class="peek-meta-pg" data-i18n="pk1_pg">Page 02</span>
               </div>
-              <span class="ebook-price-tag">$16.99 USD</span>
             </div>
-          </div>
 
-          <span class="micro-label offer-cat">INTERMEDIATE &bull; BREAK THE PLATEAU</span>
-          <h3 class="offer-title">The Centurion Blueprint</h3>
-
-          <div class="offer-price-row">
-            <span class="offer-price">$16.99 USD</span>
-          </div>
-          <div class="offer-save">Already training? Harder splits and progression to break the plateau</div>
-
-          <div class="tier-selector">
-            <div
-              class="tier-option selected"
-              data-tier-label="Ebook only"
-              data-price="$16.99 USD"
-              data-save="Already training? Harder splits and progression to break the plateau"
-            >
-              <span class="tier-left"><span class="tier-dot"></span>Ebook Only</span>
-              <span>$16.99</span>
-            </div>
-            <div
-              class="tier-option"
-              data-tier-label="All 3 levels (Beginner + Intermediate + Advanced)"
-              data-price="$44.99 USD"
-              data-save="All 3 levels: beginner to advanced, one plan"
-            >
-              <span class="tier-left"><span class="tier-dot"></span>All 3 levels</span>
-              <span class="tier-badge">Save $5.98</span>
-            </div>
-          </div>
-
-          <button type="button" class="btn-pill btn-black offer-cta">Order on WhatsApp</button>
-        </article>
-
-        <!-- Card 3: The Gladiator Blueprint ($16.99) -->
-        <article
-          class="offer-card"
-          data-offer-name="The Gladiator Blueprint Ebook"
-          data-is-ebook="true"
-          data-tags="ebook,muscle,fatloss"
-        >
-          <div class="offer-media">
-            <div class="ebook-stage">
-              <div class="ebook-book ebook-greek ebook-art">
-                <img loading="lazy" decoding="async" src="assets/images/cover-gladiator.jpg" alt="The Gladiator Blueprint ebook cover" />
-                <span class="eb-kicker">LEVEL 3 &bull; ADVANCED</span>
-                <div class="eb-title">THE GLADIATOR BLUEPRINT</div>
-                <div class="eb-footer">Men &amp; Women &bull; Instant PDF</div>
+            <div class="peek-card">
+              <div class="peek-frame">
+                <img src="assets/book/page-15.jpg" alt="Exercise library preview page" />
+                <div class="peek-veil">
+                  <span class="peek-veil-pill" data-i18n="pk_locked">Full page inside the book</span>
+                </div>
               </div>
-              <span class="ebook-price-tag">$16.99 USD</span>
-            </div>
-          </div>
-
-          <span class="micro-label offer-cat">ADVANCED &bull; ELITE STRENGTH &amp; SIZE</span>
-          <h3 class="offer-title">The Gladiator Blueprint</h3>
-
-          <div class="offer-price-row">
-            <span class="offer-price">$16.99 USD</span>
-          </div>
-          <div class="offer-save">Years of training? Advanced programming for elite strength and size</div>
-
-          <div class="tier-selector">
-            <div
-              class="tier-option selected"
-              data-tier-label="Ebook only"
-              data-price="$16.99 USD"
-              data-save="Years of training? Advanced programming for elite strength and size"
-            >
-              <span class="tier-left"><span class="tier-dot"></span>Ebook Only</span>
-              <span>$16.99</span>
-            </div>
-            <div
-              class="tier-option"
-              data-tier-label="All 3 levels (Beginner + Intermediate + Advanced)"
-              data-price="$44.99 USD"
-              data-save="All 3 levels: beginner to advanced, one plan"
-            >
-              <span class="tier-left"><span class="tier-dot"></span>All 3 levels</span>
-              <span class="tier-badge">Save $5.98</span>
-            </div>
-          </div>
-
-          <button type="button" class="btn-pill btn-black offer-cta">Order on WhatsApp</button>
-        </article>
-
-        <!-- Card 6: All 3 Blueprints ($44.99) -->
-        <article
-          class="offer-card offer-bundle"
-          data-offer-name="All 3 Blueprints (Physique + Centurion + Gladiator)"
-          data-is-ebook="true"
-          data-tags="ebook,fatloss,muscle"
-        >
-          <div class="offer-media">
-            <div class="ebook-stage">
-              <div class="ebook-row" aria-label="All 3 books">
-                <figure><img loading="lazy" decoding="async" src="assets/images/cover-blueprint.jpg" alt="The Physique Blueprint" /><figcaption>Beginner</figcaption></figure>
-                <figure><img loading="lazy" decoding="async" src="assets/images/cover-centurion.jpg" alt="The Centurion Blueprint" /><figcaption>Intermediate</figcaption></figure>
-                <figure><img loading="lazy" decoding="async" src="assets/images/cover-gladiator.jpg" alt="The Gladiator Blueprint" /><figcaption>Advanced</figcaption></figure>
+              <div class="peek-meta">
+                <span class="peek-meta-title" data-i18n="pk2_t">Exercise Library</span>
+                <span class="peek-meta-pg" data-i18n="pk2_pg">Page 15</span>
               </div>
-              <span class="ebook-price-tag">$44.99 USD</span>
             </div>
-          </div>
 
-          <span class="micro-label offer-cat">BEGINNER &rarr; ADVANCED &bull; ALL 3 BOOKS</span>
-          <h3 class="offer-title">All 3 Blueprints</h3>
-
-          <div class="offer-price-row">
-            <span class="offer-price">$44.99 USD</span>
-          </div>
-          <button type="button" class="launch-chip" data-open-launch data-i18n="launchChip">First 100 buyers: all 3 for $25</button>
-          <div class="offer-save">Save $5.98 &bull; Instant download of all 3 books</div>
-
-          <div class="tier-selector">
-            <div
-              class="tier-option selected"
-              data-tier-label="All 3 Blueprints"
-              data-price="$44.99 USD"
-              data-save="Save $5.98 • Instant download of all 3 books"
-            >
-              <span class="tier-left"><span class="tier-dot"></span>All 3 books</span>
-              <span class="tier-badge">Save $5.98</span>
+            <div class="peek-card">
+              <div class="peek-frame">
+                <img src="assets/book/page-28.jpg" alt="Cut or bulk starting point preview page" />
+                <div class="peek-veil">
+                  <span class="peek-veil-pill" data-i18n="pk_locked">Full page inside the book</span>
+                </div>
+              </div>
+              <div class="peek-meta">
+                <span class="peek-meta-title" data-i18n="pk3_t">Cut or Bulk Guide</span>
+                <span class="peek-meta-pg" data-i18n="pk3_pg">Page 28</span>
+              </div>
             </div>
-          </div>
-
-          <button type="button" class="btn-pill btn-black offer-cta">Order on WhatsApp</button>
-        </article>
-
-        <!-- Card 4: Online Coaching — 10 Sessions ($100) -->
-        <article
-          class="offer-card"
-          data-offer-name="Online Coaching — 10 Sessions"
-          data-tags="online,fatloss,muscle"
-        >
-          <div class="offer-media">
-            <img loading="lazy" decoding="async" src="assets/images/after-track.jpg" alt="Coach Juan Online Coaching 10 Sessions" />
-            <span class="ebook-price-tag">$100 USD</span>
-          </div>
-
-          <span class="micro-label offer-cat">WORLDWIDE &bull; 10 SESSIONS ($10/SESSION)</span>
-          <h3 class="offer-title">Online Coaching (10 Sessions)</h3>
-
-          <div class="offer-price-row">
-            <span class="offer-price">$100 USD</span>
-          </div>
-          <div class="offer-save">10 structured online sessions + WhatsApp check-ins</div>
-
-          <div class="tier-selector">
-            <div
-              class="tier-option selected"
-              data-tier-label="10 Online Coaching Sessions"
-              data-price="$100 USD"
-              data-save="10 structured online sessions + WhatsApp check-ins"
-            >
-              <span class="tier-left"><span class="tier-dot"></span>10 Sessions</span>
-              <span>$100</span>
-            </div>
-            <div
-              class="tier-option"
-              data-tier-label="10 Online Sessions + All 3 Blueprints"
-              data-price="$139.99 USD"
-              data-save="Includes all 3 Blueprint ebooks (Save $5)"
-            >
-              <span class="tier-left"><span class="tier-dot"></span>+ All 3 books</span>
-              <span class="tier-badge">Best Value</span>
-            </div>
-          </div>
-
-          <button type="button" class="btn-pill btn-black offer-cta">Order on WhatsApp</button>
-        </article>
-
-        <!-- Card 5: Live 1-on-1 Offline Coaching ($120) -->
-        <article
-          class="offer-card"
-          data-offer-name="Live 1-on-1 Offline Coaching (Jakarta / Gading Serpong / BSD)"
-          data-tags="offline,fatloss,muscle"
-        >
-          <div class="offer-media">
-            <img loading="lazy" decoding="async" src="assets/images/after-gym.jpg" alt="Live 1-on-1 Offline Coaching in Jakarta Gading Serpong and BSD" />
-            <span class="ebook-price-tag">$120 USD</span>
-          </div>
-
-          <span class="micro-label offer-cat">JAKARTA &bull; GADING SERPONG &bull; BSD</span>
-          <h3 class="offer-title">Live 1-on-1 Coaching</h3>
-
-          <div class="offer-price-row">
-            <span class="offer-price">$120 USD</span>
-          </div>
-          <div class="offer-save">Train in person with Coach Juan in Gading Serpong, BSD &amp; JKT</div>
-
-          <div class="tier-selector">
-            <div
-              class="tier-option selected"
-              data-tier-label="Live 1-on-1 Offline Package"
-              data-price="$120 USD"
-              data-save="Train in person with Coach Juan in Gading Serpong, BSD & JKT"
-            >
-              <span class="tier-left"><span class="tier-dot"></span>Live 1-on-1</span>
-              <span>$120</span>
-            </div>
-            <div
-              class="tier-option"
-              data-tier-label="Live 1-on-1 + All 3 Blueprints"
-              data-price="$159 USD"
-              data-save="Live 1-on-1 + all 3 Blueprint ebooks (Save $11.97)"
-            >
-              <span class="tier-left"><span class="tier-dot"></span>VIP + Books</span>
-              <span class="tier-badge">Most Popular</span>
-            </div>
-          </div>
-
-          <button type="button" class="btn-pill btn-black offer-cta">Order on WhatsApp</button>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Juan's Story -->
-  <section class="story" id="story">
-    <div class="container">
-      <div class="story-head">
-        <span class="micro-label" data-i18n="storyKicker">JUAN'S STORY</span>
-        <h2 class="display-lg" data-i18n="storyTitle">From 42 kg to the body he once dreamed of.</h2>
-        <div class="story-stats" aria-label="Juan before and after">
-          <div><strong>42 kg</strong><span data-i18n="statThen">at 14 &bull; 178 cm</span></div>
-          <span class="story-arrow" aria-hidden="true">&rarr;</span>
-          <div><strong>86 kg</strong><span data-i18n="statNow">today &bull; 190 cm</span></div>
-        </div>
-      </div>
-      <ol class="story-steps">
-        <li class="story-step">
-          <img loading="lazy" decoding="async" src="assets/images/before-uniform.jpg" alt="Juan as a skinny schoolboy" />
-          <div>
-            <span class="story-no">01 &bull; AGE 14</span>
-            <h3 data-i18n="story1t">Skinny and bullied</h3>
-            <p data-i18n="story1p">42 kg at 178 cm. He was bullied for his body and lost his confidence. One day he decided he was done feeling that way.</p>
-          </div>
-        </li>
-        <li class="story-step">
-          <img loading="lazy" decoding="async" src="assets/images/before-polo.jpg" alt="Juan in his early training years" />
-          <div>
-            <span class="story-no">02 &bull; LEARNING</span>
-            <h3 data-i18n="story2t">4&ndash;5 hours a day of study</h3>
-            <p data-i18n="story2p">Research papers, studies, real-world coaches. How muscle grows, what makes you strong, how food, sleep and recovery change your body.</p>
-          </div>
-        </li>
-        <li class="story-step">
-          <img loading="lazy" decoding="async" src="assets/images/after-gym.jpg" alt="Juan training in the gym" />
-          <div>
-            <span class="story-no">03 &bull; TESTING</span>
-            <h3 data-i18n="story3t">Tested on himself</h3>
-            <p data-i18n="story3p">He questioned everything, tried it on his own body, kept what worked and dropped what didn't. Year after year. Then came 5 armwrestling titles and a powerlifting medal.</p>
-          </div>
-        </li>
-        <li class="story-step">
-          <img loading="lazy" decoding="async" src="assets/images/after-track.jpg" alt="Coach Juan today" />
-          <div>
-            <span class="story-no">04 &bull; TODAY</span>
-            <h3 data-i18n="story4t">86 kg. Now he coaches you.</h3>
-            <p data-i18n="story4p">No trends, no random workouts, no guessing. Understand your body, follow proven principles, build habits that last.</p>
-          </div>
-        </li>
-      </ol>
-      <blockquote class="story-quote">
-        <p data-i18n="storyQuote">&ldquo;I know what it feels like to look in the mirror and wish things were different. And I know what's possible when you decide to do something about it.&rdquo;</p>
-        <cite>&mdash; Coach Juan</cite>
-      </blockquote>
-      <div class="story-cta">
-        <a href="#programs" class="btn-pill btn-black" data-i18n="storyCta">See plans &amp; prices</a>
-        <span class="story-cta-note" data-i18n="storyCtaNote">Ebooks from $16.99 &bull; Coaching from $100</span>
-      </div>
-    </div>
-  </section>
-
-
-
-
-
-
-
-
-
-  <!-- Credentials -->
-  <section class="section-white creds" id="method">
-    <div class="container creds-grid">
-      <div class="creds-photo">
-        <img loading="lazy" decoding="async" src="assets/images/after-mandalika.jpg" alt="Coach Juan" />
-      </div>
-      <div>
-        <span class="micro-label" style="color:#74746e;" data-i18n="credsKicker">PROVEN ON THE TABLE</span>
-        <h2 class="display-lg" data-i18n="credsTitle">5 titles. 7 podiums.</h2>
-        <p class="creds-sub" data-i18n="credsSub">Juan competes in armwrestling and powerlifting, so he coaches strength that is real, not just a look.</p>
-        <ul class="awards-list">
-          <li><span class="award-rank">1st</span><span>Vier International Armwrestling &minus;85 kg (2023)</span></li>
-          <li><span class="award-rank">1st</span><span>Okami Armwrestling South Sumatra Open (2024)</span></li>
-          <li><span class="award-rank">1st</span><span>Right Hand &minus;85 kg, Okami x Algojo (2024)</span></li>
-          <li><span class="award-rank">1st</span><span>Supermatch Left Hand Title vs Nando</span></li>
-          <li><span class="award-rank">1st</span><span>Left Hand, Gulat Tangan Fest</span></li>
-          <li><span class="award-rank">2nd</span><span>IFA Armwrestling Left Hand &minus;95 kg U-23</span></li>
-          <li><span class="award-rank">3rd</span><span>Powerlifting, Okami Fitness x Rawwar (2023)</span></li>
-        </ul>
-        <div class="creds-chips">
-          <span class="micro-label" style="color:#74746e;" data-i18n="credsChips">HE COACHES</span>
-          <div class="specialty-pills">
-            <span class="specialty-chip">Fat loss</span><span class="specialty-chip">Muscle gain</span><span class="specialty-chip">Rehab</span><span class="specialty-chip">Injury prevention</span><span class="specialty-chip">Mobility</span><span class="specialty-chip">Calisthenics</span><span class="specialty-chip">Powerlifting</span><span class="specialty-chip">Bodybuilding</span><span class="specialty-chip">Armwrestling</span>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FAQ -->
-  <section class="section-white faq" id="faq">
-    <div class="container faq-grid">
-      <div>
-        <span class="micro-label" style="color:#74746e;">QUESTIONS</span>
-        <h2 class="display-lg" data-i18n="faqTitle">Before you start</h2>
-        <button type="button" class="btn-pill btn-black faq-cta" data-wa-direct="A question before I start" data-i18n="faqCta">Ask Juan on WhatsApp</button>
-      </div>
-      <div class="faq-list">
-        <details open>
-          <summary data-i18n="faq1q">I'm a total beginner. Is this for me?</summary>
-          <p data-i18n="faq1a">Yes. Juan started at 42 kg himself. The ebooks start from the basics, and coaching is built around where you are now.</p>
-        </details>
-        <details>
-          <summary data-i18n="faq2q">How do I get the ebook after paying?</summary>
-          <p data-i18n="faq2a">Tap Get, chat with Juan on WhatsApp, pay, and the PDF is sent to you. Read it on your phone at the gym.</p>
-        </details>
-        <details>
-          <summary data-i18n="faq3q">Which one should I pick?</summary>
-          <p data-i18n="faq3a">Want to train on your own? Pick your level: The Physique Blueprint (beginner), The Centurion Blueprint (intermediate) or The Gladiator Blueprint (advanced), $16.99 each. Want Juan checking your form and plan? Online coaching ($100 for 10 sessions). Near Jakarta, Gading Serpong or BSD? Live 1-on-1 ($120).</p>
-        </details>
-        <details>
-          <summary data-i18n="faq4q">I have an old injury. Can I still train?</summary>
-          <p data-i18n="faq4a">Rehab and injury prevention are part of what Juan coaches. Tell him about it on WhatsApp first so your plan works around it.</p>
-        </details>
-        <details>
-          <summary data-i18n="faq5q">Where do live sessions happen?</summary>
-          <p data-i18n="faq5a">Jakarta, Gading Serpong and BSD. Live slots are limited each month, so message early. Outside these areas, pick online coaching.</p>
-        </details>
-      </div>
-    </div>
-  </section>
+    <!-- Section 4: One System, Any Starting Point (Warm Daylight Imagery) -->
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow" data-i18n="goals_eyebrow">Built for Real Life</span>
+        <h2 class="section-title" data-i18n="goals_h2">One system. Any starting point.</h2>
 
-  <!-- Section 6: Full-Bleed Dark Lifestyle Banner (Kinobody App Banner) -->
-  <section class="lifestyle-banner">
-    <img loading="lazy" decoding="async" class="lifestyle-bg" src="assets/images/after-pool.jpg" alt="Coach Juan evening athletic portrait" />
-    <div class="lifestyle-scrim" aria-hidden="true"></div>
-    <div class="container">
-      <div class="lifestyle-content">
-        <span class="micro-label" style="color:#cfcfc8;display:block;margin-bottom:14px;">
-          EBOOKS $16.99 &bull; ONLINE $100 &bull; LIVE 1-ON-1 $120
-        </span>
-        <h2 class="display-lg" data-i18n="bannerTitle">Live 1-on-1 Coaching in Jakarta, Gading Serpong &amp; BSD.</h2>
-        <p class="serif" data-i18n="bannerSub">
-          Lock in your $120 Live 1-on-1 package for hands-on form correction, injury prevention &amp; strength coaching
-          — or join 10-Session Online Coaching ($100) from anywhere.
-        </p>
+        <div class="goals-grid">
+          <article class="goal-card">
+            <div class="goal-img-wrap">
+              <img src="assets/images/light-muscle.jpg" alt="Strength training for lean muscle in a sunlit studio" />
+            </div>
+            <div class="goal-body">
+              <h3 data-i18n="g1_t">Build Lean Muscle</h3>
+              <p data-i18n="g1_d">Clean surplus, hard sets, steady overload.</p>
+            </div>
+          </article>
 
-        <div class="hero-actions">
-          <button
-            type="button"
-            class="btn-pill btn-white"
-            data-wa-direct="Live 1-on-1 ($120) or Online Coaching 10 Sessions ($100)"
-            data-i18n="bannerCta1"
-          >Ask Juan on WhatsApp</button>
-          <button type="button" class="btn-pill btn-outline-light" data-open-quiz data-i18n="bannerCta2">Help me choose</button>
-        </div>
+          <article class="goal-card">
+            <div class="goal-img-wrap">
+              <img src="assets/images/light-fatloss.jpg" alt="Athletic kettlebell training in natural daylight" />
+            </div>
+            <div class="goal-body">
+              <h3 data-i18n="g2_t">Lose Fat Safely</h3>
+              <p data-i18n="g2_d">Keep your muscle while dropping fat.</p>
+            </div>
+          </article>
 
-        <div class="location-badges">
-          <span class="loc-badge">Gading Serpong</span>
-          <span class="loc-badge">BSD City</span>
-          <span class="loc-badge">Jakarta</span>
-          <span class="loc-badge">Online Coaching ($100 / 10 Sessions)</span>
+          <article class="goal-card">
+            <div class="goal-img-wrap">
+              <img src="assets/images/light-nutrition.jpg" alt="Everyday high-protein Southeast Asian meal prep in morning sunlight" />
+            </div>
+            <div class="goal-body">
+              <h3 data-i18n="g3_t">Eat Normal Food</h3>
+              <p data-i18n="g3_d">Simple protein and calorie targets daily.</p>
+            </div>
+          </article>
+
+          <article class="goal-card">
+            <div class="goal-img-wrap">
+              <img src="assets/images/light-plan.jpg" alt="Training notebook and dumbbells in warm morning light" />
+            </div>
+            <div class="goal-body">
+              <h3 data-i18n="g4_t">Follow a Clear Plan</h3>
+              <p data-i18n="g4_d">3- or 4-day weeks and Sunday check-ins.</p>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Section 7: Kinobody Signature Black Footer + Oversized Stone Wordmark -->
+    <!-- Section 5: Built by Juan Richie (Proof + Story Combined) -->
+    <section class="section section--oat" id="juan">
+      <div class="container">
+        <div class="juan-grid">
+          <div class="ba-pair">
+            <div class="ba-card">
+              <img src="assets/images/ba-before.jpg" alt="Juan Richie at age 14 weighing 42 kg" />
+              <span class="ba-pill" data-i18n="ba_before_tag">Age 14 · 42 kg</span>
+              <div class="ba-cap" data-i18n="ba_before_cap">178 cm · Skinny</div>
+            </div>
+            <div class="ba-card">
+              <img src="assets/images/after-gym.jpg" alt="Juan Richie today at 86 kg and 190 cm" />
+              <span class="ba-pill ba-pill--after" data-i18n="ba_after_tag">Today · 86 kg</span>
+              <div class="ba-cap" data-i18n="ba_after_cap">190 cm · ~10% BF · Natural</div>
+            </div>
+          </div>
+
+          <div>
+            <span class="eyebrow" data-i18n="juan_eyebrow">The Author</span>
+            <h2 class="section-title" data-i18n="juan_h2">From 42 kg to 86 kg. Tested on himself first.</h2>
+            <p class="section-sub" data-i18n="juan_sub">
+              Skinny and bullied at 14, Juan spent 4–5 hours a day studying sports science and testing every method on his own body. Today he is 86 kg at 190 cm, ~10% body fat, natural, and a powerlifting medalist.
+            </p>
+
+            <div class="juan-stats">
+              <div class="stat-card">
+                <div class="stat-val stat-val--accent">+44 kg</div>
+                <div class="stat-lbl" data-i18n="st_gain">42 kg to 86 kg</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-val">~10%</div>
+                <div class="stat-lbl" data-i18n="st_bf">Natural body fat</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-val">4–5 h</div>
+                <div class="stat-lbl" data-i18n="st_study">Daily research</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-val" data-i18n="st_medal_v">Medalist</div>
+                <div class="stat-lbl" data-i18n="st_medal">Powerlifting</div>
+              </div>
+            </div>
+
+            <blockquote class="juan-quote">
+              <span data-i18n="juan_quote">"I wrote the exact guide I wish someone handed me at 42 kg — clear science, plain words, ready to use in your next workout."</span>
+              <cite>— Juan Richie</cite>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: How to Get It + Compact FAQ + Final Offer -->
+    <section class="section" id="faq">
+      <div class="container">
+        <span class="eyebrow" data-i18n="how_eyebrow">How It Works</span>
+        <h2 class="section-title" data-i18n="how_h2">Simple WhatsApp delivery.</h2>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3 data-i18n="step1_t">Tap Order</h3>
+            <p data-i18n="step1_d">Opens WhatsApp with your order ready.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3 data-i18n="step2_t">Pay $16.99</h3>
+            <p data-i18n="step2_d">One-time payment via WhatsApp chat.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3 data-i18n="step3_t">Get Files</h3>
+            <p data-i18n="step3_d">Both PDFs &amp; Excel sheet sent to you.</p>
+          </div>
+        </div>
+        <p class="delivery-line" data-i18n="delivery_note">Pay, then the PDFs and the sheet are sent to you on WhatsApp.</p>
+
+        <!-- Compact 4-Question FAQ -->
+        <div class="faq-wrap">
+          <div>
+            <span class="eyebrow" data-i18n="faq_eyebrow">Questions</span>
+            <h2 class="section-title" data-i18n="faq_h2">Before you buy.</h2>
+            <p class="section-sub" data-i18n="faq_sub">Have a question? Message Juan directly on WhatsApp.</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span data-i18n="q1">How do I receive the ebook and tracking sheet?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer" data-i18n="a1">
+                Pay, then the English PDF, Bahasa Indonesia PDF, and free Excel tracking sheet are sent to you on WhatsApp. You keep all files forever.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span data-i18n="q2">Is this for beginners or people who already lift?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer" data-i18n="a2">
+                Both. Beginners avoid years of guesswork, and experienced lifters tighten their Big Six lifts, progression, nutrition math, and weekly check-ins.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span data-i18n="q3">Do I need a fancy gym or supplements?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer" data-i18n="a3">
+                No. The exercise library includes barbell, dumbbell, and machine swaps for any normal gym. Food, training, and sleep always come first.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span data-i18n="q4">Can women follow this blueprint too?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-answer" data-i18n="a4">
+                Yes. The training, nutrition, and weekly tracking principles work for both men and women, with realistic progress rates noted inside.
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <!-- Final Rounded Offer Card -->
+        <div class="final-card">
+          <div class="final-cover-row">
+            <div class="final-cover">
+              <img src="assets/book/cover.jpg" alt="The Blueprint to Building Your Dream Body cover" />
+            </div>
+            <div class="final-info">
+              <div class="price-row">
+                <span class="price-main">$16.99</span>
+                <span class="price-cur">USD</span>
+              </div>
+              <h3 data-i18n="final_t">The Blueprint to Building Your Dream Body</h3>
+              <p data-i18n="final_sub">English PDF (50+ pages) + Bahasa Indonesia PDF (free) + Excel Tracking Sheet + 3- &amp; 4-day weeks.</p>
+            </div>
+          </div>
+
+          <div class="final-actions">
+            <a
+              href="https://wa.me/6281234567890?text=Hi%20Juan%2C%20I%20want%20to%20order%20The%20Blueprint%20to%20Building%20Your%20Dream%20Body%20(%2416.99)."
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary btn-full"
+              data-wa-order
+            >
+              <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.25.7-1.45 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.65-3.06-1.32-5.06-4.4-5.21-4.61-.15-.2-1.24-1.65-1.24-3.15 0-1.5.78-2.24 1.06-2.54.28-.3.61-.38.81-.38.2 0 .41.01.58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.46.53-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.37 2.46 1.52.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.41-.25.68-.15.28.1 1.77.84 2.07.99.3.15.51.23.58.35.08.13.08.73-.17 1.43z"/></svg>
+              <span data-i18n="cta_order">Order on WhatsApp — $16.99</span>
+            </a>
+            <a
+              href="https://wa.me/6281234567890?text=Hi%20Juan%2C%20I%20have%20a%20question%20about%20the%20Blueprint%20ebook."
+              target="_blank"
+              rel="noopener"
+              class="btn btn-outline btn-full"
+              data-wa-ask
+              data-i18n="ask_juan_btn"
+            >Ask Juan a Question</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Warm Footer -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-newsletter">
-          <h3>Get a free sample of The Physique Blueprint + coaching updates.</h3>
-          <button type="button" class="btn-pill btn-white" data-wa-direct="Free sample of The Physique Blueprint" data-i18n="sampleCta">Get the free sample on WhatsApp</button>
-          <p class="serif footer-disclaimer">No spam. Juan sends the sample and new live 1-on-1 slots in Jakarta, Gading Serpong &amp; BSD.</p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Books &amp; Coaching</h4>
-          <ul>
-            <li><a href="#programs">The Physique Blueprint ($16.99)</a></li>
-            <li><a href="#programs">The Centurion Blueprint ($16.99)</a></li>
-            <li><a href="#programs">The Gladiator Blueprint ($16.99)</a></li>
-            <li><a href="#programs">Online Coaching — 10 Sessions ($100)</a></li>
-            <li><a href="#programs">Live 1-on-1 Coaching ($120)</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Connect</h4>
-          <ul>
-            <li><a href="#story">Juan's story</a></li>
-            <li><a href="#proof">Client results</a></li>
-                        <li><a href="#method">Titles &amp; awards</a></li>
-            <li><a href="#" data-open-quiz>Help me choose</a></li>
-            <li><a href="#" data-wa-direct="General Coaching Inquiry">WhatsApp Consultation</a></li>
-          </ul>
-        </div>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: #ffffff; letter-spacing: 0.1em;">COACH JUAN</strong> ·
+        <span data-i18n="footer_book">The Blueprint to Building Your Dream Body</span>
       </div>
-
-      <div class="footer-giant-wordmark" aria-hidden="true">COACH JUAN</div>
-
-      <div class="footer-bottom">
-        <span>Copyright &copy; 2026 Coach Juan. Jakarta &bull; Gading Serpong &bull; BSD.</span>
-        <div class="footer-legal">
-          <a href="#programs">Programs</a>
-          <a href="#method">Awards</a>
-          <a href="#faq">Questions</a>
-        </div>
+      <div class="footer-links">
+        <a href="#what-you-get" data-i18n="nav_get">What You Get</a>
+        <a href="#learn" data-i18n="nav_learn">What You'll Learn</a>
+        <a
+          href="https://wa.me/6281234567890?text=Hi%20Juan%2C%20I%20have%20a%20question%20about%20the%20Blueprint%20ebook."
+          target="_blank"
+          rel="noopener"
+          data-wa-ask
+          data-i18n="ask_juan"
+        >Ask Juan a question</a>
+        <span>© 2026 Juan Richie</span>
       </div>
     </div>
   </footer>
 
-  <!-- First-100 launch offer popup -->
-  <div class="launch" id="launchOffer" role="dialog" aria-modal="true" aria-labelledby="launchTitle" hidden>
-    <div class="launch-box">
-      <button type="button" class="launch-close" id="launchClose" aria-label="Close">&times;</button>
-      <div class="launch-art" aria-hidden="true">
-        <img src="assets/images/cover-blueprint.jpg" alt="" />
-        <img src="assets/images/cover-centurion.jpg" alt="" />
-        <img src="assets/images/cover-gladiator.jpg" alt="" />
+  <!-- Sticky Rounded Mobile Buy Bar -->
+  <div class="mobile-buy-bar" role="region" aria-label="Quick order bar">
+    <div class="mobile-bar-left">
+      <div class="mobile-bar-thumb">
+        <img src="assets/book/cover.jpg" alt="" />
       </div>
-      <div class="launch-body">
-        <span class="launch-kicker" data-i18n="launchKicker">LAUNCH OFFER &bull; FIRST 100 BUYERS</span>
-        <h3 id="launchTitle" data-i18n="launchTitle">All 3 ebooks for $25</h3>
-        <p class="launch-price"><s>$50.97</s> <strong>$25</strong> <span data-i18n="launchSave">you save $25.97</span></p>
-        <p class="launch-sub" data-i18n="launchSub">Beginner, Intermediate and Advanced Blueprints. PDFs sent to you on WhatsApp.</p>
-        <button type="button" class="btn-pill btn-black launch-cta" id="launchClaim" data-i18n="launchCta">Claim on WhatsApp</button>
-        <button type="button" class="launch-later" id="launchLater" data-i18n="launchLater">No thanks</button>
+      <div style="min-width: 0;">
+        <div class="mobile-bar-price">$16.99</div>
+        <div class="mobile-bar-sub" data-i18n="sticky_sub">EN + ID PDF · Free Excel</div>
       </div>
     </div>
+    <a
+      href="https://wa.me/6281234567890?text=Hi%20Juan%2C%20I%20want%20to%20order%20The%20Blueprint%20to%20Building%20Your%20Dream%20Body%20(%2416.99)."
+      target="_blank"
+      rel="noopener"
+      class="btn btn-primary mobile-bar-btn"
+      data-wa-order
+      data-i18n="sticky_cta"
+    >Order on WhatsApp</a>
   </div>
 
-  <!-- Sticky phone buy bar -->
-  <div class="buy-bar" id="buyBar" aria-hidden="true">
-    <div class="buy-bar-text">
-      <strong data-i18n="barTitle">From 42 kg to 86 kg</strong>
-      <span data-i18n="barSub">Ebooks $16.99 &bull; Coaching $100</span>
-    </div>
-    <a href="#programs" class="btn-pill btn-white" data-i18n="barCta">See plans</a>
-  </div>
+  <script>
+    (function () {
+      const copy = {
+        en: {
+          nav_get: 'What You Get',
+          nav_learn: "What You'll Learn",
+          nav_juan: "Juan's Story",
+          nav_faq: 'FAQ',
+          header_cta: 'Get the Bundle · $16.99',
+          hero_label: 'Foundational Fitness Blueprint · Juan Richie',
+          hero_h1_top: 'The Blueprint to Building Your',
+          hero_h1_accent: 'Dream Body',
+          hero_sub: 'An evidence-based framework for your best physique — clear training, simple nutrition, and a free tracking sheet.',
+          hb_1: '50+ page PDF (EN + ID free)',
+          hb_2: 'Free Excel tracking sheet',
+          hb_3: '3- & 4-day sample weeks',
+          hb_4: 'Exercise library + checklist',
+          sp_1: '50+ Page PDF',
+          sp_2: 'EN + Bahasa Indonesia Free',
+          sp_3: 'Free Excel Tracking Sheet',
+          cta_order: 'Order on WhatsApp — $16.99',
+          cta_see_bundle: 'See What You Get',
+          delivery_note: 'Pay, then the PDFs and the sheet are sent to you on WhatsApp.',
+          ask_juan: 'Ask Juan a question',
+          ask_juan_btn: 'Ask Juan a Question',
+          stage_pill: '$16.99 USD · EN + ID + Excel',
+          get_eyebrow: 'What You Get',
+          get_h2: 'The full bundle. One price.',
+          get_sub: 'Everything you need to start training, dial in food, and log real weekly progress.',
+          get_chip: '$16.99 USD · One-time payment',
+          b1_badge: '50+ Pages',
+          b1_t: 'The Ebook (English PDF)',
+          b1_d: 'Complete 50+ page illustrated guide to training, nutrition, and recovery backed by ~55 studies.',
+          b2_badge: 'Free',
+          b2_t: 'Bahasa Indonesia Edition',
+          b2_d: 'The full translated PDF edition included free so you can read in whichever language feels easiest.',
+          b3_badge: 'Inside Book',
+          b3_t: '3-Day & 4-Day Sample Weeks',
+          b3_d: 'Ready-made training schedules with sets, reps, and rest times so you can start right away.',
+          b4_badge: 'Inside Book',
+          b4_t: 'Exercise Library + Checklist',
+          b4_d: 'Anatomy-coded Big Six lifts, dumbbell swaps, and a one-page Sunday action checklist.',
+          sheet_badge: 'Free Bonus',
+          sheet_h3: 'Excel Progress Tracking Sheet',
+          sheet_desc: 'Log daily weigh-ins for your automatic weekly average, track waist & daily steps, and record your top set on the Big Six lifts every week.',
+          col_wk: 'Week',
+          col_avg: 'Avg kg',
+          col_waist: 'Waist',
+          col_steps: 'Steps',
+          col_squat: 'Squat Top',
+          col_bench: 'Bench Top',
+          wk1: 'Wk 1',
+          wk2: 'Wk 2',
+          wk3: 'Wk 3',
+          wk4: 'Wk 4',
+          wk5: 'Wk 5',
+          wk6: 'Wk 6',
+          sheet_b6_lbl: 'Big Six Top Sets:',
+          sheet_b6_list: 'Squat · Bench · Deadlift · OHP · Row · Pull-up',
+          chart_title: 'Weekly Weight Average (kg)',
+          chart_delta: '−1.9 kg · 6 wk',
+          tab_log: 'Weekly Log',
+          tab_lifts: 'Big Six Lifts',
+          tab_chart: 'Charts',
+          bar_tag: 'USD · EN PDF + ID PDF + Free Excel Sheet',
+          learn_eyebrow: 'Inside the 50+ Pages',
+          learn_h2: "What you'll learn.",
+          learn_sub: 'Six plain-language pillars you can apply right away — no filler, no guesswork.',
+          l1_t: 'Pick your first move',
+          l1_d: 'Know clearly whether to cut, lean bulk, or recomp from your starting point.',
+          l2_t: 'Build on the Big Six',
+          l2_d: 'Sets, reps, effort, and swaps for any standard gym.',
+          l3_t: 'Progress every week',
+          l3_d: 'Simple double progression so your strength and size keep climbing.',
+          l4_t: 'Dial in calories & protein',
+          l4_d: 'Worked meal math using everyday food — no extreme dieting.',
+          l5_t: 'Recover & avoid traps',
+          l5_d: 'Sleep targets, steps, light weeks, and common mistakes to skip.',
+          l6_t: 'Run a Sunday check-in',
+          l6_d: 'Use your weekly average, waist, and lifts to adjust calmly.',
+          peek_h3: 'A quick peek inside',
+          peek_sub: '3 preview pages from the 50+ page PDF',
+          pk1_t: 'Contents',
+          pk1_pg: 'Page 02',
+          pk2_t: 'Exercise Library',
+          pk2_pg: 'Page 15',
+          pk3_t: 'Cut or Bulk Guide',
+          pk3_pg: 'Page 28',
+          pk_locked: 'Full page inside the book',
+          goals_eyebrow: 'Built for Real Life',
+          goals_h2: 'One system. Any starting point.',
+          g1_t: 'Build Lean Muscle',
+          g1_d: 'Clean surplus, hard sets, steady overload.',
+          g2_t: 'Lose Fat Safely',
+          g2_d: 'Keep your muscle while dropping fat.',
+          g3_t: 'Eat Normal Food',
+          g3_d: 'Simple protein and calorie targets daily.',
+          g4_t: 'Follow a Clear Plan',
+          g4_d: '3- or 4-day weeks and Sunday check-ins.',
+          ba_before_tag: 'Age 14 · 42 kg',
+          ba_before_cap: '178 cm · Skinny',
+          ba_after_tag: 'Today · 86 kg',
+          ba_after_cap: '190 cm · ~10% BF · Natural',
+          juan_eyebrow: 'The Author',
+          juan_h2: 'From 42 kg to 86 kg. Tested on himself first.',
+          juan_sub: 'Skinny and bullied at 14, Juan spent 4–5 hours a day studying sports science and testing every method on his own body. Today he is 86 kg at 190 cm, ~10% body fat, natural, and a powerlifting medalist.',
+          st_gain: '42 kg to 86 kg',
+          st_bf: 'Natural body fat',
+          st_study: 'Daily research',
+          st_medal_v: 'Medalist',
+          st_medal: 'Powerlifting',
+          juan_quote: '"I wrote the exact guide I wish someone handed me at 42 kg — clear science, plain words, ready to use in your next workout."',
+          how_eyebrow: 'How It Works',
+          how_h2: 'Simple WhatsApp delivery.',
+          step1_t: 'Tap Order',
+          step1_d: 'Opens WhatsApp with your order ready.',
+          step2_t: 'Pay $16.99',
+          step2_d: 'One-time payment via WhatsApp chat.',
+          step3_t: 'Get Files',
+          step3_d: 'Both PDFs & Excel sheet sent to you.',
+          faq_eyebrow: 'Questions',
+          faq_h2: 'Before you buy.',
+          faq_sub: 'Have a question? Message Juan directly on WhatsApp.',
+          q1: 'How do I receive the ebook and tracking sheet?',
+          a1: 'Pay, then the English PDF, Bahasa Indonesia PDF, and free Excel tracking sheet are sent to you on WhatsApp. You keep all files forever.',
+          q2: 'Is this for beginners or people who already lift?',
+          a2: 'Both. Beginners avoid years of guesswork, and experienced lifters tighten their Big Six lifts, progression, nutrition math, and weekly check-ins.',
+          q3: 'Do I need a fancy gym or supplements?',
+          a3: 'No. The exercise library includes barbell, dumbbell, and machine swaps for any normal gym. Food, training, and sleep always come first.',
+          q4: 'Can women follow this blueprint too?',
+          a4: 'Yes. The training, nutrition, and weekly tracking principles work for both men and women, with realistic progress rates noted inside.',
+          final_t: 'The Blueprint to Building Your Dream Body',
+          final_sub: 'English PDF (50+ pages) + Bahasa Indonesia PDF (free) + Excel Tracking Sheet + 3- & 4-day weeks.',
+          footer_book: 'The Blueprint to Building Your Dream Body',
+          sticky_sub: 'EN + ID PDF · Free Excel',
+          sticky_cta: 'Order on WhatsApp',
+          wa_order_msg: 'Hi Juan, I want to order The Blueprint to Building Your Dream Body ($16.99).',
+          wa_ask_msg: 'Hi Juan, I have a question about the Blueprint ebook.'
+        },
+        id: {
+          nav_get: 'Yang Kamu Dapat',
+          nav_learn: 'Yang Dipelajari',
+          nav_juan: 'Kisah Juan',
+          nav_faq: 'FAQ',
+          header_cta: 'Pesan Paket · $16.99',
+          hero_label: 'Foundational Fitness Blueprint · Juan Richie',
+          hero_h1_top: 'Blueprint Membangun',
+          hero_h1_accent: 'Tubuh Impianmu',
+          hero_sub: 'Kerangka berbasis riset untuk fisik terbaikmu — latihan jelas, nutrisi sederhana, plus lembar pelacak Excel gratis.',
+          hb_1: 'PDF 50+ hal (EN + ID gratis)',
+          hb_2: 'Excel pelacak progres gratis',
+          hb_3: 'Contoh jadwal 3 & 4 hari',
+          hb_4: 'Daftar gerakan + checklist',
+          sp_1: 'PDF 50+ Halaman',
+          sp_2: 'EN + Bahasa Indonesia Gratis',
+          sp_3: 'Lembar Pelacak Excel Gratis',
+          cta_order: 'Pesan via WhatsApp — $16.99',
+          cta_see_bundle: 'Lihat Isi Paket',
+          delivery_note: 'Bayar, lalu file PDF dan lembar Excel dikirim langsung ke WhatsApp kamu.',
+          ask_juan: 'Tanya Juan dulu',
+          ask_juan_btn: 'Tanya Juan di WhatsApp',
+          stage_pill: '$16.99 USD · EN + ID + Excel',
+          get_eyebrow: 'Yang Kamu Dapat',
+          get_h2: 'Paket lengkap. Satu harga.',
+          get_sub: 'Semua yang kamu butuhkan untuk mulai latihan, atur makan, dan pantau progres tiap minggu.',
+          get_chip: '$16.99 USD · Bayar sekali',
+          b1_badge: '50+ Hal',
+          b1_t: 'Ebook (PDF Bahasa Inggris)',
+          b1_d: 'Panduan bergambar 50+ halaman tentang latihan, nutrisi, dan pemulihan berbasis ~55 studi.',
+          b2_badge: 'Gratis',
+          b2_t: 'Edisi Bahasa Indonesia',
+          b2_d: 'Edisi PDF terjemahan lengkap sudah termasuk gratis agar makin nyaman dibaca.',
+          b3_badge: 'Di Dalam Buku',
+          b3_t: 'Jadwal Contoh 3 & 4 Hari',
+          b3_d: 'Program mingguan siap pakai lengkap dengan set, repetisi, dan waktu istirahat.',
+          b4_badge: 'Di Dalam Buku',
+          b4_t: 'Daftar Gerakan + Checklist',
+          b4_d: 'Ilustrasi anatomi 6 gerakan utama, opsi dumbel, dan checklist evaluasi satu halaman.',
+          sheet_badge: 'Bonus Gratis',
+          sheet_h3: 'Lembar Excel Pelacak Progres',
+          sheet_desc: 'Catat timbangan harian untuk rata-rata mingguan otomatis, lingkar pinggang, langkah harian, dan set terbaik 6 gerakan utama tiap minggu.',
+          col_wk: 'Minggu',
+          col_avg: 'Rata2 kg',
+          col_waist: 'Pinggang',
+          col_steps: 'Langkah',
+          col_squat: 'Squat Top',
+          col_bench: 'Bench Top',
+          wk1: 'Mgg 1',
+          wk2: 'Mgg 2',
+          wk3: 'Mgg 3',
+          wk4: 'Mgg 4',
+          wk5: 'Mgg 5',
+          wk6: 'Mgg 6',
+          sheet_b6_lbl: 'Set Terbaik Big Six:',
+          sheet_b6_list: 'Squat · Bench · Deadlift · OHP · Row · Pull-up',
+          chart_title: 'Rata-Rata Berat Mingguan (kg)',
+          chart_delta: '−1.9 kg · 6 mgg',
+          tab_log: 'Log Mingguan',
+          tab_lifts: '6 Gerakan Utama',
+          tab_chart: 'Grafik',
+          bar_tag: 'USD · PDF EN + PDF ID + Excel Gratis',
+          learn_eyebrow: 'Isi 50+ Halaman',
+          learn_h2: 'Yang akan kamu pelajari.',
+          learn_sub: 'Enam pilar praktis dalam bahasa sederhana — tanpa basa-basi, langsung bisa dipakai.',
+          l1_t: 'Tentukan langkah awal',
+          l1_d: 'Tahu pasti harus cut, lean bulk, atau recomp sesuai kondisi tubuhmu sekarang.',
+          l2_t: 'Kuasai 6 gerakan utama',
+          l2_d: 'Set, repetisi, intensitas, serta alternatif gerakan untuk gym standar.',
+          l3_t: 'Progres tiap minggu',
+          l3_d: 'Sistem double progression sederhana agar kekuatan dan otot terus naik.',
+          l4_t: 'Atur kalori & protein',
+          l4_d: 'Hitungan makan praktis dengan makanan sehari-hari — tanpa diet ekstrem.',
+          l5_t: 'Pulih & hindari jebakan',
+          l5_d: 'Target tidur, langkah harian, minggu ringan, dan kesalahan umum yang harus dihindari.',
+          l6_t: 'Evaluasi tiap Minggu',
+          l6_d: 'Gunakan rata-rata berat, pinggang, dan angkatan untuk penyesuaian terukur.',
+          peek_h3: 'Cuplikan isi buku',
+          peek_sub: '3 halaman pratinjau dari PDF 50+ halaman',
+          pk1_t: 'Daftar Isi',
+          pk1_pg: 'Hal 02',
+          pk2_t: 'Daftar Gerakan',
+          pk2_pg: 'Hal 15',
+          pk3_t: 'Panduan Cut / Bulk',
+          pk3_pg: 'Hal 28',
+          pk_locked: 'Halaman penuh di dalam buku',
+          goals_eyebrow: 'Untuk Kehidupan Nyata',
+          goals_h2: 'Satu sistem. Semua titik awal.',
+          g1_t: 'Bangun Otot Bersih',
+          g1_d: 'Surplus rapi, set keras, progres bertahap.',
+          g2_t: 'Turunkan Lemak Aman',
+          g2_d: 'Pertahankan otot sambil pangkas lemak.',
+          g3_t: 'Makan Normal Tiap Hari',
+          g3_d: 'Target protein dan kalori yang realistis.',
+          g4_t: 'Ikuti Rencana Jelas',
+          g4_d: 'Jadwal 3–4 hari dan evaluasi tiap Minggu.',
+          ba_before_tag: 'Usia 14 · 42 kg',
+          ba_before_cap: '178 cm · Kurus',
+          ba_after_tag: 'Sekarang · 86 kg',
+          ba_after_cap: '190 cm · ~10% Lemak · Natural',
+          juan_eyebrow: 'Penulis',
+          juan_h2: 'Dari 42 kg ke 86 kg. Diuji di diri sendiri dulu.',
+          juan_sub: 'Dulu sangat kurus dan dibully di usia 14, Juan belajar ilmu olahraga 4–5 jam sehari dan menguji setiap metode di tubuhnya sendiri. Kini ia 86 kg di tinggi 190 cm, ~10% lemak tubuh, natural, dan peraih medali powerlifting.',
+          st_gain: '42 kg ke 86 kg',
+          st_bf: 'Lemak tubuh natural',
+          st_study: 'Riset setiap hari',
+          st_medal_v: 'Peraih Medali',
+          st_medal: 'Powerlifting',
+          juan_quote: '"Aku menulis panduan yang dulu kuharap ada saat beratku 42 kg — ilmu jelas, bahasa sederhana, siap dipakai di latihan berikutnya."',
+          how_eyebrow: 'Cara Pemesanan',
+          how_h2: 'Pengiriman simpel via WhatsApp.',
+          step1_t: 'Ketuk Pesan',
+          step1_d: 'Membuka chat WhatsApp otomatis.',
+          step2_t: 'Bayar $16.99',
+          step2_d: 'Bayar sekali lewat chat WhatsApp.',
+          step3_t: 'Terima File',
+          step3_d: 'Kedua PDF & Excel dikirim ke kamu.',
+          faq_eyebrow: 'Pertanyaan',
+          faq_h2: 'Sebelum membeli.',
+          faq_sub: 'Ada pertanyaan? Chat Juan langsung di WhatsApp.',
+          q1: 'Bagaimana cara menerima ebook dan lembar pelacaknya?',
+          a1: 'Bayar, lalu PDF Bahasa Inggris, PDF Bahasa Indonesia, dan lembar pelacak Excel gratis dikirim langsung ke WhatsApp kamu. Semua file jadi milikmu selamanya.',
+          q2: 'Apakah cocok untuk pemula atau yang sudah latihan?',
+          a2: 'Cocok untuk keduanya. Pemula terhindar dari coba-coba bertahun-tahun, sementara yang sudah latihan bisa merapikan 6 gerakan utama, progres, nutrisi, dan evaluasi mingguan.',
+          q3: 'Apakah perlu gym mahal atau suplemen?',
+          a3: 'Tidak. Daftar gerakan sudah dilengkapi opsi barbel, dumbel, dan mesin untuk gym biasa. Makanan, latihan, dan tidur selalu nomor satu.',
+          q4: 'Apakah perempuan juga bisa mengikuti panduan ini?',
+          a4: 'Ya. Prinsip latihan, nutrisi, dan pencatatan mingguan berlaku untuk pria maupun wanita, lengkap dengan catatan laju progres yang realistis.',
+          final_t: 'The Blueprint to Building Your Dream Body',
+          final_sub: 'PDF Inggris (50+ hal) + PDF Bahasa Indonesia (gratis) + Lembar Excel Pelacak + jadwal 3 & 4 hari.',
+          footer_book: 'The Blueprint to Building Your Dream Body',
+          sticky_sub: 'PDF EN + ID · Excel Gratis',
+          sticky_cta: 'Pesan via WhatsApp',
+          wa_order_msg: 'Halo Juan, saya mau pesan The Blueprint to Building Your Dream Body ($16.99).',
+          wa_ask_msg: 'Halo Juan, saya mau tanya soal ebook The Blueprint.'
+        }
+      };
 
-  <!-- Floating Monochrome Chat Launcher (Kinobody-style bottom-right button) -->
-  <button
-    class="floating-launcher"
-    type="button"
-    data-open-quiz
-    aria-label="Open 30-second coaching plan matcher"
-    title="Match your coaching plan"
-  >
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z" />
-    </svg>
-  </button>
+      const buttons = document.querySelectorAll('.lang-btn');
+      const orderLinks = document.querySelectorAll('[data-wa-order]');
+      const askLinks = document.querySelectorAll('[data-wa-ask]');
 
-  <!-- 30-Second TikTok / Facebook Plan Matcher Modal -->
-  <div class="modal-backdrop" id="quizModal" role="dialog" aria-modal="true" aria-labelledby="quizHeading">
-    <div class="modal-box">
-      <button type="button" class="modal-close" id="closeQuizBtn" aria-label="Close modal">&times;</button>
-      <span class="micro-label" style="color:#74746e;">30-SECOND PLAN FINDER</span>
-      <div class="quiz-progress" style="margin-top:12px;">
-        <span class="done"></span>
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-
-      <!-- Step 1 -->
-      <div class="quiz-step active" data-step="1">
-        <h3 class="display-md" id="quizHeading">What is your #1 goal right now?</h3>
-        <div class="quiz-options">
-          <button type="button" class="quiz-option-btn" data-field="goal" data-value="Muscle Gain" data-next="2">
-            <span>Build muscle</span><span>&rarr;</span>
-          </button>
-          <button type="button" class="quiz-option-btn" data-field="goal" data-value="Fat Loss" data-next="2">
-            <span>Lose fat</span><span>&rarr;</span>
-          </button>
-          <button type="button" class="quiz-option-btn" data-field="goal" data-value="Diet & Nutrition Mastery" data-next="2">
-            <span>Fix my diet</span><span>&rarr;</span>
-          </button>
-          <button type="button" class="quiz-option-btn" data-field="goal" data-value="Rehab, Powerlifting or Armwrestling" data-next="2">
-            <span>Rehab, Mobility, Powerlifting &amp; Armwrestling</span><span>&rarr;</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Step 2 -->
-      <div class="quiz-step" data-step="2">
-        <h3 class="display-md">Where are you located?</h3>
-        <div class="quiz-options">
-          <button type="button" class="quiz-option-btn" data-field="location" data-value="Gading Serpong" data-next="3">
-            <span>Gading Serpong</span><span>&rarr;</span>
-          </button>
-          <button type="button" class="quiz-option-btn" data-field="location" data-value="BSD City" data-next="3">
-            <span>BSD City</span><span>&rarr;</span>
-          </button>
-          <button type="button" class="quiz-option-btn" data-field="location" data-value="Jakarta" data-next="3">
-            <span>Jakarta</span><span>&rarr;</span>
-          </button>
-          <button type="button" class="quiz-option-btn" data-field="location" data-value="Outside Jakarta / Online" data-next="3">
-            <span>Outside Jakarta / Prefer 100% Online</span><span>&rarr;</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Step 3 -->
-      <div class="quiz-step" data-step="3">
-        <h3 class="display-md">Choose how you want to start:</h3>
-        <div class="quiz-options">
-          <button type="button" class="quiz-option-btn" data-field="format" data-value="Ebooks ($16.99)" data-next="4">
-            <span>Ebooks ($16.99)</span><span>&rarr;</span>
-          </button>
-          <button type="button" class="quiz-option-btn" data-field="format" data-value="Online Coaching — 10 Sessions ($100)" data-next="4">
-            <span>Online Coaching — 10 Sessions ($100 USD)</span><span>&rarr;</span>
-          </button>
-          <button type="button" class="quiz-option-btn" data-field="format" data-value="Live 1-on-1 Coaching ($120)" data-next="4">
-            <span>Live 1-on-1 Coaching ($120 USD — Jakarta / Serpong / BSD)</span><span>&rarr;</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Step 4 -->
-      <div class="quiz-step" data-step="4">
-        <h3 class="display-md">Your Matched Plan is Ready.</h3>
-        <div class="quiz-result-card">
-          <span class="micro-label" style="color:#b5b5ae;">COACH JUAN RECOMMENDATION</span>
-          <div id="quizRecTitle" style="font-size:1.25rem;font-weight:700;margin-top:6px;"></div>
-          <p class="serif" id="quizRecDesc"></p>
-        </div>
-        <input class="quiz-input" id="quizName" type="text" placeholder="Your Name" />
-        <button type="button" class="btn-pill btn-black" style="width:100%;" id="quizSubmitWa">
-          Continue to WhatsApp &rarr;
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <script src="app.js?v=1126t"></script>
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const lang = btn.getAttribute('data-lang');
+          buttons.forEach(function (b) {
+            b.classList.toggle('is-active', b === btn);
+          });
+          document.documentElement.lang = lang;
+          const dict = copy[lang];
+          document.querySelectorAll('[data-i18n]').forEach(function (el) {
+            const key = el.getAttribute('data-i18n');
+            if (dict[key]) el.textContent = dict[key];
+          });
+          const orderHref = 'https://wa.me/6281234567890?text=' + encodeURIComponent(dict.wa_order_msg);
+          const askHref = 'https://wa.me/6281234567890?text=' + encodeURIComponent(dict.wa_ask_msg);
+          orderLinks.forEach(function (a) { a.href = orderHref; });
+          askLinks.forEach(function (a) { a.href = askHref; });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
