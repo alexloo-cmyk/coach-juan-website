@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Blueprint Membangun Tubuh Impianmu — Juan Richie</title>
-  <meta name="description" content="Blueprint Membangun Tubuh Impianmu oleh Juan Richie: ebook 50+ halaman berbasis riset (PDF Bahasa Indonesia + Inggris) plus lembar pelacak Excel gratis. Rp 249.000, bayar sekali, langsung unduh." />
+  <meta name="description" content="Blueprint Membangun Tubuh Impianmu oleh Juan Richie: ebook 50+ halaman (PDF ID + EN) + bonus Excel pelacak progres. Rp 249.000, bayar sekali, langsung unduh." />
   <meta property="og:title" content="Blueprint Membangun Tubuh Impianmu — Juan Richie" />
-  <meta property="og:description" content="Ebook 50+ halaman (PDF Indonesia + Inggris) + Excel pelacak progres gratis. Rp 249.000, bayar sekali, link unduhan langsung muncul." />
+  <meta property="og:description" content="Ebook 50+ halaman (PDF ID + EN) + Excel pelacak gratis. Rp 249.000, bayar sekali, langsung unduh." />
   <meta property="og:image" content="assets/book/cover.jpg" />
   <meta property="og:type" content="product" />
   <link rel="icon" href="assets/book/cover.jpg" />
@@ -388,6 +388,10 @@
       }
     }
 
+    .book-float {
+      display: block;
+    }
+
     .book-scene {
       width: var(--book-w);
       height: var(--book-h);
@@ -460,6 +464,11 @@
         rgba(255, 255, 255, 0.14) 5.5%,
         rgba(255, 255, 255, 0) 9%
       );
+    }
+
+    /* Phone-only light sheen sweep element (hidden on desktop >= 900px) */
+    .book-sheen {
+      display: none;
     }
 
     /* Back Cover */
@@ -864,7 +873,23 @@
       color: var(--ink-secondary);
     }
 
-    /* Section 2: Isi Paket (Hairline Grid — No Card Soup) + Compact Excel Preview */
+    /* Section 2: Isi Paket (Hairline Grid on Desktop) + Compact Excel Preview */
+    .bundle-section-head {
+      display: block;
+    }
+
+    .bundle-controls {
+      display: none;
+    }
+
+    .bundle-icon {
+      display: none;
+    }
+
+    .bundle-card-top {
+      display: contents;
+    }
+
     .bundle-list {
       margin-top: 24px;
       border-top: 1px solid var(--border);
@@ -1245,7 +1270,7 @@
       padding-bottom: 4px;
     }
 
-    @media (min-width: 768px) {
+    @media (min-width: 900px) {
       .peek-controls {
         display: none;
       }
@@ -1269,7 +1294,7 @@
       height: 6px;
       border-radius: 50%;
       background: var(--border-strong);
-      transition: background-color 0.15s ease, width 0.15s ease;
+      transition: background-color 0.18s ease, width 0.22s ease;
     }
 
     .peek-dot.is-active {
@@ -1297,7 +1322,7 @@
       display: none;
     }
 
-    @media (min-width: 768px) {
+    @media (min-width: 900px) {
       .peek-strip {
         margin-top: 28px;
         margin-inline: 0;
@@ -1319,7 +1344,7 @@
       text-align: left;
     }
 
-    @media (min-width: 768px) {
+    @media (min-width: 900px) {
       .peek-item {
         flex: none;
       }
@@ -1350,7 +1375,7 @@
       object-position: top center;
     }
 
-    /* Clean paper gradient fade on teaser pages (NO Gaussian censor blur, NO pill) */
+    /* Clean paper gradient fade on teaser pages */
     .peek-frame--teaser::after {
       content: "";
       position: absolute;
@@ -1674,7 +1699,7 @@
       color: var(--ink-secondary);
     }
 
-    /* Section 6: Unified Dark Closing Offer + Compact Footer (No Void Below) */
+    /* Section 6: Unified Dark Closing Offer + Compact Footer */
     .closing-band {
       background: var(--bg-dark);
       color: var(--ink-on-dark);
@@ -1854,7 +1879,7 @@
       transform: translateY(105%);
       opacity: 0;
       pointer-events: none;
-      transition: transform 0.22s ease, opacity 0.2s ease;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
     }
 
     .mobile-dock.is-visible {
@@ -1863,10 +1888,21 @@
       pointer-events: auto;
     }
 
-    @media (min-width: 768px) {
+    @media (min-width: 900px) {
       .mobile-dock {
         display: none;
       }
+    }
+
+    .dock-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .dock-thumb {
+      display: none;
     }
 
     .dock-price-wrap {
@@ -2103,6 +2139,582 @@
       color: var(--ink-muted);
       text-align: center;
     }
+
+    /* =========================================================================
+       ROUND 7 PHONE-ONLY VISUAL POLISH & MOTION (Strictly < 900px)
+       Desktop (>= 900px) stays 100% identical in layout, grid & sizes to index4
+       ========================================================================= */
+    @keyframes phoneBookFloat {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-5px);
+      }
+    }
+
+    @keyframes phoneShadowBreathe {
+      0%, 100% {
+        transform: scaleX(1);
+        opacity: 1;
+      }
+      50% {
+        transform: scaleX(0.91);
+        opacity: 0.72;
+      }
+    }
+
+    @keyframes phoneCoverSheen {
+      0%, 10% {
+        transform: translateX(-145%) skewX(-18deg);
+        opacity: 0;
+      }
+      16% {
+        opacity: 1;
+      }
+      34% {
+        transform: translateX(155%) skewX(-18deg);
+        opacity: 0.9;
+      }
+      38%, 100% {
+        transform: translateX(155%) skewX(-18deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes phoneBtnSheen {
+      0%, 12% {
+        transform: translateX(-150%) skewX(-20deg);
+        opacity: 0;
+      }
+      18% {
+        opacity: 1;
+      }
+      32% {
+        transform: translateX(170%) skewX(-20deg);
+        opacity: 1;
+      }
+      36%, 100% {
+        transform: translateX(170%) skewX(-20deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes phonePanelIn {
+      from {
+        opacity: 0;
+        transform: translateY(5px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 899px) {
+
+      /* Tactile studio header */
+      .site-header {
+        background: rgba(248, 245, 240, 0.9);
+        border-bottom-color: rgba(29, 25, 22, 0.08);
+      }
+
+      /* Hero: Studio Light Pool, Subtle Vignette, Larger Crisp 3D Book */
+      .hero {
+        position: relative;
+        padding: 16px 0 26px;
+        background:
+          radial-gradient(ellipse 84% 48% at 50% 21%, rgba(255, 252, 246, 0.92) 0%, rgba(245, 238, 227, 0.52) 48%, rgba(235, 224, 208, 0.14) 100%),
+          var(--bg-warm);
+        box-shadow: inset 0 -24px 48px -28px rgba(29, 25, 22, 0.09);
+        border-bottom: 1px solid rgba(29, 25, 22, 0.09);
+      }
+
+      .hero-grid {
+        gap: 14px;
+      }
+
+      .book-stage {
+        --book-w: 184px;
+        --book-h: 260px;
+        --book-d: 22px;
+        padding: 8px 0 12px;
+        isolation: isolate;
+      }
+
+      /* Soft studio key-light pool right behind the book */
+      .book-stage::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 280px;
+        height: 280px;
+        transform: translate(-50%, -52%);
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(255, 253, 249, 0.95) 0%,
+          rgba(255, 251, 244, 0.45) 45%,
+          rgba(240, 232, 219, 0) 74%
+        );
+        pointer-events: none;
+        z-index: -1;
+      }
+
+      .book-float {
+        animation: phoneBookFloat 5.6s ease-in-out infinite;
+        will-change: transform;
+      }
+
+      .book-stage.is-dragging .book-float {
+        animation-play-state: paused;
+      }
+
+      .book-front {
+        border-radius: 2px 4px 4px 2px;
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.45),
+          0 1px 2px rgba(29, 25, 22, 0.18);
+      }
+
+      /* Slow studio light sheen gliding across the cover every ~5.4s */
+      .book-sheen {
+        display: block;
+        position: absolute;
+        inset: -12% -35%;
+        pointer-events: none;
+        background: linear-gradient(
+          90deg,
+          rgba(255, 252, 246, 0) 0%,
+          rgba(255, 252, 246, 0.06) 34%,
+          rgba(255, 252, 246, 0.36) 50%,
+          rgba(255, 252, 246, 0.06) 66%,
+          rgba(255, 252, 246, 0) 100%
+        );
+        transform: translateX(-145%) skewX(-18deg);
+        animation: phoneCoverSheen 5.4s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+        will-change: transform, opacity;
+      }
+
+      /* Richer grounded floor shadow synchronized with float */
+      .book-contact-shadow {
+        width: calc(var(--book-w) * 1.04);
+        height: 16px;
+        margin-top: 4px;
+        animation: phoneShadowBreathe 5.6s ease-in-out infinite;
+        will-change: transform, opacity;
+      }
+
+      .book-stage.is-dragging .book-contact-shadow {
+        animation-play-state: paused;
+      }
+
+      .book-contact-shadow::before {
+        top: 0;
+        left: 8%;
+        right: 8%;
+        height: 8px;
+        background: rgba(29, 25, 22, 0.34);
+        filter: blur(5px);
+      }
+
+      .book-contact-shadow::after {
+        top: 2px;
+        left: -6%;
+        right: -6%;
+        height: 18px;
+        background: rgba(29, 25, 22, 0.17);
+        filter: blur(14px);
+      }
+
+      /* Compact, crisp above-the-fold hero typography & purchase block */
+      .hero-title {
+        font-size: 27px;
+        line-height: 1.07;
+      }
+
+      .hero-sub {
+        margin-top: 6px;
+        font-size: 13.5px;
+      }
+
+      .hero-price-row {
+        margin-top: 12px;
+        gap: 8px;
+      }
+
+      .hero-price {
+        font-size: 27px;
+      }
+
+      .hero-cta-wrap {
+        margin-top: 10px;
+      }
+
+      .hero-pay-info {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid rgba(29, 25, 22, 0.09);
+      }
+
+      .hero-pay-methods,
+      .hero-pay-delivery {
+        font-size: 12.5px;
+      }
+
+      /* Tactile buttons + subtle 6s shine sweep on main Buy CTA */
+      .btn {
+        transition:
+          transform 0.14s cubic-bezier(0.22, 1, 0.36, 1),
+          background-color 0.15s ease,
+          box-shadow 0.15s ease;
+      }
+
+      .btn:active {
+        transform: scale(0.975) translateY(1px);
+      }
+
+      .btn-primary {
+        border-radius: 13px;
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.22),
+          0 10px 22px -8px rgba(164, 66, 41, 0.45);
+      }
+
+      .btn-primary:active {
+        box-shadow:
+          inset 0 1px 0 rgba(255, 255, 255, 0.14),
+          0 3px 8px -2px rgba(164, 66, 41, 0.38);
+      }
+
+      .btn-shine {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .btn-shine::after {
+        content: "";
+        position: absolute;
+        top: -20%;
+        bottom: -20%;
+        left: 0;
+        width: 48%;
+        pointer-events: none;
+        background: linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0) 0%,
+          rgba(255, 255, 255, 0.28) 50%,
+          rgba(255, 255, 255, 0) 100%
+        );
+        transform: translateX(-150%) skewX(-20deg);
+        animation: phoneBtnSheen 6s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+        will-change: transform, opacity;
+      }
+
+      /* Alternating warm section rhythm */
+      .section {
+        padding: 44px 0;
+      }
+
+      .section--warm {
+        background: linear-gradient(180deg, #efe7da 0%, #f3ece1 100%);
+        border-top: 1px solid rgba(29, 25, 22, 0.06);
+        border-bottom: 1px solid rgba(29, 25, 22, 0.06);
+      }
+
+      /* Section 2: Bundle Horizontal Swipe Strip with Snap, Peek Edge & Dots */
+      .bundle-section-head {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 14px;
+      }
+
+      .bundle-controls {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+        padding-bottom: 4px;
+      }
+
+      .bundle-list {
+        margin-top: 18px;
+        border-top: none;
+        display: flex;
+        gap: 12px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scroll-padding-left: var(--gutter);
+        margin-inline: calc(var(--gutter) * -1);
+        padding: 4px var(--gutter) 12px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+
+      .bundle-list::-webkit-scrollbar {
+        display: none;
+      }
+
+      .bundle-row {
+        flex: 0 0 78%;
+        max-width: 288px;
+        scroll-snap-align: start;
+        background: var(--bg-surface);
+        border: 1px solid rgba(29, 25, 22, 0.09);
+        border-bottom: 1px solid rgba(29, 25, 22, 0.09);
+        border-radius: 16px;
+        padding: 18px 18px 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        box-shadow:
+          0 10px 24px -12px rgba(29, 25, 22, 0.14),
+          0 1px 2px rgba(29, 25, 22, 0.04);
+        transition: transform 0.16s ease;
+      }
+
+      .bundle-row:active {
+        transform: scale(0.985);
+      }
+
+      .bundle-row-head {
+        flex-direction: column-reverse;
+        align-items: stretch;
+        gap: 12px;
+      }
+
+      .bundle-card-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      .bundle-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        background: var(--bg-warm);
+        color: var(--ink);
+        border: 1px solid rgba(29, 25, 22, 0.06);
+        flex-shrink: 0;
+      }
+
+      .bundle-icon svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .bundle-tag {
+        padding: 3px 8px;
+        border-radius: 6px;
+        background: var(--bg);
+        color: var(--ink-secondary);
+        font-size: 10.5px;
+      }
+
+      .bundle-row h3 {
+        font-size: 16px;
+        letter-spacing: -0.015em;
+      }
+
+      .bundle-row p {
+        font-size: 13.5px;
+        line-height: 1.46;
+      }
+
+      /* Excel Tracker elevated frame on phone */
+      .tracker-block {
+        margin-top: 24px;
+      }
+
+      .sheet-window {
+        border-radius: 16px;
+        border-color: rgba(29, 25, 22, 0.12);
+        box-shadow:
+          0 12px 28px -14px rgba(29, 25, 22, 0.16),
+          0 1px 3px rgba(29, 25, 22, 0.05);
+      }
+
+      .sheet-panel.is-active {
+        animation: phonePanelIn 220ms cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      /* Section 3: Page Peeks Swipe Strip with Clear Next-Card Edge */
+      .peek-strip {
+        margin-top: 18px;
+        gap: 12px;
+        padding-top: 4px;
+        padding-bottom: 12px;
+      }
+
+      .peek-item {
+        flex: 0 0 76%;
+        max-width: 286px;
+      }
+
+      .peek-frame {
+        border-radius: 14px;
+        border-color: rgba(29, 25, 22, 0.12);
+        box-shadow:
+          0 14px 30px -12px rgba(29, 25, 22, 0.18),
+          0 2px 6px rgba(29, 25, 22, 0.06);
+      }
+
+      .peek-frame:active {
+        transform: scale(0.98);
+      }
+
+      .learn-grid {
+        margin-top: 24px;
+        gap: 18px 14px;
+      }
+
+      .learn-item {
+        border-top-color: rgba(29, 25, 22, 0.14);
+        padding-top: 12px;
+      }
+
+      .learn-num {
+        color: var(--accent);
+      }
+
+      /* Section 4: Larger Full-Bleed Rounded Real Photos + Tactile Stats */
+      .juan-grid {
+        gap: 22px;
+      }
+
+      .ba-pair {
+        margin-inline: -10px;
+        gap: 10px;
+      }
+
+      .ba-photo {
+        aspect-ratio: 3 / 4.2;
+        border-radius: 16px;
+        border: 1px solid rgba(29, 25, 22, 0.09);
+        box-shadow: 0 14px 30px -14px rgba(29, 25, 22, 0.22);
+      }
+
+      .ba-caption {
+        padding-inline: 4px;
+      }
+
+      .juan-stats {
+        background: var(--bg-warm);
+        border: 1px solid rgba(29, 25, 22, 0.08);
+        border-radius: 14px;
+        padding: 16px 14px;
+      }
+
+      .juan-stat + .juan-stat {
+        border-left-color: rgba(29, 25, 22, 0.1);
+      }
+
+      .juan-stat-val {
+        font-size: 21px;
+      }
+
+      .juan-quote {
+        border-left-color: var(--accent);
+      }
+
+      /* Section 5: Crisp Tappable FAQ */
+      .faq-item summary {
+        min-height: 54px;
+        padding: 15px 0;
+        transition: opacity 0.12s ease;
+      }
+
+      .faq-item summary:active {
+        opacity: 0.7;
+      }
+
+      /* Section 6: Rich Dark Anchor Band */
+      .closing-band {
+        background: linear-gradient(180deg, #241f1b 0%, #191512 100%);
+      }
+
+      .final-offer {
+        padding: 44px 0 38px;
+      }
+
+      /* Mobile Dock Polish */
+      .mobile-dock {
+        background: rgba(248, 245, 240, 0.94);
+        border-top: 1px solid rgba(29, 25, 22, 0.1);
+        box-shadow: 0 -8px 26px rgba(29, 25, 22, 0.09);
+        padding: 9px 16px calc(9px + env(safe-area-inset-bottom, 0px));
+      }
+
+      .dock-thumb {
+        display: block;
+        width: 30px;
+        height: 42px;
+        border-radius: 4px;
+        object-fit: cover;
+        border: 1px solid rgba(29, 25, 22, 0.12);
+        box-shadow: 0 3px 8px rgba(29, 25, 22, 0.16);
+        flex-shrink: 0;
+      }
+
+      .dock-btn {
+        border-radius: 11px;
+      }
+
+      /* Smooth, Fast Scroll-Reveal (Only applied when JS sets .js-phone-anim) */
+      .js-phone-anim [data-reveal] {
+        opacity: 0;
+        transform: translateY(14px);
+        transition:
+          opacity 340ms cubic-bezier(0.22, 1, 0.36, 1),
+          transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+        will-change: opacity, transform;
+      }
+
+      .js-phone-anim [data-reveal][data-reveal-delay="1"] {
+        transition-delay: 55ms;
+      }
+
+      .js-phone-anim [data-reveal][data-reveal-delay="2"] {
+        transition-delay: 110ms;
+      }
+
+      .js-phone-anim [data-reveal][data-reveal-delay="3"] {
+        transition-delay: 165ms;
+      }
+
+      .js-phone-anim [data-reveal].is-revealed {
+        opacity: 1;
+        transform: translateY(0);
+        will-change: auto;
+      }
+    }
+
+    /* Respect prefers-reduced-motion everywhere */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+      }
+      .book-sheen,
+      .btn-shine::after {
+        display: none !important;
+      }
+      .js-phone-anim [data-reveal] {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2137,63 +2749,69 @@
 
   <main id="top">
 
-    <!-- Section 1: Hero (Fits Cleanly Inside 390x760 Phone Viewport) -->
+    <!-- Section 1: Hero -->
     <section class="hero">
       <div class="container">
         <div class="hero-grid">
 
           <!-- Interactive Sharp 3D Book -->
-          <div class="book-stage">
-            <div
-              class="book-scene"
-              id="bookScene"
-              tabindex="0"
-              role="img"
-              aria-label="Pratinjau 3D buku Blueprint Membangun Tubuh Impianmu"
-            >
-              <div class="book-3d" id="book3d">
-                <div class="book-face book-front">
-                  <img
-                    src="assets/book/cover.jpg"
-                    alt="Sampul buku Blueprint Membangun Tubuh Impianmu oleh Juan Richie"
-                    draggable="false"
-                  />
-                </div>
-
-                <div class="book-face book-back" aria-hidden="true">
-                  <div class="book-back-inner">
-                    <div class="book-back-top">FOUNDATIONAL FITNESS BLUEPRINT</div>
-                    <p class="book-back-blurb" data-i18n="book_back_blurb">
-                      Kerangka latihan, nutrisi, dan pemulihan berbasis riset — ditulis sederhana agar langsung bisa dipakai.
-                    </p>
-                    <div class="book-back-meta" data-i18n="book_back_meta">50+ HALAMAN · JUAN RICHIE</div>
+          <div class="book-stage" id="bookStage">
+            <div class="book-float">
+              <div
+                class="book-scene"
+                id="bookScene"
+                tabindex="0"
+                role="img"
+                aria-label="Pratinjau 3D buku Blueprint Membangun Tubuh Impianmu"
+              >
+                <div class="book-3d" id="book3d">
+                  <div class="book-face book-front">
+                    <img
+                      src="assets/book/cover.jpg"
+                      alt="Sampul buku Blueprint Membangun Tubuh Impianmu oleh Juan Richie"
+                      width="1000"
+                      height="1414"
+                      fetchpriority="high"
+                      draggable="false"
+                    />
+                    <span class="book-sheen" aria-hidden="true"></span>
                   </div>
-                  <div class="book-back-band">BUILD SMARTER · LOOK BETTER</div>
-                </div>
 
-                <div class="book-face book-spine" aria-hidden="true">
-                  <div class="book-spine-text">BUILDING YOUR DREAM BODY · JUAN RICHIE</div>
-                  <div class="book-spine-band"></div>
-                </div>
+                  <div class="book-face book-back" aria-hidden="true">
+                    <div class="book-back-inner">
+                      <div class="book-back-top">FOUNDATIONAL FITNESS BLUEPRINT</div>
+                      <p class="book-back-blurb" data-i18n="book_back_blurb">
+                        Panduan latihan, nutrisi, dan pemulihan berbasis riset yang siap dipakai.
+                      </p>
+                      <div class="book-back-meta" data-i18n="book_back_meta">50+ HALAMAN · JUAN RICHIE</div>
+                    </div>
+                    <div class="book-back-band">BUILD SMARTER · LOOK BETTER</div>
+                  </div>
 
-                <div class="book-face book-pages-right" aria-hidden="true"></div>
-                <div class="book-face book-pages-top" aria-hidden="true"></div>
-                <div class="book-face book-pages-bottom" aria-hidden="true"></div>
+                  <div class="book-face book-spine" aria-hidden="true">
+                    <div class="book-spine-text">BUILDING YOUR DREAM BODY · JUAN RICHIE</div>
+                    <div class="book-spine-band"></div>
+                  </div>
+
+                  <div class="book-face book-pages-right" aria-hidden="true"></div>
+                  <div class="book-face book-pages-top" aria-hidden="true"></div>
+                  <div class="book-face book-pages-bottom" aria-hidden="true"></div>
+                </div>
               </div>
             </div>
 
             <div class="book-contact-shadow" aria-hidden="true"></div>
-            <span class="book-hint-desktop" data-i18n="drag_hint">Geser untuk memutar</span>
+            <span class="book-hint-desktop" data-i18n="drag_hint">Geser untuk putar</span>
           </div>
 
           <!-- Offer, Price, Buy CTA, Payment Line -->
           <div class="hero-copy">
-            <span class="eyebrow hero-eyebrow" data-i18n="hero_eyebrow">Panduan Latihan &amp; Nutrisi · Juan Richie</span>
+            <span class="eyebrow hero-eyebrow" data-i18n="hero_eyebrow">Panduan Fitness · Juan Richie</span>
 
             <h1 class="hero-title" data-i18n="hero_h1">Blueprint Membangun Tubuh Impianmu</h1>
 
             <p class="hero-sub" data-i18n="hero_sub">
-              Ebook 50+ hal (PDF ID + EN) · Bonus Excel pelacak
+              Ebook 50+ hal (ID + EN) · Bonus Excel pelacak
             </p>
 
             <div class="hero-price-row">
@@ -2205,7 +2823,7 @@
               <a
                 href="#checkout"
                 id="heroBuyBtn"
-                class="btn btn-primary btn-full"
+                class="btn btn-primary btn-full btn-shine"
                 data-checkout-btn
               >
                 <span data-i18n="cta_buy">Beli sekarang</span>
@@ -2219,7 +2837,7 @@
 
             <div class="hero-pay-info">
               <p class="hero-pay-methods" data-i18n="pay_methods">QRIS · E-wallet · Transfer bank · Kartu</p>
-              <p class="hero-pay-delivery" data-i18n="pay_delivery">Link unduhan PDF + Excel langsung muncul setelah bayar</p>
+              <p class="hero-pay-delivery" data-i18n="pay_delivery">Link PDF + Excel muncul langsung setelah bayar</p>
             </div>
           </div>
 
@@ -2230,56 +2848,105 @@
     <!-- Section 2: Isi Paket + Compact Legible Excel Preview -->
     <section class="section" id="isi-paket">
       <div class="container">
-        <span class="eyebrow" data-i18n="get_eyebrow">Isi Paket</span>
-        <h2 class="section-title" data-i18n="get_h2">Semua dalam satu paket</h2>
-        <p class="section-sub" data-i18n="get_sub">
-          Panduan lengkap latihan, makan, dan evaluasi progres — satu kali bayar untuk semua file.
-        </p>
+        <div class="bundle-section-head" data-reveal>
+          <div>
+            <span class="eyebrow" data-i18n="get_eyebrow">Isi Paket</span>
+            <h2 class="section-title" data-i18n="get_h2">Yang kamu dapat</h2>
+            <p class="section-sub" data-i18n="get_sub">
+              Satu kali bayar untuk semua file.
+            </p>
+          </div>
 
-        <div class="bundle-list">
+          <div class="bundle-controls" aria-hidden="true">
+            <span class="peek-counter" id="bundleCounter">1 / 4</span>
+            <div class="peek-dots" id="bundleDots">
+              <span class="peek-dot is-active"></span>
+              <span class="peek-dot"></span>
+              <span class="peek-dot"></span>
+              <span class="peek-dot"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bundle-list" id="bundleStrip" data-reveal data-reveal-delay="1">
           <div class="bundle-row">
             <div class="bundle-row-head">
               <h3 data-i18n="b1_t">Ebook Bahasa Indonesia</h3>
-              <span class="bundle-tag" data-i18n="b1_tag">50+ Halaman</span>
+              <div class="bundle-card-top">
+                <span class="bundle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                  </svg>
+                </span>
+                <span class="bundle-tag" data-i18n="b1_tag">50+ Hal</span>
+              </div>
             </div>
-            <p data-i18n="b1_d">Panduan bergambar berbasis ~55 studi tentang latihan, nutrisi, dan pemulihan.</p>
+            <p data-i18n="b1_d">Latihan, nutrisi, dan pemulihan berbasis ~55 studi.</p>
           </div>
 
           <div class="bundle-row">
             <div class="bundle-row-head">
               <h3 data-i18n="b2_t">Edisi Bahasa Inggris</h3>
-              <span class="bundle-tag" data-i18n="b2_tag">Termasuk Gratis</span>
+              <div class="bundle-card-top">
+                <span class="bundle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9" />
+                    <line x1="3" y1="12" x2="21" y2="12" />
+                    <path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+                  </svg>
+                </span>
+                <span class="bundle-tag" data-i18n="b2_tag">Gratis</span>
+              </div>
             </div>
-            <p data-i18n="b2_d">PDF versi bahasa Inggris lengkap ikut dalam link unduhan yang sama.</p>
+            <p data-i18n="b2_d">Versi Inggris lengkap di link unduhan yang sama.</p>
           </div>
 
           <div class="bundle-row">
             <div class="bundle-row-head">
-              <h3 data-i18n="b3_t">Jadwal Contoh 3 &amp; 4 Hari</h3>
-              <span class="bundle-tag" data-i18n="b3_tag">Program</span>
+              <h3 data-i18n="b3_t">Jadwal 3 &amp; 4 Hari</h3>
+              <div class="bundle-card-top">
+                <span class="bundle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="17" rx="2" />
+                    <line x1="16" y1="2" x2="16" y2="6" />
+                    <line x1="8" y1="2" x2="8" y2="6" />
+                    <line x1="3" y1="10" x2="21" y2="10" />
+                  </svg>
+                </span>
+                <span class="bundle-tag" data-i18n="b3_tag">Program</span>
+              </div>
             </div>
-            <p data-i18n="b3_d">Program mingguan siap pakai lengkap dengan set, repetisi, dan istirahat.</p>
+            <p data-i18n="b3_d">Program mingguan siap pakai: set, rep, istirahat.</p>
           </div>
 
           <div class="bundle-row">
             <div class="bundle-row-head">
-              <h3 data-i18n="b4_t">Daftar Gerakan &amp; Checklist</h3>
-              <span class="bundle-tag" data-i18n="b4_tag">Checklist</span>
+              <h3 data-i18n="b4_t">Gerakan &amp; Checklist</h3>
+              <div class="bundle-card-top">
+                <span class="bundle-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 11l3 3L22 4" />
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                  </svg>
+                </span>
+                <span class="bundle-tag" data-i18n="b4_tag">Panduan</span>
+              </div>
             </div>
-            <p data-i18n="b4_d">Ilustrasi 6 gerakan utama, opsi dumbel, dan checklist evaluasi tiap minggu.</p>
+            <p data-i18n="b4_d">6 gerakan utama, opsi dumbel, checklist mingguan.</p>
           </div>
         </div>
 
         <!-- Compact Legible HTML/CSS Excel Tracker Preview -->
-        <div class="tracker-block">
+        <div class="tracker-block" data-reveal data-reveal-delay="1">
           <div class="tracker-top">
             <div>
               <div class="tracker-heading-row">
                 <h3 data-i18n="sheet_h3">Excel pelacak progres</h3>
-                <span class="tracker-free-label" data-i18n="sheet_free">Bonus gratis</span>
+                <span class="tracker-free-label" data-i18n="sheet_free">Gratis</span>
               </div>
               <p class="tracker-desc" data-i18n="sheet_desc">
-                Catat timbangan harian untuk rata-rata mingguan otomatis, lingkar pinggang, langkah, dan beban terbaik 6 gerakan utama.
+                Hitung rata-rata berat mingguan, pinggang, langkah, dan 6 angkatan utama.
               </p>
             </div>
           </div>
@@ -2391,21 +3058,21 @@
           </div>
 
           <p class="sheet-caption">
-            <strong data-i18n="sheet_sample_lbl">Contoh data</strong> — <span data-i18n="sheet_sample_note">termasuk tab 6 Gerakan Utama (Squat, Bench, Deadlift, OHP, Row, Pull-up) dan grafik otomatis.</span>
+            <strong data-i18n="sheet_sample_lbl">Contoh data</strong> — <span data-i18n="sheet_sample_note">ada tab 6 Gerakan Utama &amp; grafik otomatis.</span>
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Section 3: Book Previews (Lead with Exercise & Cut/Bulk) + 6 Flat Takeaways -->
+    <!-- Section 3: Book Previews + 6 Flat Takeaways -->
     <section class="section section--warm" id="cuplikan">
       <div class="container">
-        <div class="peek-head">
+        <div class="peek-head" data-reveal>
           <div>
-            <span class="eyebrow" data-i18n="peek_eyebrow">Cuplikan 50+ Halaman</span>
-            <h2 class="section-title" data-i18n="peek_h2">Intip isi bukunya</h2>
+            <span class="eyebrow" data-i18n="peek_eyebrow">Cuplikan</span>
+            <h2 class="section-title" data-i18n="peek_h2">Intip isi buku</h2>
             <p class="section-sub" data-i18n="peek_sub">
-              Ketuk halaman untuk memperbesar. Tampilan cuplikan dari edisi Inggris — edisi Bahasa Indonesia &amp; Inggris keduanya termasuk.
+              Ketuk untuk perbesar. Edisi ID &amp; EN keduanya termasuk.
             </p>
           </div>
 
@@ -2419,7 +3086,7 @@
           </div>
         </div>
 
-        <div class="peek-strip" id="peekStrip">
+        <div class="peek-strip" id="peekStrip" data-reveal data-reveal-delay="1">
           <div class="peek-item">
             <button
               type="button"
@@ -2430,10 +3097,10 @@
               data-lightbox-teaser="true"
               aria-label="Perbesar cuplikan halaman 15: 6 Gerakan Utama"
             >
-              <img src="assets/book/page-15.jpg" alt="Cuplikan halaman 6 gerakan utama dan alternatif" loading="lazy" />
+              <img src="assets/book/page-15.jpg" alt="Cuplikan halaman 6 gerakan utama dan alternatif" loading="lazy" decoding="async" />
             </button>
             <div class="peek-meta">
-              <span class="peek-meta-title" data-i18n="pk1_t">6 Gerakan Utama &amp; Alternatif</span>
+              <span class="peek-meta-title" data-i18n="pk1_t">6 Gerakan Utama</span>
               <span class="peek-meta-pg" data-i18n="pk1_pg">Hal 15</span>
             </div>
           </div>
@@ -2446,12 +3113,12 @@
               data-lightbox-key="pk2_t"
               data-lightbox-pg-key="pk2_pg"
               data-lightbox-teaser="true"
-              aria-label="Perbesar cuplikan halaman 28: Panduan Cut atau Bulk"
+              aria-label="Perbesar cuplikan halaman 28: Cut atau Bulk"
             >
-              <img src="assets/book/page-28.jpg" alt="Cuplikan halaman panduan cut atau bulk" loading="lazy" />
+              <img src="assets/book/page-28.jpg" alt="Cuplikan halaman panduan cut atau bulk" loading="lazy" decoding="async" />
             </button>
             <div class="peek-meta">
-              <span class="peek-meta-title" data-i18n="pk2_t">Panduan Cut atau Bulk</span>
+              <span class="peek-meta-title" data-i18n="pk2_t">Cut atau Bulk</span>
               <span class="peek-meta-pg" data-i18n="pk2_pg">Hal 28</span>
             </div>
           </div>
@@ -2466,45 +3133,45 @@
               data-lightbox-teaser="false"
               aria-label="Perbesar cuplikan halaman 02: Daftar Isi"
             >
-              <img src="assets/book/page-02.jpg" alt="Cuplikan halaman daftar isi buku" loading="lazy" />
+              <img src="assets/book/page-02.jpg" alt="Cuplikan halaman daftar isi buku" loading="lazy" decoding="async" />
             </button>
             <div class="peek-meta">
-              <span class="peek-meta-title" data-i18n="pk3_t">Daftar Isi Lengkap</span>
+              <span class="peek-meta-title" data-i18n="pk3_t">Daftar Isi</span>
               <span class="peek-meta-pg" data-i18n="pk3_pg">Hal 02</span>
             </div>
           </div>
         </div>
 
         <div class="learn-grid">
-          <div class="learn-item">
+          <div class="learn-item" data-reveal>
             <span class="learn-num">01</span>
-            <h3 data-i18n="l1_t">Tentukan langkah awal</h3>
-            <p data-i18n="l1_d">Cut, lean bulk, atau recomp sesuai kondisi tubuhmu.</p>
+            <h3 data-i18n="l1_t">Tentukan awal</h3>
+            <p data-i18n="l1_d">Cut, lean bulk, atau recomp sesuai tubuhmu.</p>
           </div>
-          <div class="learn-item">
+          <div class="learn-item" data-reveal data-reveal-delay="1">
             <span class="learn-num">02</span>
-            <h3 data-i18n="l2_t">Kuasai 6 gerakan utama</h3>
-            <p data-i18n="l2_d">Set, repetisi, dan opsi alternatif untuk gym biasa.</p>
+            <h3 data-i18n="l2_t">6 gerakan utama</h3>
+            <p data-i18n="l2_d">Set, rep, dan opsi untuk gym biasa.</p>
           </div>
-          <div class="learn-item">
+          <div class="learn-item" data-reveal>
             <span class="learn-num">03</span>
-            <h3 data-i18n="l3_t">Progres tiap minggu</h3>
-            <p data-i18n="l3_d">Double progression simpel agar beban terus naik.</p>
+            <h3 data-i18n="l3_t">Progres mingguan</h3>
+            <p data-i18n="l3_d">Double progression agar beban naik terus.</p>
           </div>
-          <div class="learn-item">
+          <div class="learn-item" data-reveal data-reveal-delay="1">
             <span class="learn-num">04</span>
-            <h3 data-i18n="l4_t">Atur kalori &amp; protein</h3>
-            <p data-i18n="l4_d">Hitungan makan praktis dengan makanan sehari-hari.</p>
+            <h3 data-i18n="l4_t">Kalori &amp; protein</h3>
+            <p data-i18n="l4_d">Hitungan praktis dengan makanan sehari-hari.</p>
           </div>
-          <div class="learn-item">
+          <div class="learn-item" data-reveal>
             <span class="learn-num">05</span>
-            <h3 data-i18n="l5_t">Pulih &amp; hindari jebakan</h3>
-            <p data-i18n="l5_d">Target tidur, langkah harian, dan kesalahan umum.</p>
+            <h3 data-i18n="l5_t">Pulih &amp; jebakan</h3>
+            <p data-i18n="l5_d">Tidur, langkah harian, dan kesalahan umum.</p>
           </div>
-          <div class="learn-item">
+          <div class="learn-item" data-reveal data-reveal-delay="1">
             <span class="learn-num">06</span>
-            <h3 data-i18n="l6_t">Evaluasi tiap minggu</h3>
-            <p data-i18n="l6_d">Pantau rata-rata berat, pinggang, dan angkatan.</p>
+            <h3 data-i18n="l6_t">Evaluasi mingguan</h3>
+            <p data-i18n="l6_d">Pantau berat, pinggang, dan angkatan.</p>
           </div>
         </div>
       </div>
@@ -2514,10 +3181,10 @@
     <section class="section" id="tentang-juan">
       <div class="container">
         <div class="juan-grid">
-          <div class="ba-pair">
+          <div class="ba-pair" data-reveal>
             <figure class="ba-figure">
               <div class="ba-photo">
-                <img src="assets/images/ba-before.jpg" alt="Juan Richie di usia 14 tahun dengan berat 42 kg" loading="lazy" />
+                <img src="assets/images/ba-before.jpg" alt="Juan Richie di usia 14 tahun dengan berat 42 kg" loading="lazy" decoding="async" />
               </div>
               <figcaption class="ba-caption">
                 <strong data-i18n="ba_before_t">Usia 14 · 42 kg</strong>
@@ -2527,7 +3194,7 @@
 
             <figure class="ba-figure">
               <div class="ba-photo">
-                <img src="assets/images/after-gym.jpg" alt="Juan Richie sekarang 86 kg tinggi 190 cm" loading="lazy" />
+                <img src="assets/images/after-gym.jpg" alt="Juan Richie sekarang 86 kg tinggi 190 cm" loading="lazy" decoding="async" />
               </div>
               <figcaption class="ba-caption">
                 <strong data-i18n="ba_after_t">Sekarang · 86 kg</strong>
@@ -2537,29 +3204,31 @@
           </div>
 
           <div>
-            <span class="eyebrow" data-i18n="juan_eyebrow">Penulis</span>
-            <h2 class="section-title" data-i18n="juan_h2">Tentang Juan Richie</h2>
-            <p class="juan-bio" data-i18n="juan_bio">
-              Dulu sangat kurus dan dibully di usia 14, Juan mempelajari ilmu olahraga 4–5 jam setiap hari dan menguji semuanya langsung di tubuhnya sendiri. Kini ia memiliki berat 86 kg (190 cm) dengan ~10% lemak tubuh secara natural, serta menjadi peraih medali powerlifting.
-            </p>
+            <div data-reveal>
+              <span class="eyebrow" data-i18n="juan_eyebrow">Penulis</span>
+              <h2 class="section-title" data-i18n="juan_h2">Juan Richie</h2>
+              <p class="juan-bio" data-i18n="juan_bio">
+                Dulu 42 kg dan dibully di usia 14, Juan belajar 4–5 jam tiap hari dan mengujinya sendiri. Kini 86 kg (190 cm), ~10% lemak natural, peraih medali powerlifting.
+              </p>
+            </div>
 
-            <div class="juan-stats">
+            <div class="juan-stats" id="juanStats" data-reveal data-reveal-delay="1">
               <div class="juan-stat">
-                <span class="juan-stat-val">+44 kg</span>
+                <span class="juan-stat-val" data-count-prefix="+" data-count-to="44" data-count-suffix=" kg">+44 kg</span>
                 <span class="juan-stat-lbl" data-i18n="st_gain">42 → 86 kg</span>
               </div>
               <div class="juan-stat">
-                <span class="juan-stat-val">~10%</span>
+                <span class="juan-stat-val" data-count-prefix="~" data-count-to="10" data-count-suffix="%">~10%</span>
                 <span class="juan-stat-lbl" data-i18n="st_bf">Lemak natural</span>
               </div>
               <div class="juan-stat">
-                <span class="juan-stat-val" data-i18n="st_ref_v">~55 studi</span>
-                <span class="juan-stat-lbl" data-i18n="st_ref">Riset di buku</span>
+                <span class="juan-stat-val" data-count-prefix="~" data-count-to="55" data-count-suffix="">~55</span>
+                <span class="juan-stat-lbl" data-i18n="st_ref">Studi riset</span>
               </div>
             </div>
 
-            <blockquote class="juan-quote">
-              <span data-i18n="juan_quote">"Aku menulis panduan yang dulu kuharap ada saat beratku 42 kg — ilmu jelas, bahasa sederhana, siap dipakai di latihan berikutnya."</span>
+            <blockquote class="juan-quote" data-reveal data-reveal-delay="2">
+              <span data-i18n="juan_quote">"Panduan yang dulu kuharap ada saat 42 kg — jelas, sederhana, langsung bisa dipakai."</span>
               <cite>— Juan Richie</cite>
             </blockquote>
           </div>
@@ -2571,11 +3240,11 @@
     <section class="section section--warm" id="faq">
       <div class="container">
         <div class="faq-grid">
-          <div>
+          <div data-reveal>
             <span class="eyebrow" data-i18n="faq_eyebrow">FAQ</span>
-            <h2 class="section-title" data-i18n="faq_h2">Pertanyaan umum</h2>
+            <h2 class="section-title" data-i18n="faq_h2">Tanya jawab</h2>
             <p class="faq-wa">
-              <span data-i18n="faq_sub">Masih ada pertanyaan?</span>
+              <span data-i18n="faq_sub">Ada pertanyaan?</span>
               <a
                 href="https://wa.me/6281234567890?text=Halo%20Juan%2C%20saya%20mau%20tanya%20soal%20ebook%20Blueprint%20Membangun%20Tubuh%20Impianmu."
                 target="_blank"
@@ -2587,44 +3256,44 @@
             </p>
           </div>
 
-          <div class="faq-list">
+          <div class="faq-list" data-reveal data-reveal-delay="1">
             <details class="faq-item" open>
               <summary>
-                <span data-i18n="q1">Bagaimana cara saya menerima ebook dan file Excel-nya?</span>
+                <span data-i18n="q1">Bagaimana cara terima file-nya?</span>
                 <span class="faq-icon" aria-hidden="true"></span>
               </summary>
               <div class="faq-answer" data-i18n="a1">
-                Setelah pembayaran berhasil, link unduhan untuk PDF Bahasa Indonesia, PDF Bahasa Inggris, dan Excel pelacak gratis langsung muncul otomatis di layar. Semua file bisa disimpan selamanya.
+                Link unduhan PDF ID, PDF EN, dan Excel langsung muncul setelah bayar. Simpan selamanya.
               </div>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span data-i18n="q2">Metode pembayaran apa saja yang didukung?</span>
+                <span data-i18n="q2">Bisa bayar pakai apa saja?</span>
                 <span class="faq-icon" aria-hidden="true"></span>
               </summary>
               <div class="faq-answer" data-i18n="a2">
-                Kamu bisa bayar menggunakan QRIS, GoPay, OVO, DANA, ShopeePay, transfer bank (Virtual Account), dan kartu kredit. Bayar sekali Rp 249.000 tanpa biaya langganan.
+                QRIS, GoPay, OVO, DANA, ShopeePay, Virtual Account, dan kartu kredit. Sekali bayar, tanpa langganan.
               </div>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span data-i18n="q3">Apakah pembelian bisa di-refund?</span>
+                <span data-i18n="q3">Apakah bisa di-refund?</span>
                 <span class="faq-icon" aria-hidden="true"></span>
               </summary>
               <div class="faq-answer" data-i18n="a3">
-                Karena ini produk digital dengan akses link unduhan instan, semua pembelian bersifat final dan tidak dapat di-refund. Jika mengalami kendala saat mengunduh, hubungi kami lewat WhatsApp untuk pengiriman ulang.
+                Produk digital dengan akses instan tidak bisa di-refund. Jika gagal unduh, chat WhatsApp untuk kirim ulang.
               </div>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span data-i18n="q4">Apakah cocok untuk pemula, perempuan, atau gym biasa?</span>
+                <span data-i18n="q4">Cocok untuk pemula &amp; gym biasa?</span>
                 <span class="faq-icon" aria-hidden="true"></span>
               </summary>
               <div class="faq-answer" data-i18n="a4">
-                Ya. Panduan ini disusun untuk pemula maupun yang sudah rutin latihan, pria maupun wanita. Daftar gerakan menyediakan pilihan barbel, dumbel, dan mesin untuk gym biasa — tanpa wajib beli suplemen.
+                Ya — untuk pemula hingga berpengalaman, pria dan wanita. Ada opsi barbel, dumbel, mesin; tanpa wajib suplemen.
               </div>
             </details>
           </div>
@@ -2638,17 +3307,17 @@
   <div class="closing-band">
     <section class="final-offer" id="finalOffer">
       <div class="container">
-        <div class="final-offer-inner">
+        <div class="final-offer-inner" data-reveal>
           <div>
             <div class="final-price">Rp 249.000</div>
-            <p class="final-summary" data-i18n="final_summary">PDF Indonesia + Inggris · Excel pelacak gratis</p>
-            <p class="final-flow" data-i18n="final_flow">Bayar sekali. Langsung unduh PDF dan Excel.</p>
+            <p class="final-summary" data-i18n="final_summary">PDF ID + EN · Excel pelacak gratis</p>
+            <p class="final-flow" data-i18n="final_flow">Bayar sekali. Langsung unduh.</p>
           </div>
 
           <div class="final-cta-col">
             <a
               href="#checkout"
-              class="btn btn-primary btn-full"
+              class="btn btn-primary btn-full btn-shine"
               data-checkout-btn
             >
               <span data-i18n="cta_buy">Beli sekarang</span>
@@ -2681,7 +3350,7 @@
 
         <div class="footer-legal">
           <span>© 2026 Juan Richie</span>
-          <span data-i18n="footer_policy">Produk digital (PDF + Excel) · Pembelian final, akses unduh instan</span>
+          <span data-i18n="footer_policy">Produk digital · Pembelian final · Unduh instan</span>
         </div>
       </div>
     </footer>
@@ -2689,9 +3358,21 @@
 
   <!-- Docked Mobile Sticky Buy Bar (Hidden at Hero & Near Final Offer/Footer) -->
   <div class="mobile-dock" id="mobileDock" role="region" aria-label="Beli cepat">
-    <div class="dock-price-wrap">
-      <span class="dock-price">Rp 249.000</span>
-      <span class="dock-sub" data-i18n="dock_sub">PDF ID + EN · Excel gratis</span>
+    <div class="dock-left">
+      <img
+        src="assets/book/cover.jpg"
+        alt=""
+        class="dock-thumb"
+        width="30"
+        height="42"
+        loading="lazy"
+        decoding="async"
+        aria-hidden="true"
+      />
+      <div class="dock-price-wrap">
+        <span class="dock-price">Rp 249.000</span>
+        <span class="dock-sub" data-i18n="dock_sub">PDF ID + EN · Excel gratis</span>
+      </div>
     </div>
     <a
       href="#checkout"
@@ -2710,7 +3391,7 @@
         <button type="button" class="modal-close" id="sheetClose" aria-label="Tutup">&times;</button>
       </div>
       <p class="sheet-text" data-i18n="modal_body">
-        Halaman pembayaran otomatis (QRIS, e-wallet, Virtual Account, kartu) segera aktif. Mau pesan lebih awal atau tanya detailnya dulu?
+        Pembayaran otomatis (QRIS, e-wallet, VA, kartu) segera aktif. Mau tanya dulu lewat WhatsApp?
       </p>
       <div class="sheet-actions">
         <a
@@ -2736,7 +3417,7 @@
       <div class="lightbox-stage" id="lightboxStage">
         <img id="lightboxImg" src="" alt="" />
       </div>
-      <p class="lightbox-note" id="lightboxNote" data-i18n="lightbox_note">Halaman lengkap tersedia dalam PDF Bahasa Indonesia &amp; Inggris.</p>
+      <p class="lightbox-note" id="lightboxNote" data-i18n="lightbox_note">Halaman lengkap ada di PDF ID &amp; EN.</p>
     </div>
   </div>
 
@@ -2744,6 +3425,8 @@
     (function () {
       const CHECKOUT_URL = '';
       const WHATSAPP_NUMBER = '6281234567890';
+      const phoneQuery = window.matchMedia('(max-width: 899px)');
+      const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
       const copy = {
         id: {
@@ -2753,35 +3436,35 @@
           nav_juan: 'Tentang Juan',
           nav_faq: 'FAQ',
           header_cta: 'Beli — Rp 249.000',
-          drag_hint: 'Geser untuk memutar',
-          book_back_blurb: 'Kerangka latihan, nutrisi, dan pemulihan berbasis riset — ditulis sederhana agar langsung bisa dipakai.',
+          drag_hint: 'Geser untuk putar',
+          book_back_blurb: 'Panduan latihan, nutrisi, dan pemulihan berbasis riset yang siap dipakai.',
           book_back_meta: '50+ HALAMAN · JUAN RICHIE',
-          hero_eyebrow: 'Panduan Latihan & Nutrisi · Juan Richie',
+          hero_eyebrow: 'Panduan Fitness · Juan Richie',
           hero_h1: 'Blueprint Membangun Tubuh Impianmu',
-          hero_sub: 'Ebook 50+ hal (PDF ID + EN) · Bonus Excel pelacak',
+          hero_sub: 'Ebook 50+ hal (ID + EN) · Bonus Excel pelacak',
           price_once: 'Bayar sekali',
           cta_buy: 'Beli sekarang',
           hero_peek: 'Intip isi buku',
           pay_methods: 'QRIS · E-wallet · Transfer bank · Kartu',
-          pay_delivery: 'Link unduhan PDF + Excel langsung muncul setelah bayar',
+          pay_delivery: 'Link PDF + Excel muncul langsung setelah bayar',
           get_eyebrow: 'Isi Paket',
-          get_h2: 'Semua dalam satu paket',
-          get_sub: 'Panduan lengkap latihan, makan, dan evaluasi progres — satu kali bayar untuk semua file.',
+          get_h2: 'Yang kamu dapat',
+          get_sub: 'Satu kali bayar untuk semua file.',
           b1_t: 'Ebook Bahasa Indonesia',
-          b1_tag: '50+ Halaman',
-          b1_d: 'Panduan bergambar berbasis ~55 studi tentang latihan, nutrisi, dan pemulihan.',
+          b1_tag: '50+ Hal',
+          b1_d: 'Latihan, nutrisi, dan pemulihan berbasis ~55 studi.',
           b2_t: 'Edisi Bahasa Inggris',
-          b2_tag: 'Termasuk Gratis',
-          b2_d: 'PDF versi bahasa Inggris lengkap ikut dalam link unduhan yang sama.',
-          b3_t: 'Jadwal Contoh 3 & 4 Hari',
+          b2_tag: 'Gratis',
+          b2_d: 'Versi Inggris lengkap di link unduhan yang sama.',
+          b3_t: 'Jadwal 3 & 4 Hari',
           b3_tag: 'Program',
-          b3_d: 'Program mingguan siap pakai lengkap dengan set, repetisi, dan istirahat.',
-          b4_t: 'Daftar Gerakan & Checklist',
-          b4_tag: 'Checklist',
-          b4_d: 'Ilustrasi 6 gerakan utama, opsi dumbel, dan checklist evaluasi tiap minggu.',
+          b3_d: 'Program mingguan siap pakai: set, rep, istirahat.',
+          b4_t: 'Gerakan & Checklist',
+          b4_tag: 'Panduan',
+          b4_d: '6 gerakan utama, opsi dumbel, checklist mingguan.',
           sheet_h3: 'Excel pelacak progres',
-          sheet_free: 'Bonus gratis',
-          sheet_desc: 'Catat timbangan harian untuk rata-rata mingguan otomatis, lingkar pinggang, langkah, dan beban terbaik 6 gerakan utama.',
+          sheet_free: 'Gratis',
+          sheet_desc: 'Hitung rata-rata berat mingguan, pinggang, langkah, dan 6 angkatan utama.',
           tab_table: 'Tabel',
           tab_chart: 'Grafik',
           col_wk: 'Minggu',
@@ -2796,62 +3479,61 @@
           chart_title: 'Tren Berat Mingguan (kg)',
           chart_delta: '−1,9 kg · 6 minggu',
           sheet_sample_lbl: 'Contoh data',
-          sheet_sample_note: 'termasuk tab 6 Gerakan Utama (Squat, Bench, Deadlift, OHP, Row, Pull-up) dan grafik otomatis.',
-          peek_eyebrow: 'Cuplikan 50+ Halaman',
-          peek_h2: 'Intip isi bukunya',
-          peek_sub: 'Ketuk halaman untuk memperbesar. Tampilan cuplikan dari edisi Inggris — edisi Bahasa Indonesia & Inggris keduanya termasuk.',
-          pk1_t: '6 Gerakan Utama & Alternatif',
+          sheet_sample_note: 'ada tab 6 Gerakan Utama & grafik otomatis.',
+          peek_eyebrow: 'Cuplikan',
+          peek_h2: 'Intip isi buku',
+          peek_sub: 'Ketuk untuk perbesar. Edisi ID & EN keduanya termasuk.',
+          pk1_t: '6 Gerakan Utama',
           pk1_pg: 'Hal 15',
-          pk2_t: 'Panduan Cut atau Bulk',
+          pk2_t: 'Cut atau Bulk',
           pk2_pg: 'Hal 28',
-          pk3_t: 'Daftar Isi Lengkap',
+          pk3_t: 'Daftar Isi',
           pk3_pg: 'Hal 02',
-          l1_t: 'Tentukan langkah awal',
-          l1_d: 'Cut, lean bulk, atau recomp sesuai kondisi tubuhmu.',
-          l2_t: 'Kuasai 6 gerakan utama',
-          l2_d: 'Set, repetisi, dan opsi alternatif untuk gym biasa.',
-          l3_t: 'Progres tiap minggu',
-          l3_d: 'Double progression simpel agar beban terus naik.',
-          l4_t: 'Atur kalori & protein',
-          l4_d: 'Hitungan makan praktis dengan makanan sehari-hari.',
-          l5_t: 'Pulih & hindari jebakan',
-          l5_d: 'Target tidur, langkah harian, dan kesalahan umum.',
-          l6_t: 'Evaluasi tiap minggu',
-          l6_d: 'Pantau rata-rata berat, pinggang, dan angkatan.',
+          l1_t: 'Tentukan awal',
+          l1_d: 'Cut, lean bulk, atau recomp sesuai tubuhmu.',
+          l2_t: '6 gerakan utama',
+          l2_d: 'Set, rep, dan opsi untuk gym biasa.',
+          l3_t: 'Progres mingguan',
+          l3_d: 'Double progression agar beban naik terus.',
+          l4_t: 'Kalori & protein',
+          l4_d: 'Hitungan praktis dengan makanan sehari-hari.',
+          l5_t: 'Pulih & jebakan',
+          l5_d: 'Tidur, langkah harian, dan kesalahan umum.',
+          l6_t: 'Evaluasi mingguan',
+          l6_d: 'Pantau berat, pinggang, dan angkatan.',
           ba_before_t: 'Usia 14 · 42 kg',
           ba_before_s: '178 cm · Sebelum mulai',
           ba_after_t: 'Sekarang · 86 kg',
           ba_after_s: '190 cm · ~10% lemak · Natural',
           juan_eyebrow: 'Penulis',
-          juan_h2: 'Tentang Juan Richie',
-          juan_bio: 'Dulu sangat kurus dan dibully di usia 14, Juan mempelajari ilmu olahraga 4–5 jam setiap hari dan menguji semuanya langsung di tubuhnya sendiri. Kini ia memiliki berat 86 kg (190 cm) dengan ~10% lemak tubuh secara natural, serta menjadi peraih medali powerlifting.',
+          juan_h2: 'Juan Richie',
+          juan_bio: 'Dulu 42 kg dan dibully di usia 14, Juan belajar 4–5 jam tiap hari dan mengujinya sendiri. Kini 86 kg (190 cm), ~10% lemak natural, peraih medali powerlifting.',
           st_gain: '42 → 86 kg',
           st_bf: 'Lemak natural',
-          st_ref_v: '~55 studi',
-          st_ref: 'Riset di buku',
-          juan_quote: '"Aku menulis panduan yang dulu kuharap ada saat beratku 42 kg — ilmu jelas, bahasa sederhana, siap dipakai di latihan berikutnya."',
+          st_ref: 'Studi riset',
+          juan_quote: '"Panduan yang dulu kuharap ada saat 42 kg — jelas, sederhana, langsung bisa dipakai."',
           faq_eyebrow: 'FAQ',
-          faq_h2: 'Pertanyaan umum',
-          faq_sub: 'Masih ada pertanyaan?',
+          faq_h2: 'Tanya jawab',
+          faq_sub: 'Ada pertanyaan?',
           faq_wa: 'Tanya di WhatsApp',
-          q1: 'Bagaimana cara saya menerima ebook dan file Excel-nya?',
-          a1: 'Setelah pembayaran berhasil, link unduhan untuk PDF Bahasa Indonesia, PDF Bahasa Inggris, dan Excel pelacak gratis langsung muncul otomatis di layar. Semua file bisa disimpan selamanya.',
-          q2: 'Metode pembayaran apa saja yang didukung?',
-          a2: 'Kamu bisa bayar menggunakan QRIS, GoPay, OVO, DANA, ShopeePay, transfer bank (Virtual Account), dan kartu kredit. Bayar sekali Rp 249.000 tanpa biaya langganan.',
-          q3: 'Apakah pembelian bisa di-refund?',
-          a3: 'Karena ini produk digital dengan akses link unduhan instan, semua pembelian bersifat final dan tidak dapat di-refund. Jika mengalami kendala saat mengunduh, hubungi kami lewat WhatsApp untuk pengiriman ulang.',
-          q4: 'Apakah cocok untuk pemula, perempuan, atau gym biasa?',
-          a4: 'Ya. Panduan ini disusun untuk pemula maupun yang sudah rutin latihan, pria maupun wanita. Daftar gerakan menyediakan pilihan barbel, dumbel, dan mesin untuk gym biasa — tanpa wajib beli suplemen.',
-          final_summary: 'PDF Indonesia + Inggris · Excel pelacak gratis',
-          final_flow: 'Bayar sekali. Langsung unduh PDF dan Excel.',
+          q1: 'Bagaimana cara terima file-nya?',
+          a1: 'Link unduhan PDF ID, PDF EN, dan Excel langsung muncul setelah bayar. Simpan selamanya.',
+          q2: 'Bisa bayar pakai apa saja?',
+          a2: 'QRIS, GoPay, OVO, DANA, ShopeePay, Virtual Account, dan kartu kredit. Sekali bayar, tanpa langganan.',
+          q3: 'Apakah bisa di-refund?',
+          a3: 'Produk digital dengan akses instan tidak bisa di-refund. Jika gagal unduh, chat WhatsApp untuk kirim ulang.',
+          q4: 'Cocok untuk pemula & gym biasa?',
+          a4: 'Ya — untuk pemula hingga berpengalaman, pria dan wanita. Ada opsi barbel, dumbel, mesin; tanpa wajib suplemen.',
+          final_summary: 'PDF ID + EN · Excel pelacak gratis',
+          final_flow: 'Bayar sekali. Langsung unduh.',
           footer_book: 'Blueprint Membangun Tubuh Impianmu',
-          footer_policy: 'Produk digital (PDF + Excel) · Pembelian final, akses unduh instan',
+          footer_policy: 'Produk digital · Pembelian final · Unduh instan',
           dock_sub: 'PDF ID + EN · Excel gratis',
           modal_title: 'Toko segera dibuka',
-          modal_body: 'Halaman pembayaran otomatis (QRIS, e-wallet, Virtual Account, kartu) segera aktif. Mau pesan lebih awal atau tanya detailnya dulu?',
+          modal_body: 'Pembayaran otomatis (QRIS, e-wallet, VA, kartu) segera aktif. Mau tanya dulu lewat WhatsApp?',
           modal_wa: 'Tanya di WhatsApp',
           modal_close: 'Tutup',
-          lightbox_note: 'Halaman lengkap tersedia dalam PDF Bahasa Indonesia & Inggris.',
+          lightbox_note: 'Halaman lengkap ada di PDF ID & EN.',
           wa_ask_msg: 'Halo Juan, saya mau tanya soal ebook Blueprint Membangun Tubuh Impianmu.'
         },
         en: {
@@ -2862,34 +3544,34 @@
           nav_faq: 'FAQ',
           header_cta: 'Buy — Rp 249.000',
           drag_hint: 'Drag to turn',
-          book_back_blurb: 'An evidence-based framework for training, nutrition, and recovery — written in plain words you can use today.',
+          book_back_blurb: 'Evidence-based training, nutrition, and recovery — clear and ready to use.',
           book_back_meta: '50+ PAGES · JUAN RICHIE',
-          hero_eyebrow: 'Training & Nutrition Guide · Juan Richie',
+          hero_eyebrow: 'Fitness Guide · Juan Richie',
           hero_h1: 'The Blueprint to Building Your Dream Body',
-          hero_sub: '50+ page ebook (ID + EN PDF) · Free Excel tracker',
+          hero_sub: '50+ page ebook (ID + EN) · Free Excel tracker',
           price_once: 'One-time payment',
           cta_buy: 'Buy now',
           hero_peek: 'Peek inside',
           pay_methods: 'QRIS · E-wallet · Bank transfer · Card',
-          pay_delivery: 'Instant PDF + Excel download link right after paying',
+          pay_delivery: 'Instant PDF + Excel download right after paying',
           get_eyebrow: 'What You Get',
-          get_h2: 'Everything in one bundle',
-          get_sub: 'A complete guide to training, food, and weekly tracking — one payment for every file.',
-          b1_t: 'Bahasa Indonesia Edition',
+          get_h2: 'Everything included',
+          get_sub: 'One payment for every file.',
+          b1_t: 'Bahasa Indonesia PDF',
           b1_tag: '50+ Pages',
-          b1_d: 'Illustrated guide backed by ~55 studies covering training, nutrition, and recovery.',
+          b1_d: 'Training, nutrition, and recovery backed by ~55 studies.',
           b2_t: 'English PDF Edition',
-          b2_tag: 'Included Free',
-          b2_d: 'The full English PDF edition comes free inside the exact same download link.',
-          b3_t: '3-Day & 4-Day Sample Weeks',
-          b3_tag: 'Programs',
-          b3_d: 'Ready-to-run weekly schedules with sets, reps, and rest times.',
-          b4_t: 'Exercise Library & Checklist',
-          b4_tag: 'Checklist',
-          b4_d: 'Illustrated Big Six lifts, dumbbell swaps, and a weekly action checklist.',
+          b2_tag: 'Free',
+          b2_d: 'Full English PDF in the same download link.',
+          b3_t: '3 & 4-Day Schedules',
+          b3_tag: 'Program',
+          b3_d: 'Ready-to-run plans with sets, reps, and rest.',
+          b4_t: 'Exercises & Checklist',
+          b4_tag: 'Guide',
+          b4_d: 'Big Six lifts, dumbbell swaps, weekly checklist.',
           sheet_h3: 'Excel progress tracker',
-          sheet_free: 'Free bonus',
-          sheet_desc: 'Log daily weigh-ins for your automatic weekly average, waist, daily steps, and top sets on the Big Six lifts.',
+          sheet_free: 'Free',
+          sheet_desc: 'Track weekly weight average, waist, steps, and Big Six lifts.',
           tab_table: 'Table',
           tab_chart: 'Chart',
           col_wk: 'Week',
@@ -2904,62 +3586,61 @@
           chart_title: 'Weekly Weight Trend (kg)',
           chart_delta: '−1.9 kg · 6 weeks',
           sheet_sample_lbl: 'Sample data',
-          sheet_sample_note: 'includes a Big Six lifts tab (Squat, Bench, Deadlift, OHP, Row, Pull-up) and automatic trend chart.',
-          peek_eyebrow: 'Inside the 50+ Pages',
-          peek_h2: 'Look inside the book',
-          peek_sub: 'Tap any page to enlarge. Preview pages shown from the English edition — both Bahasa Indonesia & English editions are included.',
-          pk1_t: 'The Big Six & Swaps',
+          sheet_sample_note: 'includes Big Six lifts tab & auto trend chart.',
+          peek_eyebrow: 'Preview',
+          peek_h2: 'Look inside',
+          peek_sub: 'Tap to enlarge. Both ID & EN editions included.',
+          pk1_t: 'The Big Six',
           pk1_pg: 'Page 15',
-          pk2_t: 'Cut or Bulk Guide',
+          pk2_t: 'Cut or Bulk',
           pk2_pg: 'Page 28',
-          pk3_t: 'Full Table of Contents',
+          pk3_t: 'Contents',
           pk3_pg: 'Page 02',
-          l1_t: 'Pick your first move',
-          l1_d: 'Know whether to cut, lean bulk, or recomp first.',
-          l2_t: 'Master the Big Six',
-          l2_d: 'Sets, reps, and swaps for any standard gym.',
-          l3_t: 'Progress every week',
-          l3_d: 'Simple double progression so lifts keep climbing.',
-          l4_t: 'Dial in calories & protein',
-          l4_d: 'Worked meal math using everyday food.',
-          l5_t: 'Recover & avoid traps',
-          l5_d: 'Sleep targets, daily steps, and common mistakes.',
-          l6_t: 'Run a weekly check-in',
-          l6_d: 'Track weekly weight average, waist, and lifts.',
+          l1_t: 'Pick your start',
+          l1_d: 'Cut, lean bulk, or recomp first.',
+          l2_t: 'The Big Six',
+          l2_d: 'Sets, reps, and regular-gym swaps.',
+          l3_t: 'Weekly progress',
+          l3_d: 'Simple progression so lifts keep climbing.',
+          l4_t: 'Calories & protein',
+          l4_d: 'Simple math with everyday food.',
+          l5_t: 'Recovery & traps',
+          l5_d: 'Sleep, daily steps, and common mistakes.',
+          l6_t: 'Weekly check-in',
+          l6_d: 'Track weight, waist, and lifts.',
           ba_before_t: 'Age 14 · 42 kg',
-          ba_before_s: '178 cm · Starting point',
+          ba_before_s: '178 cm · Before',
           ba_after_t: 'Today · 86 kg',
           ba_after_s: '190 cm · ~10% BF · Natural',
-          juan_eyebrow: 'The Author',
-          juan_h2: 'About Juan Richie',
-          juan_bio: 'Skinny and bullied at 14, Juan spent 4–5 hours a day studying sports science and testing everything on himself first. Today he is 86 kg at 190 cm, ~10% body fat naturally, and a powerlifting medalist.',
+          juan_eyebrow: 'Author',
+          juan_h2: 'Juan Richie',
+          juan_bio: '42 kg and bullied at 14, Juan studied 4–5 hours daily and tested it on himself. Today: 86 kg (190 cm), ~10% body fat natural, powerlifting medalist.',
           st_gain: '42 → 86 kg',
-          st_bf: 'Natural body fat',
-          st_ref_v: '~55 studies',
-          st_ref: 'Cited inside',
-          juan_quote: '"I wrote the exact guide I wish someone handed me at 42 kg — clear science, plain words, ready to use in your next workout."',
+          st_bf: 'Natural BF',
+          st_ref: 'Studies cited',
+          juan_quote: '"The guide I wish I had at 42 kg — clear science, plain words, ready today."',
           faq_eyebrow: 'FAQ',
           faq_h2: 'Common questions',
-          faq_sub: 'Still have a question?',
+          faq_sub: 'Questions?',
           faq_wa: 'Ask on WhatsApp',
-          q1: 'How do I receive the ebook and Excel file?',
-          a1: 'Right after paying, the download link for the Bahasa Indonesia PDF, English PDF, and free Excel tracker appears on screen right away. You keep every file forever.',
-          q2: 'Which payment methods are supported?',
-          a2: 'You can pay with QRIS, GoPay, OVO, DANA, ShopeePay, bank transfer (Virtual Account), and credit card. One-time payment of Rp 249.000, no subscription.',
-          q3: 'What is the refund policy?',
-          a3: 'Because this is a digital product with an instant download link, all sales are final and non-refundable. If you ever have trouble downloading, message us on WhatsApp and we will resend your files.',
-          q4: 'Is this suitable for beginners, women, or a regular gym?',
-          a4: 'Yes. Built for beginners and experienced lifters alike, men and women. The exercise library includes barbell, dumbbell, and machine swaps for any standard gym — no supplements required.',
-          final_summary: 'Bahasa Indonesia + English PDFs · Free Excel tracker',
-          final_flow: 'Pay once. Instant PDF and Excel download.',
+          q1: 'How do I get the files?',
+          a1: 'The ID PDF, EN PDF, and Excel download link appears right after payment. Yours forever.',
+          q2: 'What payment methods work?',
+          a2: 'QRIS, GoPay, OVO, DANA, ShopeePay, Virtual Account, and credit card. One-time payment, no subscription.',
+          q3: 'Can I get a refund?',
+          a3: 'Digital products with instant access are final sale. Trouble downloading? Message WhatsApp and we will resend.',
+          q4: 'Good for beginners & regular gyms?',
+          a4: 'Yes — beginners or experienced, men and women. Barbell, dumbbell, and machine swaps; no supplements needed.',
+          final_summary: 'ID + EN PDFs · Free Excel tracker',
+          final_flow: 'Pay once. Instant download.',
           footer_book: 'The Blueprint to Building Your Dream Body',
-          footer_policy: 'Digital product (PDF + Excel) · Final sale, instant download access',
+          footer_policy: 'Digital product · Final sale · Instant download',
           dock_sub: 'ID + EN PDF · Free Excel',
           modal_title: 'Store opens soon',
-          modal_body: 'Automatic checkout (QRIS, e-wallet, Virtual Account, card) is opening soon. Want early access or have a question first?',
+          modal_body: 'Automatic checkout (QRIS, e-wallet, VA, card) opens soon. Questions? Ask on WhatsApp.',
           modal_wa: 'Ask on WhatsApp',
           modal_close: 'Close',
-          lightbox_note: 'Full pages are included in both the Bahasa Indonesia & English PDFs.',
+          lightbox_note: 'Full pages in both ID & EN PDFs.',
           wa_ask_msg: 'Hi Juan, I have a question about The Blueprint to Building Your Dream Body ebook.'
         }
       };
@@ -3021,15 +3702,12 @@
       checkoutButtons.forEach(function (btn) {
         if (trimmedCheckout) {
           btn.href = trimmedCheckout;
-        }
-        btn.addEventListener('click', function (e) {
-          e.preventDefault();
-          if (trimmedCheckout) {
-            window.location.href = trimmedCheckout;
-          } else {
+        } else {
+          btn.addEventListener('click', function (e) {
+            e.preventDefault();
             openModal(sheetBackdrop);
-          }
-        });
+          });
+        }
       });
 
       sheetClose.addEventListener('click', function () { closeModal(sheetBackdrop); });
@@ -3055,24 +3733,38 @@
         });
       });
 
-      /* Book Preview Swipe Indicator + Lightbox */
-      const peekStrip = document.getElementById('peekStrip');
-      const peekCounter = document.getElementById('peekCounter');
-      const peekDots = document.querySelectorAll('#peekDots .peek-dot');
-      if (peekStrip && peekCounter && peekDots.length) {
-        const items = peekStrip.querySelectorAll('.peek-item');
-        function updatePeekIndicator() {
-          const stripLeft = peekStrip.scrollLeft;
-          const cardStep = items[0] ? items[0].offsetWidth + 12 : 308;
-          const idx = Math.max(0, Math.min(items.length - 1, Math.round(stripLeft / cardStep)));
-          peekCounter.textContent = (idx + 1) + ' / ' + items.length;
-          peekDots.forEach(function (d, i) {
+      /* Horizontal Swipe Strip Indicators (Bundle Cards + Page Peeks — Phone Only) */
+      function bindSwipeIndicator(stripId, counterId, dotsId, itemSelector) {
+        const strip = document.getElementById(stripId);
+        const counter = document.getElementById(counterId);
+        const dotsWrap = document.getElementById(dotsId);
+        if (!strip || !counter || !dotsWrap) return;
+
+        const items = strip.querySelectorAll(itemSelector);
+        const dots = dotsWrap.querySelectorAll('.peek-dot');
+        if (!items.length || !dots.length) return;
+
+        function update() {
+          if (!phoneQuery.matches) return;
+          const stripLeft = strip.scrollLeft;
+          const atEnd = stripLeft + strip.clientWidth >= strip.scrollWidth - 4;
+          const cardStep = items[0] ? items[0].offsetWidth + 12 : 288;
+          const idx = atEnd
+            ? items.length - 1
+            : Math.max(0, Math.min(items.length - 1, Math.round(stripLeft / cardStep)));
+          counter.textContent = (idx + 1) + ' / ' + items.length;
+          dots.forEach(function (d, i) {
             d.classList.toggle('is-active', i === idx);
           });
         }
-        peekStrip.addEventListener('scroll', updatePeekIndicator, { passive: true });
+
+        strip.addEventListener('scroll', update, { passive: true });
       }
 
+      bindSwipeIndicator('bundleStrip', 'bundleCounter', 'bundleDots', '.bundle-row');
+      bindSwipeIndicator('peekStrip', 'peekCounter', 'peekDots', '.peek-item');
+
+      /* Readable Book Page Lightbox */
       const lightbox = document.getElementById('peekLightbox');
       const lightboxClose = document.getElementById('lightboxClose');
       const lightboxTitle = document.getElementById('lightboxTitle');
@@ -3108,9 +3800,7 @@
         }
       });
 
-      /* Sticky Mobile Dock & Desktop Header CTA Visibility
-         - Hidden at top until Hero Buy CTA completely scrolls above viewport
-         - Hidden again when Final Offer or Footer enters viewport */
+      /* Sticky Mobile Dock & Desktop Header CTA Visibility */
       const heroBuyBtn = document.getElementById('heroBuyBtn');
       const finalOffer = document.getElementById('finalOffer');
       const siteFooter = document.getElementById('siteFooter');
@@ -3148,14 +3838,71 @@
         bottomObserver.observe(siteFooter);
       }
 
-      /* Sharp 3D Book Controller
-         - Shallow resting angle (-11deg), front cover anchored near Z=0 for crisp text
-         - Subtle slow breathing sway at rest (respects prefers-reduced-motion)
-         - Smooth horizontal drag (±32deg) with zero vertical touch-scroll blocking */
+      /* Phone-Only Smooth Scroll-Reveal & Stat Count-Up (Never hides if JS fails) */
+      if (phoneQuery.matches && !reducedMotionQuery.matches && 'IntersectionObserver' in window) {
+        const revealEls = document.querySelectorAll('[data-reveal]');
+        if (revealEls.length) {
+          document.documentElement.classList.add('js-phone-anim');
+
+          const revealObserver = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-revealed');
+                obs.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+
+          revealEls.forEach(function (el) {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight * 0.94) {
+              el.classList.add('is-revealed');
+            } else {
+              revealObserver.observe(el);
+            }
+          });
+        }
+
+        const statsContainer = document.getElementById('juanStats');
+        if (statsContainer) {
+          let statsCounted = false;
+          const statNodes = statsContainer.querySelectorAll('[data-count-to]');
+
+          const statsObserver = new IntersectionObserver(function (entries, obs) {
+            if (!entries[0].isIntersecting || statsCounted) return;
+            statsCounted = true;
+            obs.unobserve(statsContainer);
+
+            const duration = 760;
+            const start = performance.now();
+
+            function step(now) {
+              const progress = Math.min(1, (now - start) / duration);
+              const eased = 1 - Math.pow(1 - progress, 3);
+              statNodes.forEach(function (node) {
+                const target = parseInt(node.getAttribute('data-count-to'), 10);
+                const prefix = node.getAttribute('data-count-prefix') || '';
+                const suffix = node.getAttribute('data-count-suffix') || '';
+                const val = Math.round(target * eased);
+                node.textContent = prefix + val + suffix;
+              });
+              if (progress < 1) {
+                requestAnimationFrame(step);
+              }
+            }
+
+            requestAnimationFrame(step);
+          }, { threshold: 0.35 });
+
+          statsObserver.observe(statsContainer);
+        }
+      }
+
+      /* Sharp 3D Book Controller */
+      const bookStage = document.getElementById('bookStage');
       const scene = document.getElementById('bookScene');
       const book = document.getElementById('book3d');
       if (scene && book) {
-        const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
         let reducedMotion = reducedMotionQuery.matches;
         if (reducedMotionQuery.addEventListener) {
           reducedMotionQuery.addEventListener('change', function (e) {
@@ -3182,9 +3929,9 @@
         let phase = 0;
         let lastTime = performance.now();
 
-        let halfDepth = window.innerWidth >= 900 ? -15 : -10;
+        let halfDepth = window.innerWidth >= 900 ? -15 : -11;
         window.addEventListener('resize', function () {
-          halfDepth = window.innerWidth >= 900 ? -15 : -10;
+          halfDepth = window.innerWidth >= 900 ? -15 : -11;
           renderBook();
         }, { passive: true });
 
@@ -3203,6 +3950,7 @@
           startY = lastY = e.clientY;
           if (dragLocked) {
             scene.classList.add('is-dragging');
+            if (bookStage) bookStage.classList.add('is-dragging');
             try { scene.setPointerCapture(e.pointerId); } catch (_) {}
           }
         });
@@ -3225,6 +3973,7 @@
             dragLocked = true;
             isDragging = true;
             scene.classList.add('is-dragging');
+            if (bookStage) bookStage.classList.add('is-dragging');
             try { scene.setPointerCapture(e.pointerId); } catch (_) {}
           }
 
@@ -3246,6 +3995,7 @@
           dragLocked = false;
           isDragging = false;
           scene.classList.remove('is-dragging');
+          if (bookStage) bookStage.classList.remove('is-dragging');
         }
 
         scene.addEventListener('pointerup', endPointer);
