@@ -1418,10 +1418,407 @@
     }
 
     .peek-meta-pg {
-      font-size: 12.5px;
-      font-weight: 500;
-      color: var(--ink-muted);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: #f7eae5;
+      border: 1px solid #e6c6bc;
+      padding: 2px 8px;
+      border-radius: 999px;
       flex-shrink: 0;
+    }
+
+    .peek-meta-desc {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      line-height: 1.4;
+      margin-top: -4px;
+    }
+
+    /* Section 1.5: Transformation Showcase + Starting-Point Chips */
+    .transform-head {
+      max-width: 620px;
+    }
+
+    .transform-head .eyebrow {
+      color: var(--accent);
+    }
+
+    .transform-grid {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 900px) {
+      .transform-grid {
+        margin-top: 26px;
+        grid-template-columns: minmax(0, 1.24fr) minmax(0, 0.76fr);
+        gap: 24px;
+        align-items: stretch;
+      }
+    }
+
+    .transform-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 900px) {
+      .transform-card {
+        padding: 22px;
+        gap: 14px;
+      }
+    }
+
+    .transform-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .transform-who {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .transform-pill {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      background: #f7eae5;
+      border: 1px solid #e6c6bc;
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .transform-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 768px) {
+      .transform-pair {
+        gap: 14px;
+      }
+    }
+
+    .transform-fig {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .transform-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--bg-warm);
+      border: 1px solid var(--border);
+      padding: 0;
+      transition: transform 0.16s ease;
+    }
+
+    .transform-photo:active {
+      transform: scale(0.985);
+    }
+
+    /* Strict rule: NEVER filter, alter, or retouch Juan's real face or abs pixels */
+    .transform-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .transform-cap {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      padding-inline: 2px;
+    }
+
+    .transform-cap strong {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .transform-cap span {
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      line-height: 1.3;
+    }
+
+    .transform-card-foot {
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .transform-note {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+
+    .gallery-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: var(--bg-warm);
+      border: 1px solid var(--border);
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .gallery-toggle:hover {
+      background: #e5dac9;
+      border-color: var(--border-strong);
+    }
+
+    .gallery-toggle svg {
+      width: 14px;
+      height: 14px;
+      transition: transform 0.2s ease;
+    }
+
+    .gallery-toggle[aria-expanded="true"] svg {
+      transform: rotate(180deg);
+    }
+
+    .transform-extra {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 15px;
+    }
+
+    .transform-extra[hidden] {
+      display: none;
+    }
+
+    @media (min-width: 900px) {
+      .transform-extra {
+        grid-column: 1 / -1;
+        padding: 18px 22px;
+      }
+    }
+
+    .transform-extra-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 4px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .transform-extra-strip::-webkit-scrollbar {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .transform-extra-strip {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+        overflow: visible;
+        padding-bottom: 0;
+      }
+    }
+
+    .extra-fig {
+      flex: 0 0 60%;
+      max-width: 196px;
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    @media (min-width: 768px) {
+      .extra-fig {
+        flex: none;
+        max-width: none;
+      }
+    }
+
+    .extra-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--bg-warm);
+      border: 1px solid var(--border);
+      padding: 0;
+    }
+
+    .extra-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .extra-cap strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .extra-cap span {
+      display: block;
+      font-size: 11px;
+      color: var(--ink-secondary);
+      line-height: 1.3;
+    }
+
+    /* 3 Starting-Point Chips Strip */
+    .start-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 900px) {
+      .start-panel {
+        background: var(--bg-surface);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 22px;
+        justify-content: center;
+        gap: 14px;
+      }
+    }
+
+    .start-label {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .start-desc {
+      display: none;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--ink-secondary);
+    }
+
+    @media (min-width: 900px) {
+      .start-desc {
+        display: block;
+      }
+    }
+
+    .start-chips {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    @media (min-width: 900px) {
+      .start-chips {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+    }
+
+    .start-chip {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 3px;
+      padding: 11px 7px;
+      border-radius: 14px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      min-width: 0;
+    }
+
+    @media (min-width: 900px) {
+      .start-chip {
+        background: var(--bg);
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        padding: 13px 16px;
+      }
+    }
+
+    .chip-body {
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.24;
+      text-wrap: balance;
+    }
+
+    @media (min-width: 900px) {
+      .chip-body {
+        font-size: 14px;
+      }
+    }
+
+    .chip-goal {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 900px) {
+      .chip-goal {
+        font-size: 12.5px;
+      }
+    }
+
+    .start-footnote {
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.4;
     }
 
     /* Flat 6 Key Takeaways Directly on Section Background */
@@ -1475,67 +1872,89 @@
       margin-top: 4px;
     }
 
-    /* Section 4: About Juan Richie (Unaltered Photos, Zero Stickers) */
+    /* Section 4: Condensed About Juan Richie (Compact Portrait + Bio + Stats) */
     .juan-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 24px;
-      align-items: start;
+      gap: 20px;
+      align-items: center;
     }
 
     @media (min-width: 900px) {
       .juan-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 56px;
-        align-items: start;
+        grid-template-columns: 290px minmax(0, 1fr);
+        gap: 44px;
+        align-items: center;
       }
     }
 
-    .ba-pair {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-
-    .ba-figure {
+    .juan-portrait-card {
       display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .ba-photo {
-      aspect-ratio: 3 / 4;
-      border-radius: var(--radius-sm);
-      overflow: hidden;
+      align-items: center;
+      gap: 14px;
       background: var(--bg-warm);
       border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px;
     }
 
-    .ba-photo img {
+    @media (min-width: 900px) {
+      .juan-portrait-card {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 14px;
+        gap: 10px;
+      }
+    }
+
+    .juan-portrait-frame {
+      width: 92px;
+      aspect-ratio: 4 / 5;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 900px) {
+      .juan-portrait-frame {
+        width: 100%;
+      }
+    }
+
+    .juan-portrait-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 12%;
+      object-position: 50% 22%;
     }
 
-    .ba-caption {
+    .juan-portrait-meta {
       display: flex;
       flex-direction: column;
-      gap: 1px;
+      gap: 2px;
     }
 
-    .ba-caption strong {
+    .juan-portrait-meta strong {
       font-family: var(--font-display);
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 700;
       color: var(--ink);
-      line-height: 1.3;
     }
 
-    .ba-caption span {
+    .juan-portrait-meta span {
       font-size: 12.5px;
       color: var(--ink-secondary);
       line-height: 1.35;
+    }
+
+    .juan-portrait-link {
+      margin-top: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      display: inline-block;
     }
 
     .juan-bio {
@@ -2595,25 +3014,9 @@
         color: var(--accent);
       }
 
-      /* Section 4: Larger Full-Bleed Rounded Real Photos + Tactile Stats */
+      /* Section 4: Compact Author Card + Tactile Stats */
       .juan-grid {
-        gap: 22px;
-      }
-
-      .ba-pair {
-        margin-inline: -10px;
-        gap: 10px;
-      }
-
-      .ba-photo {
-        aspect-ratio: 3 / 4.2;
-        border-radius: 16px;
-        border: 1px solid rgba(29, 25, 22, 0.09);
-        box-shadow: 0 14px 30px -14px rgba(29, 25, 22, 0.22);
-      }
-
-      .ba-caption {
-        padding-inline: 4px;
+        gap: 18px;
       }
 
       .juan-stats {
@@ -2757,6 +3160,7 @@
   </g></svg></a>
 
       <nav class="header-nav" aria-label="Navigasi halaman">
+        <a href="#transformasi" data-i18n="nav_transform">Transformasi</a>
         <a href="#isi-paket" data-i18n="nav_get">Isi Paket</a>
         <a href="#cuplikan" data-i18n="nav_peek">Cuplikan</a>
         <a href="#tentang-juan" data-i18n="nav_juan">Tentang Juan</a>
@@ -2873,6 +3277,144 @@
             </div>
           </div>
 
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1.5: Transformation Showcase + Starting-Point Chips -->
+    <section class="section section--warm" id="transformasi">
+      <div class="container">
+        <div class="transform-head" data-reveal>
+          <span class="eyebrow" data-i18n="tr_eyebrow">Transformasi Nyata</span>
+          <h2 class="section-title" data-i18n="tr_h2">42 kg ke 86 kg — sistem yang sama di buku ini</h2>
+          <p class="section-sub" data-i18n="tr_sub">
+            Latihan 8–12 set berat/otot/minggu, progresi ganda, dan nutrisi berbasis bukti — tanpa jalan pintas.
+          </p>
+        </div>
+
+        <div class="transform-grid" data-reveal data-reveal-delay="1">
+          <div class="transform-card">
+            <div class="transform-card-top">
+              <span class="transform-who" data-i18n="tr_who">Juan Richie · Penulis</span>
+              <span class="transform-pill" data-i18n="tr_pill">+44 kg · Natural</span>
+            </div>
+
+            <div class="transform-pair">
+              <figure class="transform-fig">
+                <button type="button" class="transform-photo" data-photo-idx="0" aria-label="Perbesar foto Juan usia 14 tahun 42 kg">
+                  <img
+                    src="assets/images/transform/juan-before-42kg.webp"
+                    alt="Juan Richie usia 14 tahun dengan berat 42 kg"
+                    data-i18n-alt="ba_before_alt"
+                    width="900"
+                    height="1125"
+                    decoding="async"
+                    style="object-position: 50% 15%;"
+                  />
+                </button>
+                <figcaption class="transform-cap">
+                  <strong data-i18n="ba_before_t">Usia 14 · 42 kg</strong>
+                  <span data-i18n="ba_before_s">178 cm · Sebelum mulai</span>
+                </figcaption>
+              </figure>
+
+              <figure class="transform-fig">
+                <button type="button" class="transform-photo" data-photo-idx="1" aria-label="Perbesar foto Juan sekarang 86 kg">
+                  <img
+                    src="assets/images/transform/juan-after-86kg.webp"
+                    alt="Juan Richie sekarang 86 kg dengan tinggi 190 cm"
+                    data-i18n-alt="ba_after_alt"
+                    width="900"
+                    height="1125"
+                    decoding="async"
+                    style="object-position: 50% 15%;"
+                  />
+                </button>
+                <figcaption class="transform-cap">
+                  <strong data-i18n="ba_after_t">Sekarang · 86 kg</strong>
+                  <span data-i18n="ba_after_s">190 cm · ~10% lemak · Natural</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="transform-card-foot">
+              <span class="transform-note" data-i18n="tr_note">Foto asli tanpa edit · Ketuk foto untuk perbesar</span>
+              <button type="button" class="gallery-toggle" id="galleryToggle" aria-expanded="false" aria-controls="transformExtra">
+                <span data-i18n="gallery_more">Lihat foto lain (4)</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="start-panel">
+            <span class="start-label" data-i18n="start_label">Pilih titik awalmu di dalam buku</span>
+            <p class="start-desc" data-i18n="start_desc">
+              Bab 6 memandu langkah pertamamu berdasarkan kadar lemak dan massa otot saat ini — lengkap dengan contoh hitungan kalori dan protein.
+            </p>
+            <div class="start-chips" role="list">
+              <div class="start-chip" role="listitem">
+                <span class="chip-body" data-i18n="chip1_body">Kurus</span>
+                <span class="chip-goal" data-i18n="chip1_goal">Lean bulk</span>
+              </div>
+              <div class="start-chip" role="listitem">
+                <span class="chip-body" data-i18n="chip2_body">Kurus tapi berlemak</span>
+                <span class="chip-goal" data-i18n="chip2_goal">Recomp</span>
+              </div>
+              <div class="start-chip" role="listitem">
+                <span class="chip-body" data-i18n="chip3_body">Berat badan berlebih</span>
+                <span class="chip-goal" data-i18n="chip3_goal">Cut</span>
+              </div>
+            </div>
+            <p class="start-footnote" data-i18n="start_foot">
+              Target realistis: turun lemak 0,5–1%/minggu · lean bulk 0,25–0,5%/minggu.
+            </p>
+          </div>
+
+          <div class="transform-extra" id="transformExtra" hidden>
+            <div class="transform-extra-strip">
+              <figure class="extra-fig">
+                <button type="button" class="extra-photo" data-photo-idx="2" aria-label="Perbesar foto masa sekolah 42 kg">
+                  <img src="assets/images/transform/juan-before-uniform.webp" alt="Juan Richie di masa sekolah sebelum mulai latihan beban" data-i18n-alt="ex1_alt" width="900" height="1053" loading="lazy" decoding="async" style="object-position: 58% 20%;" />
+                </button>
+                <figcaption class="extra-cap">
+                  <strong data-i18n="ex1_t">Usia 14 · 42 kg</strong>
+                  <span data-i18n="ex1_s">Masa sekolah</span>
+                </figcaption>
+              </figure>
+
+              <figure class="extra-fig">
+                <button type="button" class="extra-photo" data-photo-idx="3" aria-label="Perbesar foto outdoor daylight 86 kg">
+                  <img src="assets/images/transform/juan-after-pool.webp" alt="Juan Richie 86 kg di cahaya matahari alami" data-i18n-alt="ex2_alt" width="900" height="1200" loading="lazy" decoding="async" style="object-position: 50% 24%;" />
+                </button>
+                <figcaption class="extra-cap">
+                  <strong data-i18n="ex2_t">Sekarang · 86 kg</strong>
+                  <span data-i18n="ex2_s">Cahaya alami · ~10% lemak</span>
+                </figcaption>
+              </figure>
+
+              <figure class="extra-fig">
+                <button type="button" class="extra-photo" data-photo-idx="4" aria-label="Perbesar foto sesi latihan di gym">
+                  <img src="assets/images/transform/juan-after-gym.webp" alt="Juan Richie di gym saat sesi angkat beban" data-i18n-alt="ex3_alt" width="900" height="1199" loading="lazy" decoding="async" style="object-position: 50% 34%;" />
+                </button>
+                <figcaption class="extra-cap">
+                  <strong data-i18n="ex3_t">Sesi latihan</strong>
+                  <span data-i18n="ex3_s">6 gerakan utama</span>
+                </figcaption>
+              </figure>
+
+              <figure class="extra-fig">
+                <button type="button" class="extra-photo" data-photo-idx="5" aria-label="Perbesar foto progres punggung">
+                  <img src="assets/images/transform/juan-after-back.webp" alt="Progres otot punggung Juan Richie" data-i18n-alt="ex4_alt" width="900" height="1200" loading="lazy" decoding="async" style="object-position: 54% 38%;" />
+                </button>
+                <figcaption class="extra-cap">
+                  <strong data-i18n="ex4_t">Progres punggung</strong>
+                  <span data-i18n="ex4_s">190 cm · Natural</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -3122,55 +3664,49 @@
           <div class="peek-item">
             <button
               type="button"
-              class="peek-frame peek-frame--teaser"
-              data-lightbox-src="assets/book/page-15.jpg"
-              data-lightbox-key="pk1_t"
-              data-lightbox-pg-key="pk1_pg"
-              data-lightbox-teaser="true"
-              aria-label="Perbesar cuplikan halaman 15: 6 Gerakan Utama"
+              class="peek-frame"
+              data-peek-idx="0"
+              aria-label="Perbesar cuplikan halaman 29: Standar Kekuatan Big 6"
             >
-              <img src="assets/book/page-15.jpg" alt="Cuplikan halaman 6 gerakan utama dan alternatif" loading="lazy" decoding="async" />
+              <img id="peekImg0" src="assets/book/id-p29-big6.webp" alt="Cuplikan halaman Standar Kekuatan Big 6: Prime, Elite, dan God Tier (Edisi ID hal 29)" width="1050" height="1486" loading="lazy" decoding="async" />
             </button>
             <div class="peek-meta">
-              <span class="peek-meta-title" data-i18n="pk1_t">6 Gerakan Utama</span>
-              <span class="peek-meta-pg" data-i18n="pk1_pg">Hal 15</span>
+              <span class="peek-meta-title" data-i18n="pk1_t">Standar Kekuatan Big 6</span>
+              <span class="peek-meta-pg" data-i18n="pk1_pg">Hal 29 · ID</span>
             </div>
-          </div>
-
-          <div class="peek-item">
-            <button
-              type="button"
-              class="peek-frame peek-frame--teaser"
-              data-lightbox-src="assets/book/page-28.jpg"
-              data-lightbox-key="pk2_t"
-              data-lightbox-pg-key="pk2_pg"
-              data-lightbox-teaser="true"
-              aria-label="Perbesar cuplikan halaman 28: Cut atau Bulk"
-            >
-              <img src="assets/book/page-28.jpg" alt="Cuplikan halaman panduan cut atau bulk" loading="lazy" decoding="async" />
-            </button>
-            <div class="peek-meta">
-              <span class="peek-meta-title" data-i18n="pk2_t">Cut atau Bulk</span>
-              <span class="peek-meta-pg" data-i18n="pk2_pg">Hal 28</span>
-            </div>
+            <p class="peek-meta-desc" data-i18n="pk1_d">Target 5 rep Prime, Elite &amp; God Tier</p>
           </div>
 
           <div class="peek-item">
             <button
               type="button"
               class="peek-frame"
-              data-lightbox-src="assets/book/page-02.jpg"
-              data-lightbox-key="pk3_t"
-              data-lightbox-pg-key="pk3_pg"
-              data-lightbox-teaser="false"
-              aria-label="Perbesar cuplikan halaman 02: Daftar Isi"
+              data-peek-idx="1"
+              aria-label="Perbesar cuplikan halaman 39: Cut, Bulk, atau Recomp"
             >
-              <img src="assets/book/page-02.jpg" alt="Cuplikan halaman daftar isi buku" loading="lazy" decoding="async" />
+              <img id="peekImg1" src="assets/book/id-p39-start.webp" alt="Cuplikan halaman alur cek cepat dan 4 contoh titik awal tubuh (Edisi ID hal 39)" width="1050" height="1486" loading="lazy" decoding="async" />
             </button>
             <div class="peek-meta">
-              <span class="peek-meta-title" data-i18n="pk3_t">Daftar Isi</span>
-              <span class="peek-meta-pg" data-i18n="pk3_pg">Hal 02</span>
+              <span class="peek-meta-title" data-i18n="pk2_t">Cut, Bulk, atau Recomp</span>
+              <span class="peek-meta-pg" data-i18n="pk2_pg">Hal 39 · ID</span>
             </div>
+            <p class="peek-meta-desc" data-i18n="pk2_d">Alur cek cepat + 4 contoh tipe tubuh</p>
+          </div>
+
+          <div class="peek-item">
+            <button
+              type="button"
+              class="peek-frame"
+              data-peek-idx="2"
+              aria-label="Perbesar cuplikan halaman 33: Contoh Hitung Nutrisi"
+            >
+              <img id="peekImg2" src="assets/book/id-p33-nutrition.webp" alt="Cuplikan halaman contoh perhitungan kalori, protein, karbohidrat, dan lemak (Edisi ID hal 33)" width="1050" height="1486" loading="lazy" decoding="async" />
+            </button>
+            <div class="peek-meta">
+              <span class="peek-meta-title" data-i18n="pk3_t">Contoh Hitung Nutrisi</span>
+              <span class="peek-meta-pg" data-i18n="pk3_pg">Hal 33 · ID</span>
+            </div>
+            <p class="peek-meta-desc" data-i18n="pk3_d">Protein ~2 g/kg massa bebas lemak &amp; karbo 4–6 g/kg</p>
           </div>
         </div>
 
@@ -3209,30 +3745,27 @@
       </div>
     </section>
 
-    <!-- Section 4: About Juan Richie (Unaltered Photos + Clean Metadata Underneath) -->
+    <!-- Section 4: Condensed About Juan Richie (Compact Reference Portrait + Bio) -->
     <section class="section" id="tentang-juan">
       <div class="container">
         <div class="juan-grid">
-          <div class="ba-pair" data-reveal>
-            <figure class="ba-figure">
-              <div class="ba-photo">
-                <img src="assets/images/ba-before.jpg" alt="Juan Richie di usia 14 tahun dengan berat 42 kg" loading="lazy" decoding="async" />
-              </div>
-              <figcaption class="ba-caption">
-                <strong data-i18n="ba_before_t">Usia 14 · 42 kg</strong>
-                <span data-i18n="ba_before_s">178 cm · Sebelum mulai</span>
-              </figcaption>
-            </figure>
-
-            <figure class="ba-figure">
-              <div class="ba-photo">
-                <img src="assets/images/after-gym.jpg" alt="Juan Richie sekarang 86 kg tinggi 190 cm" loading="lazy" decoding="async" />
-              </div>
-              <figcaption class="ba-caption">
-                <strong data-i18n="ba_after_t">Sekarang · 86 kg</strong>
-                <span data-i18n="ba_after_s">190 cm · ~10% lemak · Natural</span>
-              </figcaption>
-            </figure>
+          <div class="juan-portrait-card" data-reveal>
+            <div class="juan-portrait-frame">
+              <img
+                src="assets/images/transform/juan-after-pool.webp"
+                alt="Juan Richie 86 kg tinggi 190 cm"
+                data-i18n-alt="juan_portrait_alt"
+                width="900"
+                height="1200"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="juan-portrait-meta">
+              <strong>Juan Richie</strong>
+              <span data-i18n="juan_meta">86 kg · 190 cm · ~10% lemak natural</span>
+              <a href="#transformasi" class="juan-portrait-link" data-i18n="juan_see_tr">Lihat transformasi 42 → 86 kg</a>
+            </div>
           </div>
 
           <div>
@@ -3240,7 +3773,7 @@
               <span class="eyebrow" data-i18n="juan_eyebrow">Penulis</span>
               <h2 class="section-title" data-i18n="juan_h2">Juan Richie</h2>
               <p class="juan-bio" data-i18n="juan_bio">
-                Dulu 42 kg dan dibully di usia 14, Juan belajar 4–5 jam tiap hari dan mengujinya sendiri. Kini 86 kg (190 cm), ~10% lemak natural, peraih medali powerlifting.
+                Dulu 42 kg di usia 14, Juan mempelajari riset latihan dan nutrisi 4–5 jam tiap hari lalu mengujinya sendiri. Kini 86 kg (190 cm), ~10% lemak natural, peraih medali powerlifting.
               </p>
             </div>
 
@@ -3394,6 +3927,7 @@
           </div>
 
           <nav class="footer-nav" aria-label="Navigasi footer">
+            <a href="#transformasi" data-i18n="nav_transform">Transformasi</a>
             <a href="#isi-paket" data-i18n="nav_get">Isi Paket</a>
             <a href="#cuplikan" data-i18n="nav_peek">Cuplikan</a>
             <a href="#tentang-juan" data-i18n="nav_juan">Tentang Juan</a>
@@ -3483,7 +4017,8 @@
 
       const copy = {
         id: {
-          page_title: 'Blueprint Membangun Tubuh Impianmu — Juan Richie',
+          page_title: 'Zenobody · Blueprint Membangun Tubuh Impianmu oleh Juan Richie',
+          nav_transform: 'Transformasi',
           nav_get: 'Isi Paket',
           nav_peek: 'Cuplikan',
           nav_juan: 'Tentang Juan',
@@ -3500,6 +4035,40 @@
           hero_peek: 'Intip isi buku',
           pay_methods: 'QRIS · E-wallet · Transfer bank · Kartu',
           pay_delivery: 'Link PDF + Excel muncul langsung setelah bayar',
+          tr_eyebrow: 'Transformasi Nyata',
+          tr_h2: '42 kg ke 86 kg — sistem yang sama di buku ini',
+          tr_sub: 'Latihan 8–12 set berat/otot/minggu, progresi ganda, dan nutrisi berbasis bukti — tanpa jalan pintas.',
+          tr_who: 'Juan Richie · Penulis',
+          tr_pill: '+44 kg · Natural',
+          tr_note: 'Foto asli tanpa edit · Ketuk foto untuk perbesar',
+          gallery_more: 'Lihat foto lain (4)',
+          gallery_less: 'Sembunyikan foto',
+          ba_before_alt: 'Juan Richie usia 14 tahun dengan berat 42 kg',
+          ba_after_alt: 'Juan Richie sekarang 86 kg dengan tinggi 190 cm',
+          ex1_alt: 'Juan Richie di masa sekolah sebelum mulai latihan beban',
+          ex1_t: 'Usia 14 · 42 kg',
+          ex1_s: 'Masa sekolah',
+          ex2_alt: 'Juan Richie 86 kg di cahaya matahari alami',
+          ex2_t: 'Sekarang · 86 kg',
+          ex2_s: 'Cahaya alami · ~10% lemak',
+          ex3_alt: 'Juan Richie di gym saat sesi angkat beban',
+          ex3_t: 'Sesi latihan',
+          ex3_s: '6 gerakan utama',
+          ex4_alt: 'Progres otot punggung Juan Richie',
+          ex4_t: 'Progres punggung',
+          ex4_s: '190 cm · Natural',
+          start_label: 'Pilih titik awalmu di dalam buku',
+          start_desc: 'Bab 6 memandu langkah pertamamu berdasarkan kadar lemak dan massa otot saat ini — lengkap dengan contoh hitungan kalori dan protein.',
+          chip1_body: 'Kurus',
+          chip1_goal: 'Lean bulk',
+          chip2_body: 'Kurus tapi berlemak',
+          chip2_goal: 'Recomp',
+          chip3_body: 'Berat badan berlebih',
+          chip3_goal: 'Cut',
+          start_foot: 'Target realistis: turun lemak 0,5–1%/minggu · lean bulk 0,25–0,5%/minggu.',
+          juan_portrait_alt: 'Juan Richie 86 kg tinggi 190 cm',
+          juan_meta: '86 kg · 190 cm · ~10% lemak natural',
+          juan_see_tr: 'Lihat transformasi 42 → 86 kg',
           get_eyebrow: 'Isi Paket',
           get_h2: 'Yang kamu dapat',
           get_sub: 'Satu kali bayar untuk semua file.',
@@ -3536,12 +4105,15 @@
           peek_eyebrow: 'Cuplikan',
           peek_h2: 'Intip isi buku',
           peek_sub: 'Ketuk untuk perbesar. Edisi ID & EN keduanya termasuk.',
-          pk1_t: '6 Gerakan Utama',
-          pk1_pg: 'Hal 15',
-          pk2_t: 'Cut atau Bulk',
-          pk2_pg: 'Hal 28',
-          pk3_t: 'Daftar Isi',
-          pk3_pg: 'Hal 02',
+          pk1_t: 'Standar Kekuatan Big 6',
+          pk1_pg: 'Hal 29 · ID',
+          pk1_d: 'Target 5 rep Prime, Elite & God Tier',
+          pk2_t: 'Cut, Bulk, atau Recomp',
+          pk2_pg: 'Hal 39 · ID',
+          pk2_d: 'Alur cek cepat + 4 contoh tipe tubuh',
+          pk3_t: 'Contoh Hitung Nutrisi',
+          pk3_pg: 'Hal 33 · ID',
+          pk3_d: 'Protein ~2 g/kg massa bebas lemak & karbo 4–6 g/kg',
           l1_t: 'Tentukan awal',
           l1_d: 'Cut, lean bulk, atau recomp sesuai tubuhmu.',
           l2_t: '6 gerakan utama',
@@ -3587,10 +4159,32 @@
           modal_wa: 'Tanya di WhatsApp',
           modal_close: 'Tutup',
           lightbox_note: 'Halaman lengkap ada di PDF ID & EN.',
-          wa_ask_msg: 'Halo Juan, saya mau tanya soal ebook Blueprint Membangun Tubuh Impianmu.'
+          lightbox_photo_note: 'Foto asli Juan Richie tanpa edit atau filter.',
+          wa_ask_msg: 'Halo Juan, saya mau tanya soal ebook Blueprint Membangun Tubuh Impianmu.',
+          previews: [
+            {
+              src: 'assets/book/id-p29-big6.webp',
+              alt: 'Cuplikan halaman Standar Kekuatan Big 6: Prime, Elite, dan God Tier (Edisi ID hal 29)',
+              title: 'Standar Kekuatan Big 6',
+              pg: 'Hal 29 · ID'
+            },
+            {
+              src: 'assets/book/id-p39-start.webp',
+              alt: 'Cuplikan halaman alur cek cepat dan 4 contoh titik awal tubuh (Edisi ID hal 39)',
+              title: 'Cut, Bulk, atau Recomp',
+              pg: 'Hal 39 · ID'
+            },
+            {
+              src: 'assets/book/id-p33-nutrition.webp',
+              alt: 'Cuplikan halaman contoh perhitungan kalori, protein, karbohidrat, dan lemak (Edisi ID hal 33)',
+              title: 'Contoh Hitung Nutrisi',
+              pg: 'Hal 33 · ID'
+            }
+          ]
         },
         en: {
-          page_title: 'The Blueprint to Building Your Dream Body — Juan Richie',
+          page_title: 'Zenobody · The Blueprint to Building Your Dream Body by Juan Richie',
+          nav_transform: 'Results',
           nav_get: 'What You Get',
           nav_peek: 'Preview',
           nav_juan: 'About Juan',
@@ -3607,6 +4201,40 @@
           hero_peek: 'Peek inside',
           pay_methods: 'QRIS · E-wallet · Bank transfer · Card',
           pay_delivery: 'Instant PDF + Excel download right after paying',
+          tr_eyebrow: 'Real Transformation',
+          tr_h2: '42 kg to 86 kg — the same system inside',
+          tr_sub: '8–12 hard sets/muscle/week, double progression, and evidence-based nutrition — no shortcuts.',
+          tr_who: 'Juan Richie · Author',
+          tr_pill: '+44 kg · Natural',
+          tr_note: 'Unedited real photos · Tap any photo to enlarge',
+          gallery_more: 'See more photos (4)',
+          gallery_less: 'Hide extra photos',
+          ba_before_alt: 'Juan Richie at age 14 weighing 42 kg',
+          ba_after_alt: 'Juan Richie now at 86 kg and 190 cm tall',
+          ex1_alt: 'Juan Richie in school uniform before starting resistance training',
+          ex1_t: 'Age 14 · 42 kg',
+          ex1_s: 'School days',
+          ex2_alt: 'Juan Richie at 86 kg in natural outdoor daylight',
+          ex2_t: 'Now · 86 kg',
+          ex2_s: 'Daylight · ~10% BF',
+          ex3_alt: 'Juan Richie during a gym strength session',
+          ex3_t: 'Gym session',
+          ex3_s: 'Big 6 compounds',
+          ex4_alt: 'Juan Richie back physique progress',
+          ex4_t: 'Back progress',
+          ex4_s: '190 cm · Natural',
+          start_label: 'Built for your starting point',
+          start_desc: 'Chapter 6 walks you through your exact first phase based on body fat and muscle mass — with worked calorie and protein targets.',
+          chip1_body: 'Skinny',
+          chip1_goal: 'Lean bulk',
+          chip2_body: 'Skinny-fat',
+          chip2_goal: 'Recomp',
+          chip3_body: 'Overweight',
+          chip3_goal: 'Cut',
+          start_foot: 'Realistic pace: fat loss 0.5–1%/wk · lean bulk 0.25–0.5%/wk.',
+          juan_portrait_alt: 'Juan Richie at 86 kg and 190 cm tall',
+          juan_meta: '86 kg · 190 cm · ~10% natural BF',
+          juan_see_tr: 'See 42 → 86 kg transformation',
           get_eyebrow: 'What You Get',
           get_h2: 'Everything included',
           get_sub: 'One payment for every file.',
@@ -3643,12 +4271,15 @@
           peek_eyebrow: 'Preview',
           peek_h2: 'Look inside',
           peek_sub: 'Tap to enlarge. Both ID & EN editions included.',
-          pk1_t: 'The Big Six',
-          pk1_pg: 'Page 15',
-          pk2_t: 'Cut or Bulk',
-          pk2_pg: 'Page 28',
-          pk3_t: 'Contents',
-          pk3_pg: 'Page 02',
+          pk1_t: 'Big 6 Strength Standards',
+          pk1_pg: 'Page 23 · EN',
+          pk1_d: 'Prime, Elite & God Tier 5-rep targets',
+          pk2_t: 'Cut, Bulk, or Recomp',
+          pk2_pg: 'Page 33 · EN',
+          pk2_d: 'Quick flowchart + 4 body-type examples',
+          pk3_t: 'Worked Nutrition Example',
+          pk3_pg: 'Page 27 · EN',
+          pk3_d: 'Protein ~2 g/kg lean mass & 4–6 g/kg carbs',
           l1_t: 'Pick your start',
           l1_d: 'Cut, lean bulk, or recomp first.',
           l2_t: 'The Big Six',
@@ -3662,8 +4293,8 @@
           l6_t: 'Weekly check-in',
           l6_d: 'Track weight, waist, and lifts.',
           ba_before_t: 'Age 14 · 42 kg',
-          ba_before_s: '178 cm · Before',
-          ba_after_t: 'Today · 86 kg',
+          ba_before_s: '178 cm · Before starting',
+          ba_after_t: 'Now · 86 kg',
           ba_after_s: '190 cm · ~10% BF · Natural',
           juan_eyebrow: 'Author',
           juan_h2: 'Juan Richie',
@@ -3694,14 +4325,75 @@
           modal_wa: 'Ask on WhatsApp',
           modal_close: 'Close',
           lightbox_note: 'Full pages in both ID & EN PDFs.',
-          wa_ask_msg: 'Hi Juan, I have a question about The Blueprint to Building Your Dream Body ebook.'
+          lightbox_photo_note: 'Unedited real photo of Juan Richie.',
+          wa_ask_msg: 'Hi Juan, I have a question about The Blueprint to Building Your Dream Body ebook.',
+          previews: [
+            {
+              src: 'assets/book/en-p23-big6.webp',
+              alt: 'Preview page of The Big 6 Strength Standards: Prime, Elite, and God Tier (EN Edition page 23)',
+              title: 'Big 6 Strength Standards',
+              pg: 'Page 23 · EN'
+            },
+            {
+              src: 'assets/book/en-p33-start.webp',
+              alt: 'Preview page of quick flowchart and 4 body-type starting points (EN Edition page 33)',
+              title: 'Cut, Bulk, or Recomp',
+              pg: 'Page 33 · EN'
+            },
+            {
+              src: 'assets/book/en-p27-nutrition.webp',
+              alt: 'Preview page of worked nutrition example with calories, protein, carbs, and fat (EN Edition page 27)',
+              title: 'Worked Nutrition Example',
+              pg: 'Page 27 · EN'
+            }
+          ]
         }
       };
 
+      const photosMeta = [
+        { src: 'assets/images/transform/juan-before-42kg.webp',    tKey: 'ba_before_t', sKey: 'ba_before_s', aKey: 'ba_before_alt' },
+        { src: 'assets/images/transform/juan-after-86kg.webp',     tKey: 'ba_after_t',  sKey: 'ba_after_s',  aKey: 'ba_after_alt'  },
+        { src: 'assets/images/transform/juan-before-uniform.webp', tKey: 'ex1_t',       sKey: 'ex1_s',       aKey: 'ex1_alt'       },
+        { src: 'assets/images/transform/juan-after-pool.webp',     tKey: 'ex2_t',       sKey: 'ex2_s',       aKey: 'ex2_alt'       },
+        { src: 'assets/images/transform/juan-after-gym.webp',      tKey: 'ex3_t',       sKey: 'ex3_s',       aKey: 'ex3_alt'       },
+        { src: 'assets/images/transform/juan-after-back.webp',     tKey: 'ex4_t',       sKey: 'ex4_s',       aKey: 'ex4_alt'       }
+      ];
+
       let currentLang = 'id';
+      let openPeekIdx = null;
+      let openPhotoIdx = null;
       const langButtons = document.querySelectorAll('.lang-btn');
       const checkoutButtons = document.querySelectorAll('[data-checkout-btn]');
       const waLinks = document.querySelectorAll('[data-wa-ask], [data-wa-fallback]');
+      const galleryToggle = document.getElementById('galleryToggle');
+      const transformExtra = document.getElementById('transformExtra');
+      const lightbox = document.getElementById('peekLightbox');
+      const lightboxClose = document.getElementById('lightboxClose');
+      const lightboxTitle = document.getElementById('lightboxTitle');
+      const lightboxStage = document.getElementById('lightboxStage');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxNote = document.getElementById('lightboxNote');
+
+      function updateGalleryToggleText() {
+        if (!galleryToggle || !transformExtra) return;
+        const expanded = galleryToggle.getAttribute('aria-expanded') === 'true';
+        const span = galleryToggle.querySelector('span');
+        if (span) span.textContent = expanded ? copy[currentLang].gallery_less : copy[currentLang].gallery_more;
+      }
+
+      if (galleryToggle && transformExtra) {
+        galleryToggle.addEventListener('click', function () {
+          const next = galleryToggle.getAttribute('aria-expanded') !== 'true';
+          galleryToggle.setAttribute('aria-expanded', next ? 'true' : 'false');
+          transformExtra.hidden = !next;
+          if (next) {
+            transformExtra.querySelectorAll('img[loading="lazy"]').forEach(function (img) {
+              img.loading = 'eager';
+            });
+          }
+          updateGalleryToggleText();
+        });
+      }
 
       function updateWaLinks() {
         const msg = copy[currentLang].wa_ask_msg;
@@ -3721,6 +4413,37 @@
           const key = el.getAttribute('data-i18n');
           if (dict[key]) el.textContent = dict[key];
         });
+        document.querySelectorAll('[data-i18n-alt]').forEach(function (el) {
+          const key = el.getAttribute('data-i18n-alt');
+          if (dict[key]) el.setAttribute('alt', dict[key]);
+        });
+        if (dict.previews) {
+          dict.previews.forEach(function (item, idx) {
+            const img = document.getElementById('peekImg' + idx);
+            if (img) {
+              img.src = item.src;
+              img.alt = item.alt;
+            }
+            const btn = document.querySelector('[data-peek-idx="' + idx + '"]');
+            if (btn) {
+              btn.setAttribute('aria-label', (lang === 'id' ? 'Perbesar ' : 'Zoom ') + item.title + ' (' + item.pg + ')');
+            }
+          });
+        }
+        if (openPeekIdx !== null && dict.previews) {
+          const item = dict.previews[openPeekIdx];
+          lightboxTitle.textContent = item.title + ' · ' + item.pg;
+          lightboxImg.src = item.src;
+          lightboxImg.alt = item.alt;
+          if (lightboxNote) lightboxNote.textContent = dict.lightbox_note;
+        } else if (openPhotoIdx !== null) {
+          const ph = photosMeta[openPhotoIdx];
+          lightboxTitle.textContent = dict[ph.tKey] + ' · ' + dict[ph.sKey];
+          lightboxImg.src = ph.src;
+          lightboxImg.alt = dict[ph.aKey];
+          if (lightboxNote) lightboxNote.textContent = dict.lightbox_photo_note;
+        }
+        updateGalleryToggleText();
         updateWaLinks();
       }
 
@@ -3730,7 +4453,20 @@
         });
       });
 
-      updateWaLinks();
+      const urlParams = new URLSearchParams(window.location.search);
+      if (urlParams.get('lang') === 'en') {
+        applyLanguage('en');
+      } else {
+        updateWaLinks();
+      }
+      if (urlParams.get('gallery') === 'open' && galleryToggle && transformExtra) {
+        galleryToggle.setAttribute('aria-expanded', 'true');
+        transformExtra.hidden = false;
+        transformExtra.querySelectorAll('img[loading="lazy"]').forEach(function (img) {
+          img.loading = 'eager';
+        });
+        updateGalleryToggleText();
+      }
 
       /* Checkout URL vs. Store-Opens-Soon Sheet */
       const sheetBackdrop = document.getElementById('checkoutSheet');
@@ -3817,39 +4553,58 @@
       bindSwipeIndicator('bundleStrip', 'bundleCounter', 'bundleDots', '.bundle-row');
       bindSwipeIndicator('peekStrip', 'peekCounter', 'peekDots', '.peek-item');
 
-      /* Readable Book Page Lightbox */
-      const lightbox = document.getElementById('peekLightbox');
-      const lightboxClose = document.getElementById('lightboxClose');
-      const lightboxTitle = document.getElementById('lightboxTitle');
-      const lightboxStage = document.getElementById('lightboxStage');
-      const lightboxImg = document.getElementById('lightboxImg');
-
-      document.querySelectorAll('[data-lightbox-src]').forEach(function (trigger) {
+      /* Readable Book Page & Transformation Photo Lightbox */
+      document.querySelectorAll('[data-peek-idx]').forEach(function (trigger) {
         trigger.addEventListener('click', function () {
-          const src = trigger.getAttribute('data-lightbox-src');
-          const titleKey = trigger.getAttribute('data-lightbox-key');
-          const pgKey = trigger.getAttribute('data-lightbox-pg-key');
-          const isTeaser = trigger.getAttribute('data-lightbox-teaser') === 'true';
+          const idx = parseInt(trigger.getAttribute('data-peek-idx'), 10);
           const dict = copy[currentLang];
-
-          lightboxTitle.textContent = (dict[titleKey] || '') + ' · ' + (dict[pgKey] || '');
-          lightboxImg.src = src;
-          lightboxImg.alt = dict[titleKey] || '';
-          lightboxStage.classList.toggle('is-teaser', isTeaser);
-          lightboxStage.classList.toggle('is-full', !isTeaser);
+          const item = dict.previews[idx];
+          if (!item) return;
+          openPhotoIdx = null;
+          openPeekIdx = idx;
+          lightboxTitle.textContent = item.title + ' · ' + item.pg;
+          lightboxImg.src = item.src;
+          lightboxImg.alt = item.alt;
+          if (lightboxNote) lightboxNote.textContent = dict.lightbox_note;
+          lightboxStage.classList.remove('is-teaser');
+          lightboxStage.classList.add('is-full');
           openModal(lightbox);
         });
       });
 
-      lightboxClose.addEventListener('click', function () { closeModal(lightbox); });
+      document.querySelectorAll('[data-photo-idx]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const idx = parseInt(trigger.getAttribute('data-photo-idx'), 10);
+          const ph = photosMeta[idx];
+          if (!ph) return;
+          const dict = copy[currentLang];
+          openPeekIdx = null;
+          openPhotoIdx = idx;
+          lightboxTitle.textContent = dict[ph.tKey] + ' · ' + dict[ph.sKey];
+          lightboxImg.src = ph.src;
+          lightboxImg.alt = dict[ph.aKey];
+          if (lightboxNote) lightboxNote.textContent = dict.lightbox_photo_note;
+          lightboxStage.classList.remove('is-teaser');
+          lightboxStage.classList.add('is-full');
+          openModal(lightbox);
+        });
+      });
+
+      function closePeekLightbox() {
+        openPeekIdx = null;
+        openPhotoIdx = null;
+        closeModal(lightbox);
+      }
+
+      lightboxClose.addEventListener('click', closePeekLightbox);
       lightbox.addEventListener('click', function (e) {
-        if (e.target === lightbox) closeModal(lightbox);
+        if (e.target === lightbox) closePeekLightbox();
       });
 
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') {
           if (sheetBackdrop.classList.contains('is-open')) closeModal(sheetBackdrop);
-          if (lightbox.classList.contains('is-open')) closeModal(lightbox);
+          if (lightbox.classList.contains('is-open')) closePeekLightbox();
         }
       });
 
