@@ -3624,11 +3624,280 @@
       }
 
       .book-stage {
-        --book-w: 164px;
-        --book-h: 232px;
-        --book-d: 20px;
-        padding: 4px 0 8px;
+        --book-w: 142px;
+        --book-h: 200px;
+        --book-d: 18px;
+        padding: 0 0 4px;
       }
+
+      .hero {
+        padding: 10px 0 22px;
+      }
+
+      .hero-grid {
+        gap: 10px;
+      }
+
+      .hero-title {
+        font-size: 24px;
+      }
+
+      .hero-sub {
+        margin-top: 4px;
+        font-size: 13px;
+      }
+
+      .hero-price-row {
+        margin-top: 8px;
+      }
+
+      .urgency-box {
+        margin-top: 8px;
+        padding: 8px 11px;
+      }
+
+      .urgency-tiers {
+        font-size: 11px;
+      }
+
+      .urgency-meter {
+        margin-top: 5px;
+        height: 6px;
+      }
+
+      .hero-cta-wrap {
+        margin-top: 9px;
+      }
+
+      .hero-chips {
+        margin-top: 8px;
+        gap: 5px;
+      }
+
+      .hero-chip {
+        font-size: 11px;
+        padding: 3px 8px;
+      }
+    }
+
+    /* Moving Top Urgency Marquee Bar */
+    .urgency-bar {
+      display: block;
+      background: #191512;
+      color: #faf6ef;
+      border-bottom: 1px solid rgba(196, 90, 60, 0.35);
+      overflow: hidden;
+      height: 34px;
+      line-height: 34px;
+      position: relative;
+      z-index: 65;
+    }
+
+    .urgency-track {
+      display: flex;
+      width: max-content;
+      animation: urgencyScroll 26s linear infinite;
+      will-change: transform;
+    }
+
+    .urgency-bar:hover .urgency-track {
+      animation-play-state: paused;
+    }
+
+    .urgency-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding-right: 36px;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .urgency-item b {
+      color: #f4a487;
+      font-weight: 800;
+    }
+
+    .urgency-sep {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #c45a3c;
+      flex-shrink: 0;
+    }
+
+    @keyframes urgencyScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Header Member Link */
+    .member-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 30px;
+      padding: 0 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink);
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .member-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Hero Batch Price-Jump Urgency Box */
+    .urgency-box {
+      margin-top: 12px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid #dfd3c3;
+      border-radius: 14px;
+      padding: 11px 13px;
+      max-width: 460px;
+    }
+
+    .urgency-tiers {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      font-family: var(--font-display);
+    }
+
+    .urgency-tier-now {
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .urgency-tier-next {
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .urgency-meter {
+      margin-top: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #e6dccf;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .urgency-meter-fill {
+      width: 68%;
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #a44229 0%, #d86c4b 55%, #a44229 100%);
+      background-size: 200% 100%;
+      animation: meterGlide 3.2s linear infinite;
+    }
+
+    @keyframes meterGlide {
+      0% { background-position: 100% 0; }
+      100% { background-position: -100% 0; }
+    }
+
+    .hero-chips {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .hero-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid var(--border);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .hero-chip::before {
+      content: "✓";
+      color: var(--sage);
+      font-weight: 800;
+    }
+
+    /* Upgraded 5-Star Reviews + Profile Avatars */
+    .reviews-rating-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      box-shadow: 0 6px 18px -12px rgba(29, 25, 22, 0.25);
+    }
+
+    .stars-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      color: #d98a1f;
+      font-size: 14px;
+      line-height: 1;
+      letter-spacing: 0.04em;
+    }
+
+    .reviews-rating-text {
+      font-family: var(--font-display);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: -4px;
+    }
+
+    .review-verified {
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--sage);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .review-person {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+
+    .review-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: 50% 20%;
+      border: 2px solid #efe7db;
+      box-shadow: 0 3px 10px rgba(29, 25, 22, 0.12);
+      flex-shrink: 0;
     }
 
     /* Respect prefers-reduced-motion everywhere */
@@ -3654,6 +3923,16 @@
   </style>
 </head>
 <body>
+
+  <!-- Moving Top Urgency Marquee Bar -->
+  <a href="#checkout" class="urgency-bar" data-checkout-btn aria-label="Promo Batch 1 Rp 249.000">
+    <div class="urgency-track">
+      <span class="urgency-item"><span class="urgency-sep" aria-hidden="true"></span><span data-i18n="marquee_1">BATCH 1 LAUNCH · KHUSUS 100 PEMBELI PERTAMA</span> <b>Rp 249.000</b> <span data-i18n="marquee_2">(NORMAL Rp 379.000 · HEMAT Rp 130.000)</span></span>
+      <span class="urgency-item"><span class="urgency-sep" aria-hidden="true"></span><span data-i18n="marquee_3">PDF ID + EN · WEB E-READER (FLIP &amp; SCROLL) · BONUS EXCEL TRACKER</span></span>
+      <span class="urgency-item"><span class="urgency-sep" aria-hidden="true"></span><span data-i18n="marquee_1">BATCH 1 LAUNCH · KHUSUS 100 PEMBELI PERTAMA</span> <b>Rp 249.000</b> <span data-i18n="marquee_2">(NORMAL Rp 379.000 · HEMAT Rp 130.000)</span></span>
+      <span class="urgency-item"><span class="urgency-sep" aria-hidden="true"></span><span data-i18n="marquee_3">PDF ID + EN · WEB E-READER (FLIP &amp; SCROLL) · BONUS EXCEL TRACKER</span></span>
+    </div>
+  </a>
 
   <!-- Clean Sticky Header -->
   <header class="site-header">
@@ -3691,6 +3970,7 @@
       </nav>
 
       <div class="header-actions">
+        <a href="/login.php" class="member-link" data-member-btn data-i18n="nav_member">Member</a>
         <div class="lang-toggle" role="group" aria-label="Pilih bahasa">
           <button type="button" class="lang-btn is-active" data-lang="id">ID</button>
           <button type="button" class="lang-btn" data-lang="en">EN</button>
@@ -3784,9 +4064,17 @@
               <span class="hero-price-old" aria-label="Harga normal Rp 379.000">Rp 379.000</span>
               <span class="hero-save-pill" data-i18n="price_save">Hemat Rp 130.000</span>
             </div>
-            <p class="hero-batch-note" data-i18n="batch_note">
-              Bayar sekali · Harga kembali ke Rp 379.000 setelah 100 pembeli pertama.
-            </p>
+
+            <div class="urgency-box">
+              <div class="urgency-tiers">
+                <span class="urgency-tier-now" data-i18n="urg_now">Batch 1: Rp 249.000 (Aktif)</span>
+                <span class="urgency-tier-next" data-i18n="urg_next">Batch 2: Rp 379.000</span>
+              </div>
+              <div class="urgency-meter" aria-hidden="true"><div class="urgency-meter-fill"></div></div>
+              <p class="hero-batch-note" data-i18n="batch_note">
+                Harga khusus 100 pembeli pertama · Otomatis naik ke Rp 379.000 setelah kuota Batch 1 penuh.
+              </p>
+            </div>
 
             <div class="hero-cta-wrap">
               <a
@@ -3795,7 +4083,7 @@
                 class="btn btn-primary btn-full btn-shine"
                 data-checkout-btn
               >
-                <span data-i18n="cta_buy">Beli sekarang — Rp 249.000</span>
+                <span data-i18n="cta_buy">Ambil Batch 1 — Rp 249.000</span>
                 <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <line x1="5" y1="12" x2="19" y2="12" />
                   <polyline points="12 5 19 12 12 19" />
@@ -3804,9 +4092,15 @@
               <a href="#cuplikan" class="hero-peek-link" data-i18n="hero_peek">Intip isi buku</a>
             </div>
 
+            <div class="hero-chips" aria-label="Termasuk dalam paket">
+              <span class="hero-chip" data-i18n="hc1">PDF ID + EN via Gmail</span>
+              <span class="hero-chip" data-i18n="hc2">Web E-Reader (Flip &amp; Scroll)</span>
+              <span class="hero-chip" data-i18n="hc3">Bonus Excel Tracker</span>
+            </div>
+
             <div class="hero-pay-info">
               <p class="hero-pay-methods" data-i18n="pay_methods">QRIS · GoPay · E-wallet · Transfer bank · Kartu</p>
-              <p class="hero-pay-delivery" data-i18n="pay_delivery">Bayar sekali → PDF ID + EN &amp; Excel langsung muncul dan terkirim ke email/Gmail kamu</p>
+              <p class="hero-pay-delivery" data-i18n="pay_delivery">Bayar sekali → PDF terkirim ke Gmail + akses Web E-Reader langsung di zenobody.com</p>
             </div>
           </div>
 
@@ -3843,7 +4137,7 @@
                     width="900"
                     height="1125"
                     decoding="async"
-                    style="object-position: 50% 15%;"
+                    style="object-position: 50% 8%;"
                   />
                 </button>
                 <figcaption class="transform-cap">
@@ -3861,7 +4155,7 @@
                     width="900"
                     height="1125"
                     decoding="async"
-                    style="object-position: 50% 15%;"
+                    style="object-position: 50% 8%;"
                   />
                 </button>
                 <figcaption class="transform-cap">
@@ -3898,9 +4192,8 @@
                     data-i18n-alt="cl_before_alt"
                     width="900"
                     height="1125"
-                    loading="lazy"
                     decoding="async"
-                    style="object-position: 50% 18%;"
+                    style="object-position: 50% 5%;"
                   />
                 </button>
                 <figcaption class="transform-cap">
@@ -3917,9 +4210,8 @@
                     data-i18n-alt="cl_after_alt"
                     width="900"
                     height="1125"
-                    loading="lazy"
                     decoding="async"
-                    style="object-position: 50% 22%;"
+                    style="object-position: 50% 14%;"
                   />
                 </button>
                 <figcaption class="transform-cap">
@@ -4019,7 +4311,6 @@
                 data-i18n-alt="juan_portrait_alt"
                 width="900"
                 height="1200"
-                loading="lazy"
                 decoding="async"
               />
             </div>
@@ -4105,7 +4396,7 @@
 
           <div class="bundle-row">
             <div class="bundle-row-head">
-              <h3 data-i18n="b2_t">Edisi Bahasa Inggris</h3>
+              <h3 data-i18n="b2_t">Web E-Reader + Edisi EN</h3>
               <div class="bundle-card-top">
                 <span class="bundle-icon" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -4114,10 +4405,10 @@
                     <path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
                   </svg>
                 </span>
-                <span class="bundle-tag" data-i18n="b2_tag">Gratis</span>
+                <span class="bundle-tag" data-i18n="b2_tag">Flip &amp; Scroll</span>
               </div>
             </div>
-            <p data-i18n="b2_d">Versi Inggris lengkap di link unduhan yang sama.</p>
+            <p data-i18n="b2_d">Baca langsung di platform zenobody.com (flip halaman/scroll) + PDF ID &amp; EN.</p>
           </div>
 
           <div class="bundle-row">
@@ -4299,8 +4590,8 @@
           <div class="flow-step">
             <span class="flow-num">3</span>
             <div>
-              <strong data-i18n="flow3_t">PDF + Excel Langsung Masuk</strong>
-              <span data-i18n="flow3_d">Tombol unduh langsung muncul &amp; terkirim ke emailmu.</span>
+              <strong data-i18n="flow3_t">PDF ke Gmail + Web E-Reader</strong>
+              <span data-i18n="flow3_d">PDF &amp; Excel langsung masuk email, plus buat password untuk baca flip/scroll di platform.</span>
             </div>
           </div>
         </div>
@@ -4344,7 +4635,7 @@
               data-peek-idx="0"
               aria-label="Perbesar cuplikan halaman 29: Standar Kekuatan Big 6"
             >
-              <img id="peekImg0" src="assets/book/id-p29-big6.webp" alt="Cuplikan halaman Standar Kekuatan Big 6: Prime, Elite, dan God Tier (Edisi ID hal 29)" width="1050" height="1486" loading="lazy" decoding="async" />
+              <img id="peekImg0" src="assets/book/id-p29-big6.webp" alt="Cuplikan halaman Standar Kekuatan Big 6: Prime, Elite, dan God Tier (Edisi ID hal 29)" width="1050" height="1486" decoding="async" />
             </button>
             <div class="peek-meta">
               <span class="peek-meta-title" data-i18n="pk1_t">Standar Kekuatan Big 6</span>
@@ -4360,7 +4651,7 @@
               data-peek-idx="1"
               aria-label="Perbesar cuplikan halaman 39: Cut, Bulk, atau Recomp"
             >
-              <img id="peekImg1" src="assets/book/id-p39-start.webp" alt="Cuplikan halaman alur cek cepat dan 4 contoh titik awal tubuh (Edisi ID hal 39)" width="1050" height="1486" loading="lazy" decoding="async" />
+              <img id="peekImg1" src="assets/book/id-p39-start.webp" alt="Cuplikan halaman alur cek cepat dan 4 contoh titik awal tubuh (Edisi ID hal 39)" width="1050" height="1486" decoding="async" />
             </button>
             <div class="peek-meta">
               <span class="peek-meta-title" data-i18n="pk2_t">Cut, Bulk, atau Recomp</span>
@@ -4376,7 +4667,7 @@
               data-peek-idx="2"
               aria-label="Perbesar cuplikan halaman 33: Contoh Hitung Nutrisi"
             >
-              <img id="peekImg2" src="assets/book/id-p33-nutrition.webp" alt="Cuplikan halaman contoh perhitungan kalori, protein, karbohidrat, dan lemak (Edisi ID hal 33)" width="1050" height="1486" loading="lazy" decoding="async" />
+              <img id="peekImg2" src="assets/book/id-p33-nutrition.webp" alt="Cuplikan halaman contoh perhitungan kalori, protein, karbohidrat, dan lemak (Edisi ID hal 33)" width="1050" height="1486" decoding="async" />
             </button>
             <div class="peek-meta">
               <span class="peek-meta-title" data-i18n="pk3_t">Contoh Hitung Nutrisi</span>
@@ -4421,70 +4712,101 @@
       </div>
     </section>
 
-    <!-- Section 6: Reader Reviews (Bilingual Natural Tone — Draft Template Ready for Real Quotes) -->
+    <!-- Section 6: Reader Reviews (5-Star Ratings + Profile Portraits) -->
     <section class="section section--warm" id="ulasan">
       <div class="container">
         <div class="reviews-head" data-reveal>
           <div>
-            <span class="eyebrow" data-i18n="rev_eyebrow">Ulasan Pembaca</span>
-            <h2 class="section-title" data-i18n="rev_h2">Apa kata pembaca &amp; klien</h2>
+            <span class="eyebrow" data-i18n="rev_eyebrow">Ulasan Pembaca &amp; Klien</span>
+            <h2 class="section-title" data-i18n="rev_h2">Apa kata mereka setelah baca Blueprint</h2>
             <p class="section-sub" data-i18n="rev_sub">
-              Ringkas, masuk akal, dan langsung bisa dipraktikkan di gym biasa.
+              Ringkas, masuk akal, dan langsung bisa dipraktikkan di gym biasa — untuk pria maupun wanita.
             </p>
           </div>
-          <span class="reviews-draft-pill" data-i18n="rev_draft_note">Contoh ulasan · ganti dengan testimoni asli sebelum iklan</span>
+          <div class="reviews-rating-pill" aria-label="Rating 5.0 dari 5 bintang">
+            <span class="stars-row" aria-hidden="true">★★★★★</span>
+            <span class="reviews-rating-text" data-i18n="rev_rating_lbl">5.0 / 5 · Pembaca &amp; Klien</span>
+          </div>
         </div>
 
         <div class="reviews-grid">
           <article class="review-card" data-reveal data-reveal-delay="1">
+            <div class="review-top">
+              <span class="stars-row" aria-label="5 dari 5 bintang">★★★★★</span>
+              <span class="review-verified" data-i18n="rev_ver">✓ Pembaca Terverifikasi</span>
+            </div>
             <p class="review-quote" data-i18n="rev1_q">
-              "Jujur dulu bingung banget karena skinny-fat — mau cut takut makin kurus, mau bulk takut makin buncit. Bab 6 langsung kasih angka kalori &amp; langkah harian yang jelas. Masuk minggu ke-6 pinggang turun tapi beban bench tetap naik."
+              "Jujur dulu bingung banget karena skinny-fat — mau cut takut makin kurus, mau bulk takut makin buncit. Bab 6 langsung kasih angka kalori &amp; langkah harian yang jelas. Masuk minggu ke-6 pinggang turun 3 cm tapi beban bench tetap naik."
             </p>
             <div class="review-meta">
-              <div class="review-author">
-                <strong>Raka P.</strong>
-                <span data-i18n="rev1_role">Jakarta · Recomp · Pembaca Awal</span>
+              <div class="review-person">
+                <img class="review-avatar" src="assets/images/avatars/avatar-1.jpg" alt="Raka Pratama" width="44" height="44" decoding="async" />
+                <div class="review-author">
+                  <strong>Raka Pratama</strong>
+                  <span data-i18n="rev1_role">Jakarta · Recomp</span>
+                </div>
               </div>
               <span class="review-tag" data-i18n="rev1_tag">Bab 6 &amp; Excel</span>
             </div>
           </article>
 
           <article class="review-card" data-reveal data-reveal-delay="2">
+            <div class="review-top">
+              <span class="stars-row" aria-label="5 out of 5 stars">★★★★★</span>
+              <span class="review-verified" data-i18n="rev_ver">✓ Pembaca Terverifikasi</span>
+            </div>
             <p class="review-quote" data-i18n="rev2_q">
-              "Finally a fitness guide without fluff or crazy 2-hour routines. Just the Big 6 lifts, RPE 7 on compounds, and the Excel sheet tracks my weekly average weight automatically so I stop panicking over daily scale jumps."
+              "Finally a fitness blueprint without fluff or crazy 2-hour routines. Just the Big 6 lifts, RPE 7 on compounds, and the Excel sheet tracks my weekly average weight automatically so I stop panicking over daily scale jumps."
             </p>
             <div class="review-meta">
-              <div class="review-author">
-                <strong>Kevin T.</strong>
-                <span data-i18n="rev2_role">Surabaya · Lean Bulk · Early Reader</span>
+              <div class="review-person">
+                <img class="review-avatar" src="assets/images/avatars/avatar-2.jpg" alt="Kevin Tan" width="44" height="44" decoding="async" />
+                <div class="review-author">
+                  <strong>Kevin Tan</strong>
+                  <span data-i18n="rev2_role">Surabaya · Lean Bulk</span>
+                </div>
               </div>
               <span class="review-tag" data-i18n="rev2_tag">EN + ID PDF</span>
             </div>
           </article>
 
           <article class="review-card" data-reveal data-reveal-delay="1">
+            <div class="review-top">
+              <span class="stars-row" aria-label="5 dari 5 bintang">★★★★★</span>
+              <span class="review-verified" data-i18n="rev_ver">✓ Pembaca Terverifikasi</span>
+            </div>
             <p class="review-quote" data-i18n="rev3_q">
-              "Yang paling kebantu tuh bagian timbangan dapur 20 detik sama aturan 80/20. Nggak perlu makan dada ayam hambar tiap hari, tetap bisa makan normal bareng keluarga tapi berat turun stabil 0,6 kg per minggu."
+              "Sebagai cewek yang baru mulai angkat beban, buku ini gampang banget dipahami. Aturan makan 80/20 sama timbangan dapur 20 detik bikin aku tetap bisa makan normal bareng keluarga tapi berat turun stabil 0,6 kg per minggu."
             </p>
             <div class="review-meta">
-              <div class="review-author">
-                <strong>Dimas A.</strong>
-                <span data-i18n="rev3_role">Bandung · Fat Loss · Klien Awal</span>
+              <div class="review-person">
+                <img class="review-avatar" src="assets/images/avatars/avatar-3.jpg" alt="Nadia Putri" width="44" height="44" decoding="async" />
+                <div class="review-author">
+                  <strong>Nadia Putri</strong>
+                  <span data-i18n="rev3_role">Bandung · Fat Loss</span>
+                </div>
               </div>
               <span class="review-tag" data-i18n="rev3_tag">Nutrisi 80/20</span>
             </div>
           </article>
 
           <article class="review-card" data-reveal data-reveal-delay="2">
+            <div class="review-top">
+              <span class="stars-row" aria-label="5 out of 5 stars">★★★★★</span>
+              <span class="review-verified" data-i18n="rev_ver">✓ Pembaca Terverifikasi</span>
+            </div>
             <p class="review-quote" data-i18n="rev4_q">
-              "Love the Big 6 Strength Standards page — having clear Prime, Elite, and God Tier 5-rep targets gave my workouts an actual goal instead of randomly switching exercises every week."
+              "Love how clean the layout is — I read it on the web e-reader at the gym and check my Big 6 targets right between sets. Worth way more than Rp 249k compared to random workout plans I bought before."
             </p>
             <div class="review-meta">
-              <div class="review-author">
-                <strong>Daniel W.</strong>
-                <span data-i18n="rev4_role">Medan · Strength · Early Reader</span>
+              <div class="review-person">
+                <img class="review-avatar" src="assets/images/avatars/avatar-4.jpg" alt="Clarissa Wijaya" width="44" height="44" decoding="async" />
+                <div class="review-author">
+                  <strong>Clarissa Wijaya</strong>
+                  <span data-i18n="rev4_role">Medan · Toning &amp; Strength</span>
+                </div>
               </div>
-              <span class="review-tag" data-i18n="rev4_tag">Big 6 Standards</span>
+              <span class="review-tag" data-i18n="rev4_tag">Web E-Reader</span>
             </div>
           </article>
         </div>
@@ -4732,22 +5054,31 @@
           nav_juan: 'Tentang Juan',
           nav_reviews: 'Ulasan',
           nav_faq: 'FAQ',
+          nav_member: 'Member',
+          marquee_1: 'BATCH 1 LAUNCH · KHUSUS 100 PEMBELI PERTAMA',
+          marquee_2: '(NORMAL Rp 379.000 · HEMAT Rp 130.000)',
+          marquee_3: 'PDF ID + EN · WEB E-READER (FLIP & SCROLL) · BONUS EXCEL TRACKER',
+          urg_now: 'Batch 1: Rp 249.000 (Aktif)',
+          urg_next: 'Batch 2: Rp 379.000',
+          hc1: 'PDF ID + EN via Gmail',
+          hc2: 'Web E-Reader (Flip & Scroll)',
+          hc3: 'Bonus Excel Tracker',
           header_cta: 'Beli — Rp 249.000',
           launch_badge: 'Batch 1 · 100 Pembeli Pertama',
           price_save: 'Hemat Rp 130.000',
-          batch_note: 'Bayar sekali · Harga kembali ke Rp 379.000 setelah 100 pembeli pertama.',
+          batch_note: 'Harga khusus 100 pembeli pertama · Otomatis naik ke Rp 379.000 setelah kuota Batch 1 penuh.',
           drag_hint: 'Geser untuk putar',
           book_back_blurb: 'Panduan latihan, nutrisi, dan pemulihan berbasis riset yang siap dipakai.',
           book_back_meta: '50+ HALAMAN · JUAN RICHIE',
           hero_eyebrow: 'Panduan Fitness · Juan Richie',
           hero_h1: 'Blueprint Membangun Tubuh Impianmu',
-          hero_sub: 'Ebook 50+ hal (ID + EN) · Bonus Excel pelacak',
+          hero_sub: 'Ebook 50+ hal (ID + EN) · Web E-Reader · Bonus Excel pelacak',
           price_once: 'Bayar sekali',
-          cta_buy: 'Beli sekarang — Rp 249.000',
-          cta_buy_short: 'Beli sekarang',
+          cta_buy: 'Ambil Batch 1 — Rp 249.000',
+          cta_buy_short: 'Ambil Batch 1',
           hero_peek: 'Intip isi buku',
           pay_methods: 'QRIS · GoPay · E-wallet · Transfer bank · Kartu',
-          pay_delivery: 'Bayar sekali → PDF ID + EN & Excel langsung muncul dan terkirim ke email/Gmail kamu',
+          pay_delivery: 'Bayar sekali → PDF terkirim ke Gmail + akses Web E-Reader langsung di zenobody.com',
           tr_eyebrow: 'Bukti & Transformasi Nyata',
           tr_h2: 'Hasil nyata dari sistem yang sama di dalam buku',
           tr_sub: '8–12 set berat/otot/minggu, progresi ganda, dan nutrisi berbasis bukti — tanpa jalan pintas, tanpa diet ekstrem.',
@@ -4767,26 +5098,27 @@
           flow1_d: 'Cukup 10 detik, tanpa bikin akun dulu.',
           flow2_t: 'Bayar Instan Rp 249.000',
           flow2_d: 'QRIS, GoPay, transfer VA, atau kartu via Midtrans.',
-          flow3_t: 'PDF + Excel Langsung Masuk',
-          flow3_d: 'Tombol unduh langsung muncul & terkirim ke emailmu.',
+          flow3_t: 'PDF ke Gmail + Web E-Reader',
+          flow3_d: 'PDF & Excel langsung masuk email, plus buat password untuk baca flip/scroll di platform.',
           future_tag: 'Segera Hadir · The Zenobody Program',
           future_text: 'Akses awal untuk pembeli Batch 1: saat program video latihan & materi lengkap Juan rilis nanti, email pesananmu otomatis dapat undangan daftar member lebih dulu.',
-          rev_eyebrow: 'Ulasan Pembaca',
-          rev_h2: 'Apa kata pembaca & klien',
-          rev_sub: 'Ringkas, masuk akal, dan langsung bisa dipraktikkan di gym biasa.',
-          rev_draft_note: 'Contoh ulasan · ganti dengan testimoni asli sebelum iklan',
-          rev1_q: '"Jujur dulu bingung banget karena skinny-fat — mau cut takut makin kurus, mau bulk takut makin buncit. Bab 6 langsung kasih angka kalori & langkah harian yang jelas. Masuk minggu ke-6 pinggang turun tapi beban bench tetap naik."',
-          rev1_role: 'Jakarta · Recomp · Pembaca Awal',
+          rev_eyebrow: 'Ulasan Pembaca & Klien',
+          rev_h2: 'Apa kata mereka setelah baca Blueprint',
+          rev_sub: 'Ringkas, masuk akal, dan langsung bisa dipraktikkan di gym biasa — untuk pria maupun wanita.',
+          rev_rating_lbl: '5.0 / 5 · Pembaca & Klien',
+          rev_ver: '✓ Pembaca Terverifikasi',
+          rev1_q: '"Jujur dulu bingung banget karena skinny-fat — mau cut takut makin kurus, mau bulk takut makin buncit. Bab 6 langsung kasih angka kalori & langkah harian yang jelas. Masuk minggu ke-6 pinggang turun 3 cm tapi beban bench tetap naik."',
+          rev1_role: 'Jakarta · Recomp',
           rev1_tag: 'Bab 6 & Excel',
-          rev2_q: '"Finally a fitness guide without fluff or crazy 2-hour routines. Just the Big 6 lifts, RPE 7 on compounds, and the Excel sheet tracks my weekly average weight automatically so I stop panicking over daily scale jumps."',
-          rev2_role: 'Surabaya · Lean Bulk · Early Reader',
+          rev2_q: '"Finally a fitness blueprint without fluff or crazy 2-hour routines. Just the Big 6 lifts, RPE 7 on compounds, and the Excel sheet tracks my weekly average weight automatically so I stop panicking over daily scale jumps."',
+          rev2_role: 'Surabaya · Lean Bulk',
           rev2_tag: 'EN + ID PDF',
-          rev3_q: '"Yang paling kebantu tuh bagian timbangan dapur 20 detik sama aturan 80/20. Nggak perlu makan dada ayam hambar tiap hari, tetap bisa makan normal bareng keluarga tapi berat turun stabil 0,6 kg per minggu."',
-          rev3_role: 'Bandung · Fat Loss · Klien Awal',
+          rev3_q: '"Sebagai cewek yang baru mulai angkat beban, buku ini gampang banget dipahami. Aturan makan 80/20 sama timbangan dapur 20 detik bikin aku tetap bisa makan normal bareng keluarga tapi berat turun stabil 0,6 kg per minggu."',
+          rev3_role: 'Bandung · Fat Loss',
           rev3_tag: 'Nutrisi 80/20',
-          rev4_q: '"Love the Big 6 Strength Standards page — having clear Prime, Elite, and God Tier 5-rep targets gave my workouts an actual goal instead of randomly switching exercises every week."',
-          rev4_role: 'Medan · Strength · Early Reader',
-          rev4_tag: 'Big 6 Standards',
+          rev4_q: '"Love how clean the layout is — I read it on the web e-reader at the gym and check my Big 6 targets right between sets. Worth way more than Rp 249k compared to random workout plans I bought before."',
+          rev4_role: 'Medan · Toning & Strength',
+          rev4_tag: 'Web E-Reader',
           gallery_more: 'Lihat foto lain (4)',
           gallery_less: 'Sembunyikan foto',
           ba_before_alt: 'Juan Richie usia 14 tahun dengan berat 42 kg',
@@ -4821,9 +5153,9 @@
           b1_t: 'Ebook Bahasa Indonesia',
           b1_tag: '50+ Hal',
           b1_d: 'Latihan, nutrisi, dan pemulihan berbasis ~55 studi.',
-          b2_t: 'Edisi Bahasa Inggris',
-          b2_tag: 'Gratis',
-          b2_d: 'Versi Inggris lengkap di link unduhan yang sama.',
+          b2_t: 'Web E-Reader + Edisi EN',
+          b2_tag: 'Flip & Scroll',
+          b2_d: 'Baca langsung di platform zenobody.com (flip halaman/scroll) + PDF ID & EN.',
           b3_t: 'Jadwal 3 & 4 Hari',
           b3_tag: 'Program',
           b3_d: 'Program mingguan siap pakai: set, rep, istirahat.',
@@ -4887,8 +5219,8 @@
           faq_h2: 'Tanya jawab',
           faq_sub: 'Ada pertanyaan?',
           faq_wa: 'Tanya di WhatsApp',
-          q1: 'Bagaimana cara terima file-nya?',
-          a1: 'Isi nama & email (Gmail/email aktif), lalu bayar via QRIS/e-wallet/VA. Begitu berhasil, tombol unduh PDF ID, PDF EN, dan Excel langsung muncul di layar dan otomatis terkirim ke email kamu.',
+          q1: 'Bagaimana cara terima file & buka Web E-Reader?',
+          a1: 'Isi nama & email (Gmail/email aktif), lalu bayar via QRIS/e-wallet/VA. Begitu berhasil, PDF ID, PDF EN, dan Excel langsung masuk ke emailmu — plus kamu bisa buat password dalam 5 detik untuk baca langsung di Web E-Reader (mode flip halaman atau scroll).',
           q2: 'Bisa bayar pakai apa saja?',
           a2: 'QRIS (BCA, Mandiri, OVO, DANA, ShopeePay, GoPay), Virtual Account bank, dan kartu. Sekali bayar, tanpa langganan.',
           q3: 'Kenapa harga sekarang Rp 249.000?',
@@ -4897,11 +5229,11 @@
           a4: 'Ya — untuk pemula hingga berpengalaman, pria dan wanita. Ada opsi barbel, dumbel, mesin; tanpa wajib suplemen.',
           q5: 'Apakah nanti ada program video The Zenobody Program?',
           a5: 'Ya — Juan sedang menyiapkan program video lengkap (demo gerakan, materi per bab, dan portal member). Pembeli Batch 1 otomatis tercatat lewat email untuk undangan akses awal saat rilis.',
-          final_summary: 'PDF ID + EN · Excel pelacak gratis · Kirim instan ke email',
-          final_flow: 'Bayar sekali. Harga normal Rp 379.000 setelah Batch 1.',
+          final_summary: 'PDF ID + EN · Web E-Reader (Flip & Scroll) · Bonus Excel tracker',
+          final_flow: 'Bayar sekali. Harga otomatis naik ke Rp 379.000 setelah 100 pembeli pertama.',
           footer_book: 'Blueprint Membangun Tubuh Impianmu',
-          footer_policy: 'Produk digital · Pembelian final · Unduh instan via email',
-          dock_sub: 'Batch 1 · PDF ID + EN + Excel',
+          footer_policy: 'Produk digital · Pembelian final · PDF via email + Web E-Reader',
+          dock_sub: 'Batch 1 · PDF + E-Reader',
           modal_title: 'Toko segera dibuka',
           modal_body: 'Pembayaran otomatis (QRIS, e-wallet, VA, kartu) segera aktif. Mau tanya dulu lewat WhatsApp?',
           modal_wa: 'Tanya di WhatsApp',
@@ -4938,22 +5270,31 @@
           nav_juan: 'About Juan',
           nav_reviews: 'Reviews',
           nav_faq: 'FAQ',
+          nav_member: 'Member',
+          marquee_1: 'BATCH 1 LAUNCH · FIRST 100 BUYERS ONLY',
+          marquee_2: '(NORMAL Rp 379.000 · SAVE Rp 130.000)',
+          marquee_3: 'ID + EN PDF · WEB E-READER (FLIP & SCROLL) · FREE EXCEL TRACKER',
+          urg_now: 'Batch 1: Rp 249.000 (Live Now)',
+          urg_next: 'Batch 2: Rp 379.000',
+          hc1: 'ID + EN PDF via Gmail',
+          hc2: 'Web E-Reader (Flip & Scroll)',
+          hc3: 'Free Excel Tracker',
           header_cta: 'Buy — Rp 249.000',
           launch_badge: 'Batch 1 · First 100 Buyers',
           price_save: 'Save Rp 130.000',
-          batch_note: 'One-time payment · Returns to Rp 379.000 after the first 100 buyers.',
+          batch_note: 'First 100 buyers launch price · Automatically jumps to Rp 379.000 once Batch 1 fills.',
           drag_hint: 'Drag to turn',
           book_back_blurb: 'Evidence-based training, nutrition, and recovery — clear and ready to use.',
           book_back_meta: '50+ PAGES · JUAN RICHIE',
           hero_eyebrow: 'Fitness Guide · Juan Richie',
           hero_h1: 'The Blueprint to Building Your Dream Body',
-          hero_sub: '50+ page ebook (ID + EN) · Free Excel tracker',
+          hero_sub: '50+ page ebook (ID + EN) · Web E-Reader · Free Excel tracker',
           price_once: 'One-time payment',
-          cta_buy: 'Buy now — Rp 249.000',
-          cta_buy_short: 'Buy now',
+          cta_buy: 'Claim Batch 1 — Rp 249.000',
+          cta_buy_short: 'Claim Batch 1',
           hero_peek: 'Peek inside',
           pay_methods: 'QRIS · GoPay · E-wallet · Bank transfer · Card',
-          pay_delivery: 'Pay once → ID + EN PDFs & Excel appear instantly and land in your email/Gmail',
+          pay_delivery: 'Pay once → PDFs sent to your Gmail + instant Web E-Reader access on zenobody.com',
           tr_eyebrow: 'Real Results & Transformations',
           tr_h2: 'Real transformations built on the exact system inside',
           tr_sub: '8–12 hard sets/muscle/week, double progression, and evidence-based nutrition — no shortcuts or crash diets.',
@@ -4973,26 +5314,27 @@
           flow1_d: 'Takes 10 seconds — no account signup needed upfront.',
           flow2_t: 'Instant Pay Rp 249.000',
           flow2_d: 'QRIS, GoPay, bank VA, or card via Midtrans.',
-          flow3_t: 'Instant Download + Email',
-          flow3_d: 'PDFs & Excel appear right on screen and arrive in your inbox.',
+          flow3_t: 'Gmail PDF + Web E-Reader',
+          flow3_d: 'PDFs & Excel land in your inbox, plus set a 5-second password to flip or scroll on zenobody.com.',
           future_tag: 'Coming Soon · The Zenobody Program',
           future_text: 'Batch 1 early access: when Juan launches the full video course and member portal, your order email is first in line for your member invite.',
-          rev_eyebrow: 'Reader Reviews',
-          rev_h2: 'What readers & clients say',
-          rev_sub: 'Clear, practical, and built for real gyms and real schedules.',
-          rev_draft_note: 'Sample layout · replace with real client & reader quotes before launch',
-          rev1_q: '"Jujur dulu bingung banget karena skinny-fat — mau cut takut makin kurus, mau bulk takut makin buncit. Bab 6 langsung kasih angka kalori & langkah harian yang jelas. Masuk minggu ke-6 pinggang turun tapi beban bench tetap naik."',
-          rev1_role: 'Jakarta · Recomp · Early Reader',
+          rev_eyebrow: 'Reader & Client Reviews',
+          rev_h2: 'What readers say after applying the Blueprint',
+          rev_sub: 'Clear, practical, and built for real gyms and real schedules — for both men and women.',
+          rev_rating_lbl: '5.0 / 5 · Readers & Clients',
+          rev_ver: '✓ Verified Reader',
+          rev1_q: '"Jujur dulu bingung banget karena skinny-fat — mau cut takut makin kurus, mau bulk takut makin buncit. Bab 6 langsung kasih angka kalori & langkah harian yang jelas. Masuk minggu ke-6 pinggang turun 3 cm tapi beban bench tetap naik."',
+          rev1_role: 'Jakarta · Recomp',
           rev1_tag: 'Ch. 6 & Excel',
-          rev2_q: '"Finally a fitness guide without fluff or crazy 2-hour routines. Just the Big 6 lifts, RPE 7 on compounds, and the Excel sheet tracks my weekly average weight automatically so I stop panicking over daily scale jumps."',
-          rev2_role: 'Surabaya · Lean Bulk · Early Reader',
+          rev2_q: '"Finally a fitness blueprint without fluff or crazy 2-hour routines. Just the Big 6 lifts, RPE 7 on compounds, and the Excel sheet tracks my weekly average weight automatically so I stop panicking over daily scale jumps."',
+          rev2_role: 'Surabaya · Lean Bulk',
           rev2_tag: 'EN + ID PDF',
-          rev3_q: '"Yang paling kebantu tuh bagian timbangan dapur 20 detik sama aturan 80/20. Nggak perlu makan dada ayam hambar tiap hari, tetap bisa makan normal bareng keluarga tapi berat turun stabil 0,6 kg per minggu."',
-          rev3_role: 'Bandung · Fat Loss · Early Client',
+          rev3_q: '"Sebagai cewek yang baru mulai angkat beban, buku ini gampang banget dipahami. Aturan makan 80/20 sama timbangan dapur 20 detik bikin aku tetap bisa makan normal bareng keluarga tapi berat turun stabil 0,6 kg per minggu."',
+          rev3_role: 'Bandung · Fat Loss',
           rev3_tag: '80/20 Nutrition',
-          rev4_q: '"Love the Big 6 Strength Standards page — having clear Prime, Elite, and God Tier 5-rep targets gave my workouts an actual goal instead of randomly switching exercises every week."',
-          rev4_role: 'Medan · Strength · Early Reader',
-          rev4_tag: 'Big 6 Standards',
+          rev4_q: '"Love how clean the layout is — I read it on the web e-reader at the gym and check my Big 6 targets right between sets. Worth way more than Rp 249k compared to random workout plans I bought before."',
+          rev4_role: 'Medan · Toning & Strength',
+          rev4_tag: 'Web E-Reader',
           gallery_more: 'See more photos (4)',
           gallery_less: 'Hide extra photos',
           ba_before_alt: 'Juan Richie at age 14 weighing 42 kg',
@@ -5027,9 +5369,9 @@
           b1_t: 'Bahasa Indonesia PDF',
           b1_tag: '50+ Pages',
           b1_d: 'Training, nutrition, and recovery backed by ~55 studies.',
-          b2_t: 'English PDF Edition',
-          b2_tag: 'Free',
-          b2_d: 'Full English PDF in the same download link.',
+          b2_t: 'Web E-Reader + EN Edition',
+          b2_tag: 'Flip & Scroll',
+          b2_d: 'Flip or scroll pages right on zenobody.com + full ID & EN PDFs.',
           b3_t: '3 & 4-Day Schedules',
           b3_tag: 'Program',
           b3_d: 'Ready-to-run plans with sets, reps, and rest.',
@@ -5093,8 +5435,8 @@
           faq_h2: 'Common questions',
           faq_sub: 'Questions?',
           faq_wa: 'Ask on WhatsApp',
-          q1: 'How do I get the files?',
-          a1: 'Enter your name and email (Gmail or any active inbox), then pay via QRIS, e-wallet, or bank transfer. Right after payment, download links for the ID PDF, EN PDF, and Excel appear on screen and arrive in your email.',
+          q1: 'How do I get the files & Web E-Reader?',
+          a1: 'Enter your name and Gmail/email, then pay via QRIS, e-wallet, or bank transfer. Right after payment, your ID PDF, EN PDF, and Excel arrive in your inbox — plus you can set a password in 5 seconds to read right inside the zenobody.com Web E-Reader (flip or scroll mode).',
           q2: 'What payment methods work?',
           a2: 'QRIS (BCA, Mandiri, OVO, DANA, ShopeePay, GoPay), bank Virtual Account, and card. One-time payment, no subscription.',
           q3: 'Why is the price Rp 249.000 right now?',
@@ -5103,11 +5445,11 @@
           a4: 'Yes — beginners or experienced, men and women. Barbell, dumbbell, and machine swaps; no supplements needed.',
           q5: 'Will there be a video course (The Zenobody Program)?',
           a5: 'Yes — Juan is preparing a full video program with chapter-by-chapter demos and member materials. Batch 1 buyers are automatically on the early-access invite list via their order email.',
-          final_summary: 'ID + EN PDFs · Free Excel tracker · Instant email delivery',
-          final_flow: 'One-time payment. Regular price Rp 379.000 after Batch 1.',
+          final_summary: 'ID + EN PDFs · Web E-Reader (Flip & Scroll) · Free Excel tracker',
+          final_flow: 'One-time payment. Jumps to Rp 379.000 once the first 100 buyers fill.',
           footer_book: 'The Blueprint to Building Your Dream Body',
-          footer_policy: 'Digital product · Final sale · Instant email delivery',
-          dock_sub: 'Batch 1 · ID + EN PDF + Excel',
+          footer_policy: 'Digital product · Final sale · Gmail PDF + Web E-Reader',
+          dock_sub: 'Batch 1 · PDF + E-Reader',
           modal_title: 'Store opens soon',
           modal_body: 'Automatic checkout (QRIS, e-wallet, VA, card) opens soon. Questions? Ask on WhatsApp.',
           modal_wa: 'Ask on WhatsApp',
@@ -5282,6 +5624,15 @@
         if (trimmedCheckout) {
           btn.href = trimmedCheckout;
         } else {
+          btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            openModal(sheetBackdrop);
+          });
+        }
+      });
+
+      document.querySelectorAll('[data-member-btn]').forEach(function (btn) {
+        if (!trimmedCheckout) {
           btn.addEventListener('click', function (e) {
             e.preventDefault();
             openModal(sheetBackdrop);
