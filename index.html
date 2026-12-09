@@ -3900,6 +3900,45 @@
       flex-shrink: 0;
     }
 
+    .footer-secured {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      padding: 14px 0;
+      border-top: 1px solid var(--bg-dark-border);
+      margin-top: 16px;
+    }
+
+    .footer-secured-lock {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-on-dark);
+    }
+
+    .footer-secured-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .footer-secured-badges span {
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--ink-on-dark-soft);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 6px;
+      padding: 4px 8px;
+      letter-spacing: 0.03em;
+    }
+
     /* Respect prefers-reduced-motion everywhere */
     @media (prefers-reduced-motion: reduce) {
       html {
@@ -4962,6 +5001,21 @@
           </nav>
         </div>
 
+        <div class="footer-secured">
+          <div class="footer-secured-lock">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6cc08d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <span data-i18n="secured_by">Secured by Midtrans · 256-bit SSL Encrypted · PCI-DSS Level 1</span>
+          </div>
+          <div class="footer-secured-badges" aria-label="Metode pembayaran aman">
+            <span>MIDTRANS</span>
+            <span>QRIS</span>
+            <span>GoPay</span>
+            <span>ShopeePay</span>
+            <span>BCA · Mandiri · BNI · BRI</span>
+            <span>Visa · Mastercard</span>
+          </div>
+        </div>
+
         <div class="footer-legal">
           <span>© 2026 Zenobody · zenobody.com</span>
           <span data-i18n="footer_policy">Produk digital · Pembelian final · Unduh instan via email</span>
@@ -5233,6 +5287,7 @@
           final_flow: 'Bayar sekali. Harga otomatis naik ke Rp 379.000 setelah 100 pembeli pertama.',
           footer_book: 'Blueprint Membangun Tubuh Impianmu',
           footer_policy: 'Produk digital · Pembelian final · PDF via email + Web E-Reader',
+          secured_by: 'Secured by Midtrans · 256-bit SSL Encrypted · PCI-DSS Level 1',
           dock_sub: 'Batch 1 · PDF + E-Reader',
           modal_title: 'Toko segera dibuka',
           modal_body: 'Pembayaran otomatis (QRIS, e-wallet, VA, kartu) segera aktif. Mau tanya dulu lewat WhatsApp?',
@@ -5449,6 +5504,7 @@
           final_flow: 'One-time payment. Jumps to Rp 379.000 once the first 100 buyers fill.',
           footer_book: 'The Blueprint to Building Your Dream Body',
           footer_policy: 'Digital product · Final sale · Gmail PDF + Web E-Reader',
+          secured_by: 'Secured by Midtrans · 256-bit SSL Encrypted · PCI-DSS Level 1',
           dock_sub: 'Batch 1 · PDF + E-Reader',
           modal_title: 'Store opens soon',
           modal_body: 'Automatic checkout (QRIS, e-wallet, VA, card) opens soon. Questions? Ask on WhatsApp.',
