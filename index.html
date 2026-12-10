@@ -3900,6 +3900,116 @@
       flex-shrink: 0;
     }
 
+    /* Realistic store-style price block (clean strike + % tag) */
+    .pb { margin-top: 14px; }
+    @media (min-width: 900px) { .pb { margin-top: 22px; } }
+
+    .pb-was {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: #8a7f75;
+      line-height: 1;
+    }
+
+    .pb-was-lbl { font-weight: 500; }
+
+    .strike {
+      position: relative;
+      display: inline-block;
+      font-weight: 600;
+      color: #8a7f75;
+      white-space: nowrap;
+    }
+
+    .strike::after {
+      content: "";
+      position: absolute;
+      left: -2px;
+      right: -2px;
+      top: 50%;
+      height: 1.5px;
+      background: currentColor;
+      border-radius: 1px;
+      transform: translateY(-50%);
+    }
+
+    .pb-off {
+      display: inline-flex;
+      align-items: center;
+      height: 20px;
+      padding: 0 7px;
+      border-radius: 5px;
+      background: var(--accent);
+      color: #fff;
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+    }
+
+    .pb-now {
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .price-now {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 3px;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 34px;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      font-variant-numeric: lining-nums;
+    }
+
+    .price-now .cur {
+      font-size: 0.48em;
+      font-weight: 700;
+      letter-spacing: 0;
+      margin-top: 0.18em;
+    }
+
+    @media (min-width: 900px) { .price-now { font-size: 42px; } }
+
+    .pb .hero-save-pill { font-size: 11.5px; padding: 4px 10px; }
+
+    /* Dark final offer variant */
+    .final-offer .pb-was, .final-offer .strike { color: #a89f95; }
+    .final-offer .price-now { color: var(--ink-on-dark); font-size: 38px; }
+    @media (min-width: 768px) { .final-offer .price-now { font-size: 46px; } }
+    .final-offer .pb-save { font-size: 13px; font-weight: 600; color: #8fd0a8; }
+
+    /* Sticky dock variant */
+    .dock-price-line { align-items: center; gap: 6px; flex-wrap: nowrap; }
+    .dock-price { white-space: nowrap; }
+    @media (max-width: 430px) { .dock-price-line .strike { display: none; } }
+    .dock-price-line .strike { font-size: 11.5px; font-weight: 500; }
+    .dock-off {
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 800;
+      color: #fff;
+      background: var(--accent);
+      border-radius: 4px;
+      padding: 2px 5px;
+      line-height: 1.2;
+    }
+
+    @media (max-width: 899px) {
+      .pb { margin-top: 8px; }
+      .price-now { font-size: 30px; }
+      .pb-was { font-size: 12px; }
+    }
+
     .footer-secured {
       display: flex;
       flex-wrap: wrap;
@@ -4098,10 +4208,16 @@
               Ebook 50+ hal (ID + EN) · Bonus Excel pelacak
             </p>
 
-            <div class="hero-price-row">
-              <span class="hero-price">Rp 249.000</span>
-              <span class="hero-price-old" aria-label="Harga normal Rp 379.000">Rp 379.000</span>
-              <span class="hero-save-pill" data-i18n="price_save">Hemat Rp 130.000</span>
+            <div class="pb">
+              <div class="pb-was">
+                <span class="pb-was-lbl" data-i18n="price_was">Harga normal</span>
+                <span class="strike" aria-label="Harga normal Rp 379.000">Rp 379.000</span>
+                <span class="pb-off">-34%</span>
+              </div>
+              <div class="pb-now">
+                <span class="price-now"><span class="cur">Rp</span>249.000</span>
+                <span class="hero-save-pill" data-i18n="price_save">Hemat Rp 130.000</span>
+              </div>
             </div>
 
             <div class="urgency-box">
@@ -4936,9 +5052,16 @@
         <div class="final-offer-inner" data-reveal>
           <div>
             <span class="final-batch-pill" data-i18n="launch_badge">Batch 1 · 100 Pembeli Pertama</span>
-            <div class="final-price-row">
-              <div class="final-price">Rp 249.000</div>
-              <span class="final-price-old">Rp 379.000</span>
+            <div class="pb" style="margin-top:4px">
+              <div class="pb-was">
+                <span class="pb-was-lbl" data-i18n="price_was">Harga normal</span>
+                <span class="strike">Rp 379.000</span>
+                <span class="pb-off">-34%</span>
+              </div>
+              <div class="pb-now">
+                <span class="price-now"><span class="cur">Rp</span>249.000</span>
+                <span class="pb-save" data-i18n="price_save">Hemat Rp 130.000</span>
+              </div>
             </div>
             <p class="final-summary" data-i18n="final_summary">PDF ID + EN · Excel pelacak gratis · Kirim instan ke email</p>
             <p class="final-flow" data-i18n="final_flow">Bayar sekali. Harga normal Rp 379.000 setelah Batch 1.</p>
@@ -5040,7 +5163,8 @@
       <div class="dock-price-wrap">
         <div class="dock-price-line">
           <span class="dock-price">Rp 249.000</span>
-          <span class="dock-price-old">Rp 379.000</span>
+          <span class="strike">Rp 379.000</span>
+          <span class="dock-off">-34%</span>
         </div>
         <span class="dock-sub" data-i18n="dock_sub">Batch 1 · PDF ID + EN + Excel</span>
       </div>
@@ -5120,6 +5244,7 @@
           header_cta: 'Beli — Rp 249.000',
           launch_badge: 'Batch 1 · 100 Pembeli Pertama',
           price_save: 'Hemat Rp 130.000',
+          price_was: 'Harga normal',
           batch_note: 'Harga khusus 100 pembeli pertama · Otomatis naik ke Rp 379.000 setelah kuota Batch 1 penuh.',
           drag_hint: 'Geser untuk putar',
           book_back_blurb: 'Panduan latihan, nutrisi, dan pemulihan berbasis riset yang siap dipakai.',
@@ -5337,6 +5462,7 @@
           header_cta: 'Buy — Rp 249.000',
           launch_badge: 'Batch 1 · First 100 Buyers',
           price_save: 'Save Rp 130.000',
+          price_was: 'Regular price',
           batch_note: 'First 100 buyers launch price · Automatically jumps to Rp 379.000 once Batch 1 fills.',
           drag_hint: 'Drag to turn',
           book_back_blurb: 'Evidence-based training, nutrition, and recovery — clear and ready to use.',
@@ -5645,7 +5771,7 @@
       if (urlParams.get('lang') === 'en') {
         applyLanguage('en');
       } else {
-        updateWaLinks();
+        applyLanguage('id');
       }
       if (urlParams.get('gallery') === 'open' && galleryToggle && transformExtra) {
         galleryToggle.setAttribute('aria-expanded', 'true');
