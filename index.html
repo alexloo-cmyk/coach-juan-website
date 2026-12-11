@@ -4200,6 +4200,7 @@
     .vt li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex: none; transform: translateY(-1px); }
     .vt .vt-g { color: var(--ink); font-weight: 500; margin-top: 12px; }
     .vt-pic { border-radius: 14px; overflow: hidden; border: 1px solid var(--border); background: #fbf7ee; } .vt-pic img { width: 100%; height: auto; }
+    .vt-pic { margin: 0; background: #f9f1e4; } .vt-pic figcaption { display: grid; grid-template-columns: 1fr 1fr; text-align: center; padding: 10px 8px 14px; background: var(--bg-surface); } .vt-pic strong { display: block; font-family: var(--font-display); font-size: 15px; font-weight: 700; line-height: 1.25; } .vt-pic span { font-size: 13.5px; color: var(--ink-secondary); } .vt-pic .vt-on strong { color: var(--accent); } @media (min-width: 900px) { .vt-pic strong { font-size: 17px; } .vt-pic span { font-size: 14.5px; } }
     html[lang="en"] .l-id, html:not([lang="en"]) .l-en { display: none; } .vt-pic img.l-id, .vt-pic img.l-en { max-width: 100%; }
     @media (min-width: 900px) { .vt { grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: center; margin-top: 36px; padding-top: 36px; } .vt h3 { font-size: 28px; } .transform-start-wrap { margin-top: 40px; } }
     @media (max-width: 899px) {
@@ -4228,7 +4229,7 @@
     @media (min-width: 900px) { .fo-h { font-size: 36px; } .fo-d { font-size: 16px; } }
     @media (max-width: 359px) { .hero-grid { grid-template-columns: 96px minmax(0,1fr); gap: 14px; } .book-stage { --book-w: 92px; --book-h: 130px; } .hero-title { font-size: 21px; } .final-offer .btn { padding-inline: 12px; font-size: 15px; } }
     @media (min-width: 700px) and (max-width: 899px) { .vt { grid-template-columns: 1fr 1fr; align-items: center; gap: 28px; } }
-    .dock-btn { white-space: nowrap; } @media (max-width: 359px) { .dock-price-line .strike { display: none; } }
+    .dock-btn { white-space: nowrap; } @media (max-width: 359px) { .dock-price-line .strike, .dock-off { display: none; } }
   </style>
 </head>
 <body>
@@ -4461,7 +4462,7 @@
         <div class="ap-grid"><div class="ap-item"><h3 data-i18n="ap1_t">Latihan</h3><p data-i18n="ap1_d">Enam gerakan utama dengan target yang naik bertahap.</p></div><div class="ap-item"><h3 data-i18n="ap2_t">Nutrisi</h3><p data-i18n="ap2_d">Hitung kalori dan protein dari makanan sehari-hari.</p></div><div class="ap-item"><h3 data-i18n="ap3_t">Pemulihan</h3><p data-i18n="ap3_d">Tidur, langkah harian, dan ritme yang bisa kamu jaga.</p></div></div>
         <div class="vt" data-reveal>
           <div class="vt-copy"><span class="eyebrow" data-i18n="vt_eyebrow">Proporsi tubuh</span><h3 data-i18n="vt_h3">Otot di tempat yang tepat</h3><p data-i18n="vt_d">Menambah otot di mana-mana belum tentu bikin tubuhmu menonjol. Punggung lebar dan bahu bulat membentuk V-taper, jadi kamu terlihat lebih ramping.</p><ul><li data-i18n="vt1">Pinggang ramping</li><li data-i18n="vt2">V-taper</li><li data-i18n="vt3">Bahu besar</li><li data-i18n="vt4">Dada atas terbentuk</li><li data-i18n="vt5">Perut kering</li><li data-i18n="vt6">Kaki kuat</li></ul><p class="vt-g" data-i18n="vt_g">Tulang selangka sempit? Buku ini tunjukkan cara mengatasinya.</p></div>
-          <div class="vt-pic"><img class="l-id" src="assets/book/id-vt-crop.webp?v=1211" alt="Ilustrasi V-taper dari buku" loading="lazy"/><img class="l-en" src="assets/book/en-vt-crop.webp?v=1211" alt="V-taper illustration from the book" loading="lazy"/></div>
+          <figure class="vt-pic"><img src="assets/images/vtaper.webp?v=1" width="1496" height="770" loading="lazy" alt="Pria dengan tulang selangka sempit, sebelum dan sesudah melatih bahu dan punggung" data-i18n-alt="vt_alt"/><figcaption><div><strong data-i18n="vt_l1">Selangka sempit</strong><span data-i18n="vt_l2">Siluet lurus</span></div><div class="vt-on"><strong data-i18n="vt_r1">Rangka sama, V-taper</strong><span data-i18n="vt_r2">Bahu dan lat terlatih</span></div></figcaption></figure>
         </div>
         <div class="transform-start-wrap" data-reveal data-reveal-delay="1">
           <div class="start-panel">
@@ -5067,6 +5068,11 @@
           vt_d: 'Menambah otot di mana-mana belum tentu bikin tubuhmu menonjol. Punggung lebar dan bahu bulat membentuk V-taper, jadi kamu terlihat lebih ramping.',
           vt_h3: 'Otot di tempat yang tepat',
           vt_eyebrow: 'Proporsi tubuh',
+          vt_r2: 'Bahu dan lat terlatih',
+          vt_r1: 'Rangka sama, V-taper',
+          vt_l2: 'Siluet lurus',
+          vt_l1: 'Selangka sempit',
+          vt_alt: 'Pria dengan tulang selangka sempit, sebelum dan sesudah melatih bahu dan punggung',
           l7_t: 'Praktikkan semuanya',
           ln_h2: 'Yang akan kamu pelajari',
           ap3_d: 'Tidur, langkah harian, dan ritme yang bisa kamu jaga.',
@@ -5322,6 +5328,11 @@
           vt_d: 'Gaining muscle everywhere won\u2019t make your physique stand out. A wider back and round shoulders create the V-taper, so you look leaner.',
           vt_h3: 'Muscle in the right place',
           vt_eyebrow: 'Body proportions',
+          vt_r2: 'Built shoulders and lats',
+          vt_r1: 'Same frame, V-taper',
+          vt_l2: 'Straight outline',
+          vt_l1: 'Narrow frame',
+          vt_alt: 'A man with narrow collarbones, before and after building his shoulders and back',
           l7_t: 'Put everything into practice',
           ln_h2: 'What you\u2019ll learn inside',
           ap3_d: 'Sleep, daily steps and a rhythm you can keep.',
